@@ -1,4 +1,4 @@
-# 코스피/코스닥 전체 상장사 DART 공시 (2026-11-28 기준 최근 7일)
+# 코스피/코스닥 전체 상장사 DART 공시 (2026-11-29 기준 최근 7일)
 
 [AJ네트웍스]
   20261126: AJ네트웍스 주요사항보고서(자기주식취득신탁계약체결결정) → 주요사항보고서 (유상증자·무상증자·합병·분할·자산양수도 등 중요 이벤트)
@@ -1273,6 +1273,67 @@
 
 [디와이에이]
   20261124: 디와이에이 [기재정정]반기보고서 (2026.06) → 반기 실적보고서 (상반기 실적·재무제표)
+  [전문 요약]
+Title: 디와이에이/반기보고서/2026.11.24
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453
+
+Markdown Content:
+유 디와이에이
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+    *   [반 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [1. 일반사항 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [2. 중요한 회계정책 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [3. 중요한 회계추정 및 가정 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [4. 금융위험관리 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [5-1. 금융상품 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [5-2. 기타포괄손익공정가치금융자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [5-3. 당기손익공정가치금융자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [5-4. 파생상품자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [6. 금융상품 공정가치 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [7. 범주별 금융상품 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [8-1. 현금및현금성자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [8-2. 사용제한예치금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [9. 매출채권과 기타수취채권 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [10. 재고자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [11. 기타자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124000453#)
+            *   [12. 유형자산 (연결)](https://dart.fss.or.kr/dsaf001/ma
+
 
 [디와이피엔에프]
   20261124: 디와이피엔에프 자산재평가실시결정(자율공시)
@@ -1406,6 +1467,26 @@
 
 [메드팩토]
   20261125: 메드팩토 [첨부정정]사업보고서 (2025.12) → 연간 사업보고서 (연간 실적·재무제표·사업현황)
+  [전문 요약]
+Title: 메드팩토/사업보고서/2026.11.25
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000675
+
+Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout.
+
+Markdown Content:
+코 메드팩토
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000675#)
+    *   [정 관](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000675#)
+
 
 [메디쎄이]
   20261127: 메디쎄이 [기재정정]주주총회소집공고
@@ -1821,6 +1902,67 @@
 
 [삼아알미늄]
   20261123: 삼아알미늄 [기재정정]분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 삼아알미늄/분기보고서/2026.11.23
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065
+
+Markdown Content:
+유 삼아알미늄
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [1. 회사개요 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [2. 연결재무제표 작성기준 및 중요한 회계정책 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [3. 부문정보 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [4. 사용이 제한된 금융상품 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [5. 매출채권 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [6. 당기손익-공정가치측정금융자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [7. 관계기업투자자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [8. 재고자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [9. 기타금융자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [10. 기타유동자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [11. 유형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [12. 투자부동산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [13. 리스 거래 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [14. 무형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [15. 차입금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000065#)
+            *   [16. 전환사채 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202611230
+
 
 [삼양케이씨아이]
   20261123: 삼양케이씨아이 신규시설투자등
@@ -1894,6 +2036,71 @@
 
 [서암기계공업]
   20261127: 서암기계공업 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 서암기계공업/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371
+
+Markdown Content:
+코 서암기계공업
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000371#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.
+
 
 [서울식품공업]
   20261123: 서울식품공업 주식등의대량보유상황보고서(일반)
@@ -2081,6 +2288,73 @@
 
 [스틱인베스트먼트]
   20261127: 스틱인베스트먼트 [기재정정]분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 스틱인베스트먼트/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641
+
+Markdown Content:
+유 스틱인베스트먼트[IR](https://www.stic.co.kr/kor/sub/finance.php "
+									IR
+								")
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [2. 영업의 현황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [3. 파생상품거래 현황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [4. 영업설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [5. 재무건전성 등 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001641#)
+    
+
   20261127: 스틱인베스트먼트 투자판단관련주요경영사항
 
 [스피어]
@@ -2140,6 +2414,63 @@
 
 [신한알파리츠]
   20261127: 신한알파리츠 사업보고서 (2026.09) → 연간 사업보고서 (연간 실적·재무제표·사업현황)
+  [전문 요약]
+Title: 신한알파리츠/사업보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270
+
+Markdown Content:
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [사 업 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [2. 영업의 현황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [3. 파생상품거래 현황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [4. 영업설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [5. 재무건전성 등 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [1. 일반 사항 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [2. 재무제표 작성기준 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [3. 중요한 회계정책 정보 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [4. 사용 제한 금융상품 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [5. 기타금융자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [6. 관계기업투자 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [7. 투자부동산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [8. 리스 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [9. 기타자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [10. 기타지급채무 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [11. 기타부채 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [12-1. 차입금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [12-2. 사채 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [13. 임대보증금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [14. 자본금 및 기타불입자본 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [15-1. 이익잉여금(결손금) (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [15-2. 이익잉여금(결손금) (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [16. 영업수익 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [17. 영업비용 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001270#)
+            *   [18. 기타수익과 기타비용 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026
+
   20261127: 신한알파리츠 감사보고서제출 → 외부감사 감사보고서
   20261126: 신한알파리츠 임원ㆍ주요주주특정증권등소유상황보고서 → 내부자 주식 매수/매도 공시 (임원·주요주주 지분 변동)
   20261123: 신한알파리츠 의결권대리행사권유참고서류
@@ -2356,6 +2687,71 @@
 
 [아이티켐]
   20261127: 아이티켐 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 아이티켐/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373
+
+Markdown Content:
+코 아이티켐
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000373#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?r
+
 
 [아이파크영창]
   20261127: 아이파크영창 대규모기업집단현황공시[분기별공시(개별회사용)]
@@ -2380,6 +2776,71 @@
   20261123: 아티스트컴퍼니 [기재정정]주요사항보고서(영업양도결정) → 주요사항보고서 (유상증자·무상증자·합병·분할·자산양수도 등 중요 이벤트)
   20261123: 아티스트컴퍼니 임원ㆍ주요주주특정증권등소유상황보고서 → 내부자 주식 매수/매도 공시 (임원·주요주주 지분 변동)
   20261123: 아티스트컴퍼니 [기재정정]분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 아티스트컴퍼니/분기보고서/2026.11.23
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121
+
+Markdown Content:
+코 아티스트컴퍼니
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000121#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo
+
 
 [안지오랩]
   20261124: 안지오랩 기업설명회(IR)개최결과
@@ -2685,6 +3146,71 @@
 
 [엔젯]
   20261127: 엔젯 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 엔젯/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216
+
+Markdown Content:
+코 엔젯
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001216#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo
+
 
 [엔켐]
   20261127: 엔켐 [기재정정]최대주주변경을수반하는주식담보제공계약체결
@@ -2703,6 +3229,67 @@
 
 [엘브이엠씨]
   20261127: 엘브이엠씨 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 엘브이엠씨/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524
+
+Markdown Content:
+유 엘브이엠씨
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [1. 지배기업의 개요 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [2. 재무재표 작성기준 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [3. 회계정책의 변경 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [4. 종속기업 및 관계기업의 현황 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [5. 부문별 정보 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [6. 사용이 제한된 금융자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [7. 매출채권 및 기타채권 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [8. 기타자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [9. 재고자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [10. 범주별 금융상품 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [11. 유형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [12. 투자부동산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [13. 무형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [14. 리스 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [15. 매입채무 및 기타채무 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [16. 차입금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [17. 충당부채 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001524#)
+            *   [18. 자본금 및 기타불입자본 (연결)](https://dart.fss.or.kr/dsa
+
   20261125: 엘브이엠씨 전환가액ㆍ신주인수권행사가액ㆍ교환가액의조정(안내공시)
 
 [엘앤에프]
@@ -2822,6 +3409,71 @@
 
 [와이엠텍]
   20261127: 와이엠텍 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 와이엠텍/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369
+
+Markdown Content:
+코 와이엠텍
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001369#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?r
+
 
 [와이즈버즈]
   20261127: 와이즈버즈 대규모기업집단현황공시[분기별공시(개별회사용)]
@@ -2862,6 +3514,67 @@
 
 [우양피앤엘]
   20261127: 우양피앤엘 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 우양피앤엘/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773
+
+Markdown Content:
+유 우양피앤엘
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [1. 지배기업의 개요 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [2. 종속기업의 개요 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [3. 재무제표 작성기준 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [4. 중요한 회계적 판단, 추정 및 가정 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [5. 금융상품 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [6. 공정가치 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [7. 현금및현금성자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [8. 매출채권 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [9. 재고자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [10. 유형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [11. 투자부동산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [12. 무형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [13. 매입채무 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [14. 차입금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [15. 주식기준보상 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [16. 퇴직급여채무 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [17. 리스 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000773#)
+            *   [18. 충당부채 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261
+
 
 [우원개발]
   20261126: 우원개발 단일판매ㆍ공급계약체결
@@ -2955,6 +3668,71 @@
 
 [유디엠텍]
   20261126: 유디엠텍 [기재정정]반기보고서 (2026.06) → 반기 실적보고서 (상반기 실적·재무제표)
+  [전문 요약]
+Title: 유디엠텍/반기보고서/2026.11.26
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247
+
+Markdown Content:
+코 유디엠텍
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+    *   [반 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+
+    *   [VI. 이사회 등 회사의 기관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#)
+        *   [1. 이사회에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000247#
+
   20261126: 유디엠텍 주요사항보고서(유상증자결정) → 주요사항보고서 (유상증자·무상증자·합병·분할·자산양수도 등 중요 이벤트)
 
 [유라클]
@@ -3140,6 +3918,71 @@
 
 [인벤티지랩]
   20261127: 인벤티지랩 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 인벤티지랩/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002
+
+Markdown Content:
+코 인벤티지랩
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127002002#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do
+
 
 [인선이엔티]
   20261126: 인선이엔티 대규모기업집단현황공시[분기별공시(개별회사용)]
@@ -3399,6 +4242,71 @@
 
 [컬러레이]
   20261127: 컬러레이 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 컬러레이/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662
+
+Markdown Content:
+코 컬러레이
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+
+    *   [VI. 이사회 등 회사의 기관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [1. 이사회에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [2. 감사제도에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001662#)
+        *   [3. 주주총회 등에 관한 사항](https://dart.fss.or.kr/dsaf001/main.
+
 
 [케스피온]
   20261127: 케스피온 [첨부정정]주요사항보고서(유형자산양도결정) → 주요사항보고서 (유상증자·무상증자·합병·분할·자산양수도 등 중요 이벤트)
@@ -3665,9 +4573,269 @@
 
 [크레오에스지]
   20261127: 크레오에스지 [기재정정]분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 크레오에스지/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934
+
+Markdown Content:
+코 크레오에스지
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001934#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2
+
   20261127: 크레오에스지 [기재정정]반기보고서 (2026.06) → 반기 실적보고서 (상반기 실적·재무제표)
+  [전문 요약]
+Title: 크레오에스지/반기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927
+
+Markdown Content:
+코 크레오에스지
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+    *   [반 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001927#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2
+
   20261127: 크레오에스지 [기재정정]분기보고서 (2026.03) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 크레오에스지/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922
+
+Markdown Content:
+코 크레오에스지
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001922#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2
+
   20261127: 크레오에스지 [기재정정]사업보고서 (2025.12) → 연간 사업보고서 (연간 실적·재무제표·사업현황)
+  [전문 요약]
+Title: 크레오에스지/사업보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916
+
+Markdown Content:
+코 크레오에스지
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+    *   [사 업 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001916#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2
+
   20261127: 크레오에스지 [기재정정]감사보고서제출 → 외부감사 감사보고서
   20261127: 크레오에스지 대규모기업집단현황공시[분기별공시(개별회사용)]
 
@@ -3676,6 +4844,68 @@
 
 [크리스탈신소재]
   20261127: 크리스탈신소재 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 크리스탈신소재/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893
+
+Markdown Content:
+코 크리스탈신소재[IR](http://crystalnewmaterial.com/ "
+									IR
+								")
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [1. 회사의 개요 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [2. 연결대상 종속기업 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [3. 연결재무제표 작성기준 및 회계정책의 변경 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [4. 제정 또는 개정된 국제재무보고기준의 적용 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [5. 현금 및 현금성자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [6. 매출채권 및 기타채권 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [7. 재고자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [8. 유형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [9. 무형자산 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [10. 매입채무 및 기타채무 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [11. 차입금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [12. 이연수익 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [13. 리스 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [14. 납입자본 및 이익잉여금 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [15. 영업손익 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [16. 비용의 성격별 분류 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127001893#)
+            *   [17. 금융수익 및 금융원가 (연결)](https://dart.fss.or.kr/dsaf001/ma
+
   20261125: 크리스탈신소재 주주명부폐쇄기간또는기준일설정
   20261125: 크리스탈신소재 주주총회소집결의
 
@@ -3862,6 +5092,71 @@
 
 [파이온엑스]
   20261127: 파이온엑스 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 파이온엑스/분기보고서/2026.11.27
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479
+
+Markdown Content:
+코 파이온엑스
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [4-2. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [4-3. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+            *   [4-4. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127000479#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do
+
   20261127: 파이온엑스 조회공시요구(현저한시황변동)에대한답변(미확정)
 
 [파커스]
@@ -3953,7 +5248,132 @@
 
 [프레스티지바이오파마]
   20261126: 프레스티지바이오파마 [기재정정]분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 프레스티지바이오파마/분기보고서/2026.11.26
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822
+
+Markdown Content:
+유 프레스티지바이오파마
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [1. 일반사항 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [2. 중요한 회계정책 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [3. 중요한 회계추정 및 가정 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [4. 금융상품 공정가치 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [5. 범주별금융상품 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [6. 현금및현금성자산 및 단기금융상품 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [7. 매출채권 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [8. 기타금융자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [9. 기타자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [10. 재고자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [11. 유형자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [12. 리스 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [12-(3) 리스부채 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [13. 무형자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+            *   [14. 차입금 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126000822#)
+           
+
   20261125: 프레스티지바이오파마 분기보고서 (2026.09) → 분기 실적보고서 (분기 실적·재무제표)
+  [전문 요약]
+Title: 프레스티지바이오파마/분기보고서/2026.11.25
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219
+
+Markdown Content:
+잠시만 기다려주세요.
+
+유 프레스티지바이오파마
+
+현재목차 전체문서 선택 검색 이전 다음
+
+*   본문 
+*   첨부 
+
+영문보기 다운로드 인쇄 닫기
+
+문서목차
+
+    *   [분 기 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [2-1. 연결 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [2-2. 연결 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [2-3. 연결 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [2-4. 연결 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [1. 일반사항 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [2. 중요한 회계정책 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [3. 중요한 회계추정 및 가정 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [4. 금융상품 공정가치 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [5. 범주별금융상품 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [6. 현금및현금성자산 및 단기금융상품 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [7. 매출채권 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [8. 기타금융자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [9. 기타자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [10. 재고자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [11. 유형자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [12. 리스 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [12-(3) 리스부채 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [13. 무형자산 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [14. 차입금 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [15. 매입채무 및 금융부채 - 연결 (연결)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125000219#)
+            *   [16. 기타부채 - 연결 (연결)](h
+
 
 [프로이천]
   20261125: 프로이천 임원ㆍ주요주주특정증권등소유상황보고서 → 내부자 주식 매수/매도 공시 (임원·주요주주 지분 변동)
@@ -3993,6 +5413,71 @@
 [피델릭스]
   20261124: 피델릭스 [기재정정]회계처리기준위반행위로인한증권선물위원회의검찰고발등
   20261123: 피델릭스 [기재정정]사업보고서 (2025.12) → 연간 사업보고서 (연간 실적·재무제표·사업현황)
+  [전문 요약]
+Title: 피델릭스/사업보고서/2026.11.23
+
+URL Source: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228
+
+Markdown Content:
+코 피델릭스
+
+현재목차 전체문서 선택
+
+*   본문 
+*   첨부 
+
+문서목차
+
+    *   [정 정 신 고 (보고)](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+    *   [사 업 보 고 서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+    *   [【 대표이사 등의 확인 】](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+    *   [I. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [1. 회사의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [2. 회사의 연혁](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [3. 자본금 변동사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [4. 주식의 총수 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [5. 정관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+
+    *   [II. 사업의 내용](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [1. 사업의 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [2. 주요 제품 및 서비스](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [3. 원재료 및 생산설비](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [4. 매출 및 수주상황](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [5. 위험관리 및 파생거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [6. 주요계약 및 연구개발활동](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [7. 기타 참고사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+
+    *   [III. 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [1. 요약재무정보](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [2. 연결재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [3. 연결재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [4. 재무제표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+            *   [4-1. 재무상태표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+            *   [4-2. 손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+            *   [4-3. 포괄손익계산서](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+            *   [4-4. 자본변동표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+            *   [4-5. 현금흐름표](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+
+        *   [5. 재무제표 주석](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [6. 배당에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [7. 증권의 발행을 통한 자금조달에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [8. 기타 재무에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+
+    *   [IV. 이사의 경영진단 및 분석의견](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [1. 예측정보에 대한 주의사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [2. 개요](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [3. 재무상태 및 영업실적](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [4. 유동성 및 자금조달과 지출](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [5. 부외거래](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [6. 그 밖에 투자의사결정에 필요한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+
+    *   [V. 회계감사인의 감사의견 등](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [1. 외부감사에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+        *   [2. 내부통제에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228#)
+
+    *   [VI. 이사회 등 회사의 기관에 관한 사항](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123000228
+
   20261123: 피델릭스 [기재정정]감사보고서제출 → 외부감사 감사보고서
 
 [피앤씨테크]

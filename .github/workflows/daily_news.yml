@@ -14,6 +14,10 @@ on:
         description: "오늘 이미 보냈어도 즉시 재발송 (의도적인 수동 재발송만 사용)"
         type: boolean
         default: false
+      retry_missing_pharma_date:
+        description: "채팅방에서 미도착을 확인한 바이오 뉴스만 복구 (한국 날짜 YYYY-MM-DD)"
+        type: string
+        required: false
 
 # 대기 중인 작업을 새 예약이 취소하지 않게 하며 수동/예약 발송도 직렬화한다.
 concurrency:
@@ -26,6 +30,7 @@ permissions:
 env:
   PYTHONUNBUFFERED: "1"
   FORCE_SEND: ${{ inputs.force_send }}
+  RETRY_MISSING_PHARMA_DATE: ${{ inputs.retry_missing_pharma_date }}
 
 jobs:
   send-news:
@@ -74,7 +79,7 @@ jobs:
       - name: 금융 뉴스 전송
         id: finance
         continue-on-error: true
-        if: steps.gate.outputs.proceed == 'true'
+        if: steps.gate.outputs.proceed == 'true' && !inputs.retry_missing_pharma_date
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -85,9 +90,8 @@ jobs:
         env:
           SEND_DATE: ${{ steps.gate.outputs.send_date }}
           PHARMA_RESULT: ${{ steps.pharma.outcome }}
-          FINANCE_RESULT: ${{ steps.finance.outcome }}
         run: |
-          if [ "$PHARMA_RESULT" = success ] && [ "$FINANCE_RESULT" = success ]; then
+          if [ "$PHARMA_RESULT" = success ] && python3 pharma-news/scripts/daily_news_schedule.py check-deliveries; then
             printf '%s\n' "$SEND_DATE" > data/daily_news_last_sent.txt
           fi
           git config user.name "github-actions[bot]"

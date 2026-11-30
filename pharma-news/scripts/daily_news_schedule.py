@@ -6,6 +6,7 @@ Actions can still delay/drop every early trigger; this is not an uptime SLA.
 """
 
 import argparse
+import json
 from datetime import datetime, time, timedelta, timezone
 import os
 from pathlib import Path
@@ -52,9 +53,16 @@ def wait_until(target, *, now_fn=None, sleep_fn=clock.sleep):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=("gate", "wait"))
+    parser.add_argument("mode", choices=("gate", "wait", "check-deliveries"))
     parser.add_argument("--target")
     args = parser.parse_args()
+    if args.mode == "check-deliveries":
+        state_file = Path("data/daily_delivery.json")
+        state = json.loads(state_file.read_text(encoding="utf-8")) if state_file.exists() else {}
+        day = os.environ["SEND_DATE"]
+        complete = all(state.get(f"{day}/{stream}", {}).get("status") == "sent"
+                       for stream in ("pharma", "finance"))
+        raise SystemExit(0 if complete else 1)
     if args.mode == "wait":
         if not args.target:
             parser.error("wait requires --target")

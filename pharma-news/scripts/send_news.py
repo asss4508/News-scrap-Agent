@@ -230,6 +230,8 @@ if __name__ == "__main__":
     yakup = fetch_yakup(limit=12)
     pharmnews = fetch_pharmnews(limit=3)
     print(str(len(yakup)) + "건 / " + str(len(pharmnews)) + "건")
+    if not yakup and not pharmnews:
+        raise RuntimeError("No pharma articles collected; leave this edition pending")
     msg = build_message(yakup, pharmnews)
     print(msg)
     send_telegram(msg)

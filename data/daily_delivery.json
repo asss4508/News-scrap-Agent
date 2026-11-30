@@ -364,5 +364,11 @@
   },
   "2026-11-30/finance": {
     "status": "sent"
+  },
+  "2026-12-01/pharma": {
+    "status": "uncertain"
+  },
+  "2026-12-01/finance": {
+    "status": "sent"
   }
 }

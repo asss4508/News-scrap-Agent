@@ -692,7 +692,7 @@ def run_once():
         print("한국 주식시장 휴장일이므로 발송하지 않습니다.")
         return "market_closed"
     # 늦어진 예약 실행은 야간에 보내지 않는다. 수동 실행은 즉시 전송한다.
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and not in_send_window(datetime.now(KST)):
+    if os.environ.get("NEWS_TRIGGER", os.environ.get("GITHUB_EVENT_NAME")) == "schedule" and not in_send_window(datetime.now(KST)):
         print("발송 시간대가 지나 이번 회차는 건너뜁니다.")
         return "outside_window"
     print("뉴스 수집 중...")

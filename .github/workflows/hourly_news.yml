@@ -6,6 +6,11 @@ on:
     # GitHub가 모든 시작 요청을 지연/누락하면 정시 발송은 여전히 보장할 수 없다.
     - cron: "7,27,47 * * * *"
   workflow_dispatch:
+    inputs:
+      scheduled_session:
+        description: "자동 복구용 · 거래일 정시 대기와 회차별 중복 확인 적용"
+        type: boolean
+        default: false
 concurrency:
   group: hourly-news
   cancel-in-progress: false
@@ -40,5 +45,5 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          GITHUB_EVENT_NAME: ${{ github.event_name }}
+          NEWS_TRIGGER: ${{ inputs.scheduled_session && 'schedule' || github.event_name }}
         run: python pharma-news/scripts/hourly_news_runner.py run

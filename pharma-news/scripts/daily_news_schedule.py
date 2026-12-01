@@ -73,7 +73,7 @@ def main():
     last_sent = ledger.read_text(encoding="utf-8") if ledger.exists() else ""
     target = choose_target(
         datetime.now(KST), last_sent,
-        manual=os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch",
+        manual=os.environ.get("NEWS_TRIGGER", os.environ.get("GITHUB_EVENT_NAME")) == "workflow_dispatch",
         force=os.environ.get("FORCE_SEND", "").lower() == "true",
     )
     outputs = f"proceed={str(target is not None).lower()}\n"

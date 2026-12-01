@@ -10,6 +10,10 @@ on:
     - cron: "7,17,27,37,47,57 * * * *"
   workflow_dispatch:
     inputs:
+      scheduled_session:
+        description: "자동 복구용 · 06:13 이전에는 대기하고 기발송 판은 건너뜀"
+        type: boolean
+        default: false
       force_send:
         description: "오늘 이미 보냈어도 즉시 재발송 (의도적인 수동 재발송만 사용)"
         type: boolean
@@ -49,6 +53,7 @@ jobs:
         id: gate
         env:
           FORCE_SEND: ${{ inputs.force_send }}
+          NEWS_TRIGGER: ${{ inputs.scheduled_session && 'schedule' || github.event_name }}
         run: python3 pharma-news/scripts/daily_news_schedule.py gate
 
       - name: Python 설치

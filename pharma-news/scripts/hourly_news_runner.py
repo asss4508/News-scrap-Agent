@@ -141,7 +141,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("gate", "run"))
     args = parser.parse_args()
-    manual = os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch"
+    manual = os.environ.get("NEWS_TRIGGER", os.environ.get("GITHUB_EVENT_NAME")) == "workflow_dispatch"
     if args.mode == "gate":
         output = f"proceed={str(manual or operating_window(datetime.now(KST))).lower()}\n"
         print(output, end="")

@@ -15,7 +15,8 @@ ACTIVE = {"queued", "in_progress", "requested", "pending", "waiting"}
 
 
 def gh(*args):
-    result = subprocess.run(["gh", *args], capture_output=True, timeout=30)
+    result = subprocess.run(["gh", *args], capture_output=True, timeout=30,
+                            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0))
     if result.returncode:
         raise RuntimeError("GitHub request failed")
     return result.stdout.decode("utf-8-sig")

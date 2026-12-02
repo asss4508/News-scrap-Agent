@@ -19,6 +19,13 @@ def at(hour, minute=0, day=10):
 
 
 class RunnerTests(unittest.TestCase):
+    def test_partial_receipts_saved_on_collector_timeout(self):
+        timeout = runner.subprocess.TimeoutExpired("collector", 300)
+        with patch.object(runner.subprocess, "run", side_effect=timeout), patch.object(runner, "persist_history") as save:
+            with self.assertRaises(runner.subprocess.TimeoutExpired):
+                runner.collect_and_send()
+        save.assert_called_once()
+
     def test_closed_market_ends_session_without_more_hourly_attempts(self):
         sends, checkpoints = self.simulate(at(8), outcome='market_closed')
         self.assertEqual(sends, [at(8)])

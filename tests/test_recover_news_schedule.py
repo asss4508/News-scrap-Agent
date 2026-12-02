@@ -9,6 +9,12 @@ import recover_news_schedule as recovery
 
 
 class RecoveryTests(unittest.TestCase):
+    def test_link_receiver_restarts_on_weekend_without_market_inputs(self):
+        with patch.object(recovery, 'ledger') as ledger, patch.object(recovery, 'gh', return_value='{"total_count":0}') as gh:
+            recovery.arm(recovery.LINK, self.at(2, day=5))
+            ledger.assert_not_called()
+            gh.assert_called_with("workflow", "run", recovery.LINK, "--ref", "main", "--repo", recovery.REPO)
+
     def at(self, hour, minute=0, day=2):
         return datetime(2026, 12, day, hour, minute, tzinfo=recovery.KST)
 

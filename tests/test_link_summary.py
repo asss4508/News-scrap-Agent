@@ -21,6 +21,14 @@ def response(text, error=None):
 
 
 class LinkSummaryTests(unittest.TestCase):
+    def test_excerpt_identifies_its_source_when_model_unavailable(self):
+        with patch.object(bot, 'ANTHROPIC_API_KEY', ''):
+            reply, mode = bot.article_reply('A&B', BODY, URL)
+        self.assertEqual(mode, 'excerpt')
+        self.assertIn('원문 발췌', reply)
+        self.assertIn('A&amp;B', reply)
+        self.assertIn('overseas customer', reply)
+
     def test_mk_article_body_is_extracted_without_navigation(self):
         page = ('<meta property="og:title" content="MK article">'
                 '<nav>Unrelated navigation</nav>'

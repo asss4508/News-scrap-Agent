@@ -12,6 +12,12 @@ spec.loader.exec_module(news)
 
 
 class HourlyNewsTests(unittest.TestCase):
+    def test_reworded_obituary_is_one_daily_event(self):
+        first = news.issue_keys("투자의 전설 마이클 스미스 사망… 향년 96세")
+        second = news.issue_keys("[속보] '투자의 전설' 마이클 스미스 96세로 별세")
+        self.assertIn("obituary/마이클 스미스", first & second)
+        self.assertFalse(first & news.issue_keys("다니엘 존슨 96세로 별세"))
+
     def test_krx_calendar_excludes_weekends_holidays_and_year_end(self):
         for day in ['2026-11-14', '2026-11-15', '2026-05-01', '2026-05-05', '2026-12-25', '2026-12-31']:
             self.assertFalse(news.is_trading_day(day), day)

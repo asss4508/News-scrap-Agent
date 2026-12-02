@@ -9,6 +9,7 @@ from daily_news_schedule import SEND_TIME
 REPO = "asss4508/News-scrap-Agent"
 DAILY = "daily_news.yml"
 HOURLY = "hourly_news.yml"
+LINK = "bot_link_summary.yml"
 KST = timezone(timedelta(hours=9))
 ACTIVE = {"queued", "in_progress", "requested", "pending", "waiting"}
 
@@ -31,6 +32,8 @@ def ledger(filename):
 def needs_job(workflow, now):
     now = now.astimezone(KST)
     today = now.date().isoformat()
+    if workflow == LINK:
+        return True
     if workflow == DAILY:
         target = datetime.combine(now.date(), SEND_TIME, tzinfo=KST)
         if now < target - timedelta(minutes=15):
@@ -58,14 +61,14 @@ def arm(workflow, now):
                              f"?branch=main&status={status}&per_page=1"))
         if runs["total_count"] > 0:
             return
-    gh("workflow", "run", workflow, "--ref", "main", "--repo", REPO,
-       "-f", "scheduled_session=true")
+    inputs = [] if workflow == LINK else ["-f", "scheduled_session=true"]
+    gh("workflow", "run", workflow, "--ref", "main", "--repo", REPO, *inputs)
     print(f"Requested {workflow}", flush=True)
 
 
 def main():
     failed = False
-    for workflow in (DAILY, HOURLY):
+    for workflow in (LINK, DAILY, HOURLY):
         try:
             arm(workflow, datetime.now(KST))
         except Exception as exc:

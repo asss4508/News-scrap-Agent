@@ -83,13 +83,20 @@ def persist_history():
 
 
 def collect_and_send():
-    result = subprocess.run(
-        [sys.executable, str(ROOT / "pharma-news/scripts/send_hourly_news.py")],
-        cwd=ROOT, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
-        timeout=COLLECTION_BUDGET.total_seconds(),
-    )
+    try:
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "pharma-news/scripts/send_hourly_news.py")],
+            cwd=ROOT, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT,
+            timeout=COLLECTION_BUDGET.total_seconds(),
+        )
+    except subprocess.TimeoutExpired:
+        persist_history()
+        raise
     print(result.stdout, end="", flush=True)
-    result.check_returncode()
+    if result.returncode:
+        # The first Telegram post may already have a receipt when the second fails.
+        persist_history()
+        result.check_returncode()
     lines = result.stdout.splitlines()
     if not lines or lines[-1] not in ("HOURLY_RESULT=sent", "HOURLY_RESULT=partial", "HOURLY_RESULT=no_article", "HOURLY_RESULT=outside_window", "HOURLY_RESULT=market_closed"):
         raise RuntimeError("News sender did not report a recognized outcome")

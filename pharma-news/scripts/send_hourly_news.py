@@ -473,9 +473,13 @@ def issue_keys(title):
         'launch': ('출시', '공개', '양산', '상용화'),
         'earnings': ('실적', '영업이익', '흑자', '적자'),
     }
-    return {f'{sector}/{event}' for sector, words in sectors.items()
+    keys = {f'{sector}/{event}' for sector, words in sectors.items()
             if any(word in text for word in words)
             for event, words in events.items() if any(word in text for word in words)}
+    subject = re.search(r'([가-힣]{2,8}\s+[가-힣]{2,8})\s*[,·]?\s*(?:(?:향년\s*)?\d{1,3}세(?:로|에)?\s*)?(?:별세|사망|타계)', title)
+    if subject:
+        keys.add("obituary/" + subject[1])
+    return keys
 
 
 def load_sent_articles():

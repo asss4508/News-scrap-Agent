@@ -1,14 +1,18 @@
 import os
 import re
+import asyncio
+import json
+import sys
 from html import escape
+from pathlib import Path
 from urllib.parse import urlparse, parse_qs
 import requests
 from bs4 import BeautifulSoup
 import anthropic
 from telegram import Update
+from telegram.error import BadRequest
 from telegram.ext import Application, MessageHandler, filters, ContextTypes
 
-TELEGRAM_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
 
 HEADERS = {
@@ -87,7 +91,7 @@ def fetch_article_page(url):
     return title, text[:3000]
 
 def summarize(title, body, url):
-    client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY)
+    client = anthropic.Anthropic(api_key=ANTHROPIC_API_KEY, timeout=40, max_retries=1)
 
     prompt = f"""다음 기사를 읽고 아래 형식으로만 출력해. 다른 설명 없이 형식 그대로만.
 
@@ -122,7 +126,34 @@ def summarize(title, body, url):
         max_tokens=800,
         messages=[{"role": "user", "content": prompt}]
     )
-    return msg.content[0].text.strip() + f"\n\n{url}"
+    return msg.content[0].text.strip() + "\n\n" + escape(url)
+
+
+def article_reply(title, body, url):
+    if ANTHROPIC_API_KEY:
+        try:
+            return summarize(title, body, url), "model"
+        except anthropic.APIError as exc:
+            print(f"Summary provider unavailable: {type(exc).__name__}", flush=True)
+    sentences = re.split(r'(?<=[.!?。])\s+', body.strip())
+    excerpt = " ".join(sentences[:2])[:350]
+    return f"<b>{escape(title or '기사')}</b>\n\n원문 발췌\n{escape(excerpt)}\n\n{escape(url)}", "excerpt"
+
+
+def check_summary():
+    records = json.loads((Path(__file__).resolve().parents[2] / 'data/hourly_sent_articles.json').read_bytes())
+    urls = [row['url'] for row in reversed(records) if urlparse(row['url']).hostname == 'n.news.naver.com']
+    for url in urls[:5]:
+        try:
+            title, body = fetch_article(url)
+        except ArticleUnavailable:
+            continue
+        result, mode = article_reply(title, body, url)
+        if not result.strip() or escape(url) not in result:
+            raise RuntimeError("Article reply incomplete")
+        print(f"SUMMARY_CHECK={mode}", flush=True)
+        return
+    raise RuntimeError("Recent public articles unavailable")
 
 async def on_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     text = update.message.text or ""
@@ -130,18 +161,19 @@ async def on_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     if not urls:
         return
 
-    if not ANTHROPIC_API_KEY:
-        await update.message.reply_text("요약 서비스 설정을 확인해야 합니다. 관리자에게 문의해 주세요.")
-        return
-
     status = await update.message.reply_text("기사의 핵심 내용을 정리하고 있습니다.")
     try:
-        title, body = fetch_article(urls[0])
+        title, body = await asyncio.to_thread(fetch_article, urls[0])
         if not title and not body:
             await status.edit_text("기사 본문을 불러오지 못했습니다. 원문 링크가 열리는지 확인해 주세요.")
             return
-        result = summarize(title, body, urls[0])
-        await status.edit_text(result, parse_mode="HTML", disable_web_page_preview=True)
+        result, _ = await asyncio.to_thread(article_reply, title, body, urls[0])
+        try:
+            await status.edit_text(result, parse_mode="HTML", disable_web_page_preview=True)
+        except BadRequest as exc:
+            if 'parse entities' not in str(exc).lower():
+                raise
+            await status.edit_text(BeautifulSoup(result, 'html.parser').get_text(), disable_web_page_preview=True)
     except ArticleUnavailable:
         await status.edit_text(
             '이 기사는 현재 자동 요약이 어려워 원문 링크로 안내드립니다.\n\n' + escape(urls[0]),
@@ -151,10 +183,13 @@ async def on_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
         await status.edit_text("기사 요약을 완료하지 못했습니다. 잠시 후 링크를 다시 보내 주세요.")
 
 def main():
-    app = Application.builder().token(TELEGRAM_TOKEN).build()
+    app = Application.builder().token(os.environ["TELEGRAM_BOT_TOKEN"]).build()
     app.add_handler(MessageHandler(filters.TEXT & filters.Regex(r'https?://'), on_message))
     print("링크 요약 봇 실행 중...")
     app.run_polling()
 
 if __name__ == "__main__":
-    main()
+    if sys.argv[1:] == ["--check-summary"]:
+        check_summary()
+    else:
+        main()

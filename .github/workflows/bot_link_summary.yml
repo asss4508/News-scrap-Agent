@@ -16,6 +16,7 @@ jobs:
     timeout-minutes: 355
     permissions:
       contents: read
+      actions: write
     env:
       PYTHONUNBUFFERED: "1"
     steps:
@@ -23,6 +24,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: main
+          persist-credentials: false
 
       - name: Python 설치
         uses: actions/setup-python@v5
@@ -57,4 +59,12 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         # Gracefully release Telegram polling before the runner timeout.
-        run: timeout --preserve-status --signal=TERM --kill-after=5m 320m python -u pharma-news/scripts/bot_link_summary.py
+        id: poll
+        run: |
+          timeout --preserve-status --signal=TERM --kill-after=5m 320m python -u pharma-news/scripts/bot_link_summary.py
+          if (( SECONDS >= 19000 )); then echo 'handoff=true' >> "$GITHUB_OUTPUT"; fi
+      - name: 다음 수신기 시작
+        if: steps.poll.outputs.handoff == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run bot_link_summary.yml --repo "$GITHUB_REPOSITORY" --ref main

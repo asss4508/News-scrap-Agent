@@ -1,0 +1,67 @@
+name: ASHE IS 발송 점검
+on:
+  schedule:
+    - cron: '24 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      verify_summary:
+        description: "공개 기사 1건으로 실제 요약 경로만 점검"
+        type: boolean
+        default: false
+permissions: {}
+jobs:
+  monitor:
+    if: ${{ !inputs.verify_summary }}
+    concurrency:
+      group: ashe-news-watchdog
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 335
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'exchange-calendars>=4.12,<5'
+      - name: 발송 이력과 수신기 점검
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          until_time=$((SECONDS + 18000))
+          while (( SECONDS < until_time )); do
+            if python pharma-news/scripts/recover_news_schedule.py; then
+              echo "Delivery check completed at $(date -u +%FT%TZ)"
+            else
+              echo "::warning::One or more checks failed. Retrying in five minutes."
+            fi
+            sleep 300
+          done
+      - name: 다음 점검 작업 예약
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run news_watchdog.yml --repo "$GITHUB_REPOSITORY" --ref main
+  verify:
+    if: ${{ inputs.verify_summary }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install 'python-telegram-bot>=20.0' anthropic requests beautifulsoup4
+      - name: 실제 기사 읽기 및 요약 검증
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python pharma-news/scripts/bot_link_summary.py --check-summary

@@ -1,809 +1,88 @@
-[2026-12-05 00:05] 존경하는 오광봉 할아버지
+[2026-12-06 00:31] 아파트 관리비의 숨겨진 폭탄, 지하주차장 (feat 아파트 이야기 7)
 
 📝 핵심적 본문 요약
-작성자는 장거리 통근 시간을 독서로 채울 계획을 세웠다. 펩트론 투자 과정에서 휴대폰 중독과 정보의 질 저하를 경험하고 영화 감상 등 기존 취미를 상실했다. 투자 성과와 무관하게 소중한 가치를 지키려는 태도를 강조했다.
-(#아웃스포큰 #cuteallen3)
-
-✨(In)sight
-펩트론 투자 열기를 휴대폰 의존과 정보 과부하 측면에서 접근할 필요가 있다. 주가 변동성 확대 국면에서 개인 투자자의 심리적 비용과 시간 배분 왜곡이 관찰되며, 이는 실적 기대감이 만들어낸 과열 수요의 부작용으로 해석된다. 바이오 계약 기대감은 펀더멘털 확인 전까지 변동성이 크므로, 여타 성장주와 비교해 현금흐름 가시성과 계약 구조를 냉정히 점검해야 한다. 독서와 기록 같은 대체 행위가 투자 판단의 균형을 회복하는 수단으로 부각된다.
-
-#펩트론 #바이오주 #투자심리 #변동성 #포트폴리오관리
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/cuteallen3/224504568477)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 00:12] [Statista] 미국에서 난방유 비용이 더욱 비싸질 전망이다.
-Heating With Oil to Become Even More Costly in the U.S.
-
-에너지정보청(EIA)은 겨울 연료 전망 보고서에서 유가와 전기요금 상승으로 많은 소비자들의 이번 겨울 난방비가 오를 것이라고 밝혔다. 전기로 난방을 하는 미국 가구의 40%는 지난겨울 대비 평균 4%의 요금 상승이 예상되며, 석유로 난방을 하는 가구는 평균 21%의 큰 폭 상승이 예상된다. 다만 후자는 주로 북동부에 위치한 미국 가구의 3%에만 해당된다. 천연가스 난방은 연료 가격 하락으로 이번 겨울철 평균 9% 저렴해질 전망이다. 10월 초 전망치 발표 이후 트럼프 행정부는 가격 상승을 완화하기 위해 국가 전략 난방유 비축분에서 30만 배럴 이상을 대출할 계획이라고 발표했으며, 이는 예상되는 비용 급등을 어느 정도 완충할 수 있을 것이다. 우크라이나와 이란의 전쟁은 모두 금수 조치, 해상 봉쇄, 기반시설 파괴로 인한 석유 부족을 초래했다. 유가 변동은 세계화된 시장에서 휘발유나 난방유 가격 등을 통해 소비자들에게 빠르게 전가되고 있다. 이전에 난방유 소비자들은 코로나19 팬데믹이 세계 석유 수요를 급감시키면서 비용이 크게 하락한 경험을 했다. 가스와 전기의 경우, 장기 도매 계약으로 인해 가격 변동이 소비자들에게 전면적으로 타격을 주는 것이 지연되고 있지만, 현물 시장(공급업체가 단기간에 에너지를 구매할 수 있는 곳)에서 빠르게 상승하는 가격은 요금을 소폭 끌어올릴 수 있다. 보고서에는 천연가스와 전기의 지역별 세부 내역이 포함되어 있으며, 북동부와 중서부의 가스 난방 가구는 이번 시즌 650~870달러를 지불할 것으로 예상되는 반면, 서부와 남부 가구는 522~587달러를 지출할 것으로 나타났다. 전기 난방의 경우 북동부에서 1,612달러, 중서부에서 1,363달러, 서부와 남부에서는 약 1,100달러 수준으로 훨씬 높은 비용이 예상된다. 미국의 평균 난방유 지출은 석유 사용이 추운 북동부에 집중되어 있어 일반적으로 이미 더 높다. 2026/27 시즌에는 2,179달러에 달할 것으로 예상된다. 이 차트는 연료 유형별로 겨울철 미국 가구의 평균 난방 지출을 보여준다.
-High prices for oil and electricity will raise heating costs for many consumers this winter, the Energy Information Administration reports in its Winter Fuels Outlook. The 40 percent of American homes using electricity to heat are expected to see prices go up by an average 4 percent compared to last winter, while those homes heated with oil will see a hefty increase of 21 percent on average. However, the latter applies only to 3 percent of U.S. homes, mainly in the Northeast. Heating with natural gas is projected to be on average 9 percent cheaper this winter season due to cheaper prices for the fuel.After the release of the forecast in early October, the Trump administration announced it was planning to loan out more than 300,000 barrels from the country's strategic heating oil reserve to mitigate price increases, which could cushion the projected cost spikes to some degree. Both the wars in Ukraine and in Iran have led to oil shortages due to embargoes, shipping blockades and the destruction of infrastructure. Oil price fluctuations are being quickly passed on to consumers in the globalized market, for example through gasoline or heating oil prices. Previously, heating oil consumers had experienced a big dip in cost due to the Covid-19 pandemic slashing global oil demand. In the case of gas and electricity, longer-running wholesale contracts are delaying price swings hitting consumers with full force, even though quickly rising prices in the spot market (where providers can buy energy on short notice) can caused prices to tick up. The report includes regional breakdowns for natural gas and electricity, showing that gas heating households in the Northeast and Midwest are projected to pay $650-$870 for the season, while those in the West and South will shell out between $522-$587. For electric heating, costs are expected to hit a much higher $1,612 in the Northeast, $1,363 in the Midwest and a tamer price point around $1,100 in the West and the South.Average heating oil expenditures are usually already higher in the U.S. as oil use is concentrated in the colder Northeast. They are expected to hit $2,179 for the 2026/27 season.This chart shows the average U.S. ho
-
-[📜📜📜**본문보기**📜📜📜](https://www.statista.com/chart/28463/us-household-expenditure-on-heating-by-winter-season/?utm_souce=Blog&utm_medium=RSS)
-
-[2026-12-05 00:40] 내가 이념에 매몰되지 말라고 강조하는 이유가 바로 이것에 있음. 이익부터 챙기라니까
-
-[2026-12-05 00:43] 일본 엔화가 요즘 왜 이럴까?
-
-📝 핵심적 본문 요약
-일본 정부가 21조3000억엔 규모 추경과 식료품 소비세 인하를 담은 재정확장정책을 추진한다. 국채 발행이 늘어나는 가운데 인플레이션으로 명목 GDP가 커지며 총부채비율이 낮아질 것이라는 전망이 나온다. 엔화 약세로 수입물가 상승 압력도 함께 커지는 상황이다.
+지하주차장 상부 방수층 손상과 철근 부식이 아파트 관리비의 새로운 부담 항목으로 부상하고 있다. 정원과 산책로 아래 매설된 방수층은 전면 교체 시 조경 철거와 복구 비용이 방수공사 자체를 초과할 수 있다. 장기수선충당금 항목에 상부 방수공사가 반영되지 않은 단지가 다수여서 향후 대규모 특별분담금 부과 가능성이 제기된다.
 (#메르 #ranto28)
 
 ✨(In)sight
-일본의 재정확장은 적자국채 발행 확대와 감세를 동시에 진행하는 구조로, 명목 GDP 성장을 통한 부채비율 완화 가설에 의존한다. 미국과 영국이 부채비율 상승 국면에 있는 것과 대조적으로 일본은 인플레이션을 활용한 부채 축소 경로를 선택한 셈이다. 다만 엔화 약세에 따른 수입물가 급등이 실질 소비를 압박할 경우 세수 확대 효과는 기대만큼 나타나지 않을 수 있다. 지금 유효한 투자 관점은 재정 지출이 증시와 내수 인프라로 유입되는 단기 모멘텀과, 국채금리 상승이 금융주에 미치는 영향의 대조에 있다.
+지하주차장 방수와 철근 부식은 준공 후 20~30년이 지난 노후 단지에서 일시에 터지는 비용 구조다. 장기수선충당금 적립률은 세대당 월 1만~3만원 수준에 머무는데, 상부 방수층 전면 교체와 조경 복구를 합치면 수십억원대 공사비가 발생해 적립금만으로는 충당이 어렵다. 재건축 기대감이 높은 강남권 단지와 달리 노후 중소 단지일수록 특별분담금 부담이 관리비 상승으로 직결되는 구조이며, 정비사업 지연 시 유지보수 비용 전가가 심화된다는 가설을 세울 수 있다.
 
-#일본재정확장 #엔화약세 #국채발행 #인플레이션 #소비세인하
+#아파트관리비 #지하주차장방수 #장기수선충당금 #노후아파트 #특별분담금
 
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/ranto28/224504083345)
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/ranto28/224505110422)
 ※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
 
-[2026-12-05 01:12] [Visualcapitalist] 순위: 담수와 경작지가 가장 많은 국가
-Ranked: The Countries With the Most Freshwater and Cropland
+[2026-12-06 01:00] [태린이아빠 주식투자] 2026.12.05 리스크관리 기준이 필요하다면 이 영상을 한번 보세요
 
-브라질은 미국과 중국을 합친 것보다 더 많은 재생 가능한 담수를 보유하고 있다. 물과 경작지가 가장 풍부한 세계 국가들이 어떻게 비교되는지 살펴보라.
-Brazil has more renewable freshwater than the U.S. and China combined. See how the world’s richest countries in water and arable land compare.
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=odMx78NKTrg)
 
-[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/ranked-the-countries-richest-in-water-and-land-resources/)
+[2026-12-06 01:20] [Visualcapitalist] 지도로 보는 미국 각 주에서 가장 사랑받는 맥주
+Mapped: America’s Favorite Beer in Every State
 
-[2026-12-05 01:36] **📝. SK하이닉스, 450억 달러 규모 뉴욕주 낸드 공장 계획 철회**
-__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+버드 라이트도 버드와이저도 가장 많은 주에서 1위를 차지하지 않는다. 미국인들이 가장 즐기는 맥주와 그 인기 뒤에 숨은 지역적 패턴을 살펴보자.
+Neither Bud Light nor Budweiser leads the most states. Explore America’s favorite beers and the regional patterns behind their popularity.
 
-SK HYNIX DROPS $45B NAND FACTORY PLAN IN UPSTATE NEW YORK.
+[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/mapped-americas-favorite-beer-in-every-state/)
 
-코멘트:
-미국 반도체법 보조금과 공급망 재편 유인에도 불구하고 낸드 가격 사이클과 수익성 악화가 투자 결정을 뒤집은 사례다. 이는 대규모 보조금이 시장 수급과 기업 현금흐름을 이기지 못한다는 신호로, 미국의 첨단 메모리 자국 생산 유도 전략이 비용 구조와 수요 변동성에 직면했음을 보여준다.
+[2026-12-06 01:34] 중국 직장인 : ai로 인한 생산성 향상은 없어 ㅆㅂ ㅋㅋ.jpg
+https://aagag.com/issue/?idx=1674941
 
-#SK하이닉스 #낸드 #반도체공장 #미국반도체법 #공급망
+근데 똑같에.
 
-[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22SK%ED%95%98%EC%9D%B4%EB%8B%89%EC%8A%A4%2C%20450%EC%96%B5%20%EB%8B%AC%EB%9F%AC%20%EA%B7%9C%EB%AA%A8%20%EB%89%B4%EC%9A%95%EC%A3%BC%20%EB%82%B8%EB%93%9C%20%EA%B3%B5%EC%9E%A5%20%EA%B3%84%ED%9A%8D%20%EC%B2%A0%ED%9A%8C%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-04%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+C언어가 나왔을 때도
 
-(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1090605))
+누군가는 미사일 탄도 계산을 빨리 할 수 있어서 좋았고
+누군가는 게임을 만들 수 있어서 좋았고.
 
-[2026-12-05 02:36] [Visualcapitalist] 2027년 글로벌 전망 시리즈 첫 살펴보기
-A First Look at the 2027 Global Forecast Series
+[2026-12-06 01:40] 남자가 어린 여자를 좋아하는 진짜 이유.jpg
+https://aagag.com/issue/?idx=1674922
 
-비주얼 캐피털리스트는 글로벌 전망 시리즈의 일환으로 수천 건의 전문가 예측을 분석하여 리더들이 다가오는 한 해를 헤쳐 나갈 수 있도록 돕습니다.
-Visual Capitalist analyzes thousands of expert predictions as part of the Global Forecast Series, helping leaders navigate the year ahead.
+디카프리오피셜 미만잡.
 
-[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/search-expert-predictions-for-2027/)
+[2026-12-06 03:27] [Visualcapitalist] 차트: 스트리밍 가격이 출시 이후 얼마나 올랐는가
+Charted: How Much Streaming Prices Have Risen Since Launch
 
-[2026-12-05 02:36] [Visualcapitalist] 차트: 사이버 공격자들이 침투 후 얼마나 빠르게 움직이는가
-Charted: How Fast Cyber Attackers Move After Getting In
+2026년 주요 스트리밍 서비스의 월 비용과 넷플릭스, 디즈니+, 기타 서비스 출시 이후 구독료가 얼마나 인상되었는지 살펴보세요.
+Explore the monthly cost of major streaming services in 2026 and how subscription prices have increased since Netflix, Disney+, and others launched.
 
-사이버 범죄자들이 네트워크상에서 첫 거점을 확보한 뒤 다른 시스템으로 이동하는 데 걸리는 평균 시간이 2021년 98분에서 현재 29분으로 줄었다.
-Cybercriminals now take an average of 29 minutes to move from their first foothold to other systems on a network, down from 98 minutes in 2021.
+[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/cost-of-streaming-services-2026/)
 
-[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/sp/ig02-how-fast-cyber-attackers-move/)
+[2026-12-06 04:52] [Visualcapitalist] 미국에서 교통사고로 사망할 가능성이 가장 높은 사람은 누구인가?
+Who Is Most Likely to Die in a Crash in America?
 
-[2026-12-05 04:01] [Visualcapitalist] 순위: 연도별 미국 최대 음악 스타 (2022–2026)
-Ranked: America’s Biggest Music Stars by Year (2022–2026)
+미국 도로에서 누가 가장 위험에 노출되어 있는가? 연령과 성별에 따른 미국의 교통사망률을 살펴보고, 왜 남성이 더 높은 사망률에 직면하는지 알아본다.
+Who is most at risk on America's roads? Explore U.S. traffic death rates by age and sex, and why men face higher fatality rates.
 
-2022년부터 2026년까지 테일러 스위프트의 차트 장악력부터 컨트리 음악의 부상에 이르기까지 미국에서 가장 인기 있는 음악 아티스트들을 살펴보세요.
-Explore America's most popular music artists from 2022 to 2026, from Taylor Swift's chart dominance to the rise of country music.
+[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/who-is-most-likely-to-die-in-a-crash-in-america/)
 
-[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/americas-most-popular-music-artists/)
-
-[2026-12-05 04:13] 인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료
-
-📝 핵심적 본문 요약
-인텔이 대면적 AI 반도체용 첨단 패키징 EMIB-T의 첫 고객사 테이프 아웃을 완료하고 내년 양산을 준비한다. 삼성전자와 SK하이닉스, 마이크론 등 메모리 3사 HBM 검증도 마쳤다. 레티클 9배 크기 패키지 양산이 가능한 기업은 인텔이 유일하다.
-(#천상천하 #jkhan012)
-
-✨(In)sight
-인텔 EMIB-T의 첫 고객사 테이프 아웃은 TSMC CoWoS 중심의 AI 패키징 공급망에 균열을 낼 변수다. 가설은 대면적 패키징 병목이 해소될수록 HBM 3사 수요가 분산된다는 것이다. 다만 테이프 아웃은 설계 확정 단계로 초기 수율과 고객 채택률이 실적을 좌우할 것이다. 검증 완료와 양산 램프 사이 간극이 기대감과 실적을 가르는 핵심 지표다.
-
-#인텔 #EMIBT #HBM #AI반도체패키징 #TSMC경쟁
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jkhan012/224504683509)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 04:45] 젠슨 황 여파로 거세지는 中 수출 통제…삼성·SK도 영향권
-
-📝 핵심적 본문 요약
-젠슨 황 엔비디아 CEO가 미 상원 청문회에서 중국향 AI 반도체 밀수 가능성을 처음 인정했다. 미 상무부 책임론이 제기되고 대중 수출 규제가 강화되는 가운데 엔비디아 칩 출하 지연이 발생하고 있다. 다만 삼성전자, SK하이닉스 등 국내 메모리 기업에 대한 단기 영향은 제한적이다. 전체 AI 인프라 주문량이 여전히 견조하기 때문이다.
-(#천상천하 #jkhan012)
-
-✨(In)sight
-엔비디아 수출 규제 리스크는 HBM 공급 비중이 55%에서 42%로 낮아지는 추세와 맞물려 실적보다 기대감에 기반한 변동성으로 해석된다. 삼성전자와 SK하이닉스는 중국 CSP의 eSSD 축소에도 구글 등 비엔비디아 진영의 대체 수요가 이를 상쇄하는 구조다. 전체 AI 메모리 시장의 공급 부족 유지가 핵심 변수이며, 단기 조정은 수요 재배치이지 사이클 훼손이 아니다. 따라서 지금 유효한 관점은 규제 헤드라인이 아닌 공급량 데이터 추이다.
-
-#엔비디아 #HBM #삼성전자 #SK하이닉스 #AI메모리
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jkhan012/224504685934)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 05:00] [단기예보] 기상청 통보문
-2026년 12월 05일 (토)요일 05:00 발표□ (종합) 오늘부터 전국 돌풍과 천둥.번개 동반 강하고 많은 비, 강풍/풍랑 유의
+[2026-12-06 05:00] [단기예보] 기상청 통보문
+2026년 12월 06일 (일)요일 05:00 발표□ (종합) 남부지방 중심 돌풍과 천둥.번개 동반 많은 비, 강풍/풍랑 유의
  
-○ (오늘, 5일) 전국 대체로 흐림,
-   아침(06~09시)에 충남서해안과 전북서해안, 전남광주, 제주도 비 시작, 오전(09~12시)에 수도권과 강원내륙, 그 밖의 충청권과 전북, 경상권, 오후(12~18시)부터 그 밖의 전국 비 확대
+○ (오늘, 6일) 전국 흐리고 곳에 따라 비(강원북부 높은 산지 비 또는 눈),
+   낮(12~15시)까지 중부지방(강원동해안.산지 제외) 중심 소강상태 보이는 곳 많겠음,
+   낮(12~15시)까지 중부지방 곳에 따라 0.1mm 미만 빗방울
  
-○ (내일, 6일) 전국 흐리고 비, 
-   오전(06~12시)부터 오후(12~18시) 사이 수도권과 강원내륙, 오전(06~12시)에 충청권 중심 소강상태 보이는 곳 있겠음
- 
-○ (모레~글피, 7~8일) 전국 흐리고 비(8일 강원 높은 산지(해발고도 1,000m 이상) 비 또는 눈), 
-   모레 늦은 밤(21~24시)부터 글피 이른 새벽(00~03시) 사이 소강상태 보이는 곳 많겠음
-
-* 예상 강수량(5~6일)
-- (수도권) 서울.인천.경기: 30~80mm(많은 곳 경기남부 100mm 이상)/ 서해5도: 20~60mm
-- (강원도) 강원도: 30~100mm(많은 곳 강원동해안.산지 120mm 이상)
-- (충청권) 대전.세종.충남, 충북: 30~80mm(많은 곳 100mm 이상)
-- (전라권) 전북: 50~100mm(많은 곳 120mm 이상)/ 전남광주: 30~80mm(많은 곳 100mm 이상)
-- (경상권) 대구.경북, 부산.울산.경남: 30~80mm(많은 곳 100mm 이상)/ 울릉도.독도: 20~60mm
-- (제주도) 제주도: 20~80mm(많은 곳 산지 120mm 이상)
-
-* 예상 강수량(7일)
-- (수도권) 서울.인천.경기: 5~10mm/ 서해5도: 5mm 안팎
-- (강원도) 강원동해안.산지: 10~40mm/ 강원내륙: 5~10mm
-- (충청권) 충북: 5~20mm/ 대전.세종.충남: 5~10mm 
-- (전라권) 전남광주: 5~30mm/ 전북: 5~20mm
-- (경상권) 경남남해안, 경북동해안.북동산지: 10~40mm/ 부산.울산.경남내륙, 대구.경북내륙: 5~20mm/ 울릉도.독도 5mm 안팎
-- (제주도) 제주도: 10~40mm
-
-
-※ 특보 및 예비특보 발표현황은 아래의 사이트를 참고하시기 바랍니다.
-- 기상청 날씨누리(www.weather.go.kr)
-- 방재기상정보시스템(afso.kma.go.kr)
-※ 특정관리해역 특보현황(afso.kma.go.kr/m/wrnSpec.jsp)
-
-[2026-12-05 05:54] [내일은 투자왕 - 김단테] 나스닥 하락....오픈AI 매출 부진보다 더 큰 문제??
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=kJDeVJR4YQM)
-
-[2026-12-05 07:19] [Dr.J's Insight] 젠슨 황의 스캔들이 쏘아 올린 '반도체규제 4법', SK하이닉스는 왜 59조원 뉴욕 공장을 접었나
-
-📝 핵심적 본문 요약
-미 의회가 추진하는 반도체규제 4법은 칩 보안법, AI 오버워치법, 매치법, 원격접근보안법으로 구성된다.젠슨 황 엔비디아 CEO의 밀반출 인정이 규제 입법의 방아쇠가 됐다.국방수권법 편입을 통해 연내 처리가 추진되며 실질 적용은 2027년 하반기 이후로 전망된다.SK하이닉스는 다롄 장비 반입 차단과 자금 조달 구조 붕괴로 59조원 규모 뉴욕 공장 계획을 철회했다.4법은 밀수 비용을 높이는 데 그쳐 합법적 우회로와 중국 자체 장비 대체를 막지 못한다.메모리 경기 피크론과 맞물려 중국향 낸드와 범용 D램 수요 위축이 먼저 나타날 전망이다.
-(#여의도_밤안개 #bsj7000)
-
-✨(In)sight
-규제 강도 심화와 중국 수요 이탈이 겹치며 메모리 업종의 실적 기대가 흔들리는 국면이다.가설은 4법이 밀수 차단보다 중국 데이터센터 증설 둔화를 통해 HBM과 SSD 수요를 먼저 훼손한다는 것이다.트렌드포스와 모건스탠리 데이터가 낸드 계약가 하락 전환과 D램 가격 피크를 뒷받침한다.실적 근거보다 규제 기대감이 주가 변동을 키우는 상황에서 장기계약 고객 구성과 미국 투자 확약 조건을 대조해 중국 의존도 축소 속도를 점검할 필요가 있다.
-
-#반도체규제4법 #SK하이닉스 #메모리피크론 #중국수출통제 #엔비디아
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/bsj7000/224504729187)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 07:29] 엔비디아 분기 보고서 제출 지연, 오픈AI 매출 정체. 반도체지수 6.6% 급락
-
-📝 핵심적 본문 요약
-엔비디아 분기보고서 제출 지연 보도로 주가가 7%대 급락했고 필라델피아 반도체지수는 6.59% 하락했다. 오픈AI 연환산 매출이 두 달째 500억 달러 근처에서 정체되며 내부 목표를 20%가량 밑돈다는 소식도 AI 인프라주를 끌어내렸다. 트럼프는 엔비디아를 감쌌으나 공화당은 청문회와 소환장 의결로 압박 수위를 높였고, 11월 고용지표 부진까지 겹쳤다.
-(#pokara61 #pokara61)
-
-✨(In)sight
-반도체 업종 전반의 조정 국면에서 엔비디아 낙폭이 상대적으로 제한된 점은 매출 구성이 GPU 하드웨어 판매에 집중된 비즈니스 모델의 특성에서 비롯된 것으로 추정된다. 코어위브와 오라클이 데이터센터 투자 계획 선행 의존 구조로 더 크게 흔들린 것과 대조하면, 하락의 본질은 실적 훼손이 아니라 서류 제출 지연과 정치 리스크에 따른 기대 심리 할인으로 판단된다. 보고서 제출 결과와 정책 회의 및 파운드리 실적을 확인한 뒤 대응 여부를 정하는 접근이 유효하다.
-
-#엔비디아 #반도체지수 #오픈AI #분기보고서 #AI인프라
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/pokara61/224504732603)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 07:45] **1.📚 Top 리포트**(12-05 07:45 기준)
-
-** ────── ▼ 클릭 후 확인 ──────**
-
-🏆. , Market Weekly Check ME up!
-다올투자증권(2026-11-20) [[링크](https://m.stock.naver.com/research/economy/14050)]
-조회수: 19,809
-
-🥈. , [11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다
-유안타증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14057)]
-조회수: 15,900
-
-🥉. , 신한 FX Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14056)]
-조회수: 15,381
-
-🎖️. , 신한 Econ Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14055)]
-조회수: 15,083
-
-✋. , 11/23, Kiwoom Morning Letter
-키움증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14053)]
-조회수: 13,598
-
-6️⃣. 한화에어로스페이스, 2024년을 떠올리게 하는 2027년
-한화투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/company/98621)]
-조회수: 10,983
-
-7️⃣. , Eugenes FICC Update
-유진투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11620)]
-조회수: 10,880
-
-8️⃣. , 채권 Daily (2026.11.27)
-유안타증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11621)]
-조회수: 10,874
-
-9️⃣. , 채권 Daily (2026.11.25)
-유안타증권(2026-11-25) [[링크](https://m.stock.naver.com/research/debenture/11608)]
-조회수: 9,620
-
-🔟. , Daily Bond Morning Brief(2026.11.27)
-다올투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11619)]
-조회수: 9,560
-
-출처: [📍네이버증권 리서치](https://stock.naver.com/research)
-Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
-
-[2026-12-05 07:51] [티타임즈TV] 왜 오프라인 공룡들이 AI 쇼핑 더 잘할까?
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=yfWMw7eCpB8)
-
-[2026-12-05 07:52] [Dr.J's Insight] 낸드(NAND)가 먼저 꺾였다: 메모리 잔치의 끝인가, 2막의 시작인가?
-
-📝 핵심적 본문 요약
-2026년 11월 범용 낸드 계약가격이 23개월 만에 하락하고 현물가격은 한 달 새 20% 급락했다. 소비자용 PC·스마트폰 수요 위축과 YMTC 물량 공세가 겹친 결과다. 반면 D램은 8개월 연속 상승세를 이어가며 낸드와 상반된 흐름을 보였다.
-(#여의도_밤안개 #bsj7000)
-
-✨(In)sight
-낸드 가격 하락은 AI 수요 붕괴가 아니라 소비자 시장 가격 저항과 YMTC 증설이 만든 양극화형 조정이다. D램 과점 구조와 HBM 웨이퍼 블랙홀은 낸드와 다른 가격 방어력을 보여주며, eSSD 비중 65%를 웃도는 삼성전자와 SK하이닉스는 샌디스크와 키옥시아 대비 충격이 제한적이다. 다만 SK하이닉스의 실질 리스크는 가격이 아니라 다롄 공장 장비 허가와 미국 관세라는 지정학 청구서이며, 낸드 전업사의 주가 폭락은 피크 가격을 영원으로 계산한 밸류에이션 정상화 과정으로 해석된다.
-
-#낸드가격하락 #YMTC #메모리피크론 #eSSD #지정학리스크
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/bsj7000/224504738763)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 07:54] 일론 머스크의 뇌 임플란트, 뉴럴링크 근황
-
-📝 핵심적 본문 요약
-뉴럴링크는 2026년 들어 시술 방식을 경막 비절개로 전환하고 3000채널 임플란트 이식에 성공했다. 미국 FDA는 루게릭병 환자 대상 피벗 임상을 승인해 상용화 절차가 개시됐다. 삼성전자 파운드리가 양방향 차세대 칩을 공급하며 중국도 군사 목적 뇌 임플란트 개발을 확대하고 있다.
-(#메르 #ranto28)
-
-✨(In)sight
-뉴럴링크의 3000채널 양방향 칩 전환은 삼성전자 파운드리의 4나노 수주와 맞물려 적자 사업부의 수익성 개선 기대를 자극하는 국면이다. TSMC 단방향 칩 대비 촉감 피드백과 시력 복원까지 확장되는 구조는 단기 매출보다 머스크 협업 확대라는 기대감이 주가에 선반영되는 성격이 강하다. 판매 허가까지 2~3년이 소요되는 규제 일정과 5만 달러 초기 가격은 실적보다 모멘텀 중심의 접근이 유효함을 시사한다.
-
-#뉴럴링크 #삼성전자파운드리 #뇌임플란트 #BCI #양방향칩
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/ranto28/224504751534)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 07:55] 약한 고리부터 박살..
-
-[2026-12-05 07:56] **📝. 엔비디아, 10-Q 보고서 미 국증위에 지연 제출**
-__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
-
-🔴 NVIDIAFILES NON-TIMELY 10-Q WITH US SEC
-
-코멘트:
-10-Q 지연 제출은 단순 서류 문제를 넘어 기업의 내부 통제와 재무 보고 체계에 대한 시장의 신뢰를 시험하는 신호다. 글로벌 AI 반도체 공급망의 핵심 축인 엔비디아의 회계 투명성 논란은 밸류체인 전반의 리스크 프리미엄 재조정으로 이어질 수 있다.
-
-#엔비디아 #10-Q #SEC #회계투명성 #AI반도체
-
-[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%97%94%EB%B9%84%EB%94%94%EC%95%84%2C%2010-Q%20%EB%B3%B4%EA%B3%A0%EC%84%9C%20%EB%AF%B8%20%EA%B5%AD%EC%A6%9D%EC%9C%84%EC%97%90%20%EC%A7%80%EC%97%B0%20%EC%A0%9C%EC%B6%9C%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-05%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
-
-(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1090958))
-
-[2026-12-05 07:56] ㅎㄷㄷㄷㄷ분기보고서를 지연...???
-
-[2026-12-05 08:24] [낙관론자의 승리]  의사가 아니었던 최고의 외과의사: 블랄록-타우시그-토머스 수술의 탄생
-
-📝 핵심적 본문 요약
-1944년 존스 홉킨스 병원에서 팔로 사징후를 앓던 아일린 색슨을 대상으로 블랄록-타우시그 션트 수술이 처음 시행되었다. 수술법 개발과 동물 실험, 기구 제작을 주도한 비비엔 토마스는 대학 학력이 없고 흑인이라는 이유로 논문과 공식 명칭에서 오랫동안 배제되었다. 1976년 명예 박사 학위를 받았고 2020년 심장 센터 명칭에 그의 이름이 병기되었다.
-(#피우스 #jeunkim)
-
-✨(In)sight
-선천성 심장질환 치료 시장은 2026년 기준 글로벌 의료기기 및 소아 심장 인터벤션 분야의 고성장세와 맞물려 있다. 존스 홉킨스의 블랄록-타우시그-토머스 센터 사례는 의료 지식재산권과 공로 귀속 구조가 기관 브랜드 가치에 미치는 영향을 보여준다. 토마스의 미인정 기간은 연구개발 인력의 기여도 산정과 보상 체계가 장기적 혁신 성과에 직결됨을 시사한다. 의료기기 및 바이오헬스 섹터의 투자 판단에서 인적 자본의 공식 인정과 조직 문화가 실적과 기대감을 구분하는 핵심 변수로 부상하고 있다.
-
-#선천성심장질환 #의료기기 #인적자본 #공로귀속 #바이오헬스
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jeunkim/224504609083)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 09:10] [Dr.J's Insight] AI 하프타임 성적표, "세 개의 역설로 본 미·중 AI의 현주소" - 제번스는 웃고 솔로는 머뭇거리고 엥겔스는 경고한다
-
-📝 핵심적 본문 요약
-나스닥이 고점 대비 12% 조정을 받으며 AI 거품 논쟁이 부상했다. 엔비디아는 최대 실적에도 주가가 급락했고, 하이퍼스케일러 설비투자 축소 우려가 커졌다. 제번스 역설은 사용량 측면에서 입증됐으나 공급자 수익으로 연결되지 못하고 있다. 솔로 역설은 생산성 통계에 일부 나타나기 시작했지만 조직 개편이 관건이다. 엥겔스 정체는 생산성 향상이 임금으로 이어지지 않는 분배 문제로 부각됐다. 미국은 가격을 지키고 중국은 물량을 늘리는 상반된 전략을 취하고 있다.
-(#여의도_밤안개 #bsj7000)
-
-✨(In)sight
-AI 인프라 투자 사이클이 실적과 기대감 사이에서 변동성을 키우고 있다. 엔비디아의 매출 급증에도 주가가 조정받은 것은 설비투자 지속성에 대한 의문이 반영된 결과다. 미국 빅테크의 설비투자 확대와 중국의 토큰 물량 공세가 대조를 이루는 가운데, 반도체 수요는 양쪽에 걸쳐 있다. 생산성 개선이 임금과 소비로 이어지지 않는 분배 구조가 중기 성장의 제약 요인으로 작용할 전망이다. 단기 조정은 거품 붕괴보다 하프타임 성격이 강하나, 공급자 수익성과 최종 수요 회복 여부가 향후 방향을 결정할 것이다.
-
-#AI반도체 #나스닥조정 #생산성역설 #미중경쟁 #설비투자
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/bsj7000/224504786041)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 09:35] 반감기만 늘린 월제형 비만치료제, 소송의 새로운 쟁점은 ‘위험을 알면서도 한 달치 약물을 주사했는가’가 될 것이다.
-
-📝 핵심적 본문 요약
-미국에서 GLP-1 치료제 위장관 부작용 관련 소송이 4천 건을 상회한다. 월제형 비만치료제는 부작용 발생 시 약물 노출을 즉시 중단하기 어려워 내약성 확보가 핵심 쟁점이다. 분자반감기 연장 기술은 약물 제거 속도를 늦추는 접근이며 장기지속형 플랫폼은 약물 유입 속도와 노출을 설계하는 기술이다. 플랫폼이 초기 과다방출 억제와 방출 지연 제어, 재현성 및 상업적 생산능력을 확보하면 검증된 분자로 원하는 혈중농도를 구현할 수 있다. 펩트론의 루프원 PK 테일러링과 임상 데이터는 이러한 통제 가능성을 시사한다.
-(#I_know_where_I_am #findingst1)
-
-✨(In)sight
-비만치료제 시장의 경쟁축이 반감기 연장에서 약물 노출 정교화로 이동하는지가 관건이다. 릴리와 노보의 소송 확대는 부작용 통제 실패가 곧 법적 비용으로 전환되는 구조를 보여주며, 위고비와 젭바운드의 매출 성장에도 내약성 이슈는 처방 유지율을 제한하는 변수다. 반면 펩트론류 플랫폼은 검증된 분자를 활용해 초기 과다방출과 방출 지연을 제어함으로써 제약사의 원하는 PK 설계를 대체할 수 있다는 가설을 제시한다. 다만 재현성과 상업생산 능력이 입증되지 않으면 기대감에 머물 위험이 있다. 실적과 공시로 확인되는 기술 검증 여부가 밸류에이션을 가를 지점이다.
-
-#GLP1 #비만치료제 #펩트론 #장기지속형플랫폼 #PK테일러링
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/findingst1/224504797674)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 10:00] **1.📚 Top 리포트**(12-05 10:00 기준)
-
-** ────── ▼ 클릭 후 확인 ──────**
-
-🏆. , Market Weekly Check ME up!
-다올투자증권(2026-11-20) [[링크](https://m.stock.naver.com/research/economy/14050)]
-조회수: 19,819
-
-🥈. , [11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다
-유안타증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14057)]
-조회수: 15,907
-
-🥉. , 신한 FX Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14056)]
-조회수: 15,388
-
-🎖️. , 신한 Econ Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14055)]
-조회수: 15,090
-
-✋. , 11/23, Kiwoom Morning Letter
-키움증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14053)]
-조회수: 13,604
-
-6️⃣. 한화에어로스페이스, 2024년을 떠올리게 하는 2027년
-한화투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/company/98621)]
-조회수: 11,096
-
-7️⃣. , Eugenes FICC Update
-유진투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11620)]
-조회수: 10,886
-
-8️⃣. , 채권 Daily (2026.11.27)
-유안타증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11621)]
-조회수: 10,881
-
-9️⃣. , 채권 Daily (2026.11.25)
-유안타증권(2026-11-25) [[링크](https://m.stock.naver.com/research/debenture/11608)]
-조회수: 9,626
-
-🔟. , Daily Bond Morning Brief(2026.11.27)
-다올투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11619)]
-조회수: 9,568
-
-출처: [📍네이버증권 리서치](https://stock.naver.com/research)
-Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
-
-[2026-12-05 10:00] 엘앤에프 CB, 성장의 진통인가?
-
-📝 핵심적 본문 요약
-엘앤에프는 2주간 국내외 전환사채와 교환사채로 약 6,740억 원 규모의 자금을 조달했다. 2028년 4월 풋 행사과 2027년 리픽싱이 겹쳐 상환 부담이 2029년까지 집중된다. 최대 17%의 주식 희석이 발생하며, 전환 여부는 2027년부터 확인될 실적 성장에 달려 있다.
-(#무영 #mooyoung_2022)
-
-✨(In)sight
-양극재 업종에서 설비투자 대비 영업현금흐름이 부족한 기업이 전환사채로 시간을 버는 구도는 경쟁사 대비 자금 조달 비용과 희석 위험을 키운다. 해외 교환사채 헤지 물량에 따른 공매도 급증은 실적 훼손이 아닌 거래 구조에서 비롯된 일회성 변동으로 추정된다. 가설은 2027년 리픽싱과 2028년 풋 행사가 겹치는 구간에서 영업레버리지가 희석을 상쇄하느냐에 있다. 기대감이 아닌 분기 현금창출력 지표가 향후 주가 방향을 결정할 변수다.
-
-#엘앤에프 #전환사채 #희석 #영업현금흐름 #리픽싱
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/mooyoung_2022/224504833771)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 10:23] 인공지능 과 로봇은 전쟁의 양상을 바꿀 것이다_이코노미스트
-
-📝 핵심적 본문 요약
-인공지능이 군사 작전에 도입되면서 정보 분석과 표적 선정의 속도가 인간을 크게 앞지르고 있다. 주요 핵보유국은 핵 발사 권한의 인간 통제에 합의했으나 AI가 핵 억지력을 약화시킬 위험이 존재한다. 구속력 없는 국가 간 자발적 자제 합의가 실질적 규범 형성의 출발점이며 안전장치 마련이 시급하다.
-(#솔로몬 #tama2020)
-
-✨(In)sight
-방산 인공지능 시장의 성장 가설은 실적 기반 수요와 기대감이 혼재된 국면으로 판단된다. 자율 드론과 군집 체계 관련 기업의 수주 추이는 글로벌 국방예산 증가와 동조하나, 핵 통제 권한을 둘러싼 규범 논의는 실제 매출 전환까지 시차를 만든다. 기존 재래식 방산 기업과 비교하면 소프트웨어 중심 신규 진입자의 영업레버리지가 두드러지나, 규제 리스크가 밸류에이션 변동성을 확대한다. 억지력 약화 우려가 부각될수록 안전장치 관련 솔루션 수요가 선행 지표로 작동할 가능성이 높다.
-
-#인공지능 #방산 #자율무기 #핵억지력 #국방예산
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/tama2020/224504849793)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 10:56] 로봇의 시대가 도래하고 있습니다_이코노미스트
-
-📝 핵심적 본문 요약
-인공지능은 로봇 학습을 가속화하여 목표만 제시하면 스스로 작동하게 한다. 휴머노이드 로봇 가격은 20년간 100만 달러에서 5만 달러로 하락했고, 유니트리 로봇 가격은 2023년 대비 2025년 72% 떨어졌다. 소프트웨어와 하드웨어 발전으로 로봇의 시대가 도래하고 있다.
-(#솔로몬 #tama2020)
-
-✨(In)sight
-로봇 산업은 가격 하락과 AI 학습 가속으로 대중화 기로에 있다. 경쟁사 대비 유니트리의 가격 인하가 시장 침투를 주도하며, 하드웨어 신뢰성 향상이 관건이다. 실적보다 기대감이 선반영된 측면이 크나, 로보커브가 추정하는 AI 로봇 능력의 54일마다 두 배 증가는 구조적 성장을 뒷받침한다. 당분간 변동성은 크겠으나 장기 투자 매력은 유효하다.
-
-#인공지능 #휴머노이드로봇 #가격하락 #로봇산업 #투자기회
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/tama2020/224504853391)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 11:10] [단기예보] 기상청 통보문
-2026년 12월 05일 (토)요일 11:00 발표□ (종합) 오늘과 내일 전국 돌풍과 천둥.번개 동반 강하고 많은 비, 강풍/풍랑 유의
- 
-○ (오늘~내일, 5~6일) 전국 흐리고 비, 
-   내일 오전(06~12시)부터 오후(12~18시) 사이 수도권과 강원내륙, 오전(06~12시)에 충청권과 전라권 중심 소강상태 보이는 곳 있겠음
- 
-○ (모레~글피, 7~8일) 전국 흐리고 비(8일 강원 높은 산지(해발고도 1,000m 이상) 비 또는 눈), 
-   모레 늦은 밤(21~24시)부터 글피 이른 새벽(00~03시) 사이 소강상태 보이는 곳 많겠음
-
-* 예상 강수량(5~6일)
-- (수도권) 서울.인천.경기: 30~80mm(많은 곳 경기남부 100mm 이상)/ 서해5도: 20~60mm
-- (강원도) 강원도: 30~100mm(많은 곳 강원동해안.산지 120mm 이상)
-- (충청권) 대전.세종.충남, 충북: 30~80mm(많은 곳 100mm 이상)
-- (전라권) 전북: 50~100mm(많은 곳 120mm 이상)/ 전남광주: 30~80mm(많은 곳 100mm 이상)
-- (경상권) 대구.경북, 부산.울산.경남: 30~80mm(많은 곳 100mm 이상)/ 울릉도.독도: 20~60mm
-- (제주도) 제주도: 20~80mm(많은 곳 산지 120mm 이상)
-
-* 예상 강수량(7일)
-- (수도권) 서울.인천.경기: 5~10mm/ 서해5도: 5mm 안팎
-- (강원도) 강원동해안.산지: 10~40mm/ 강원내륙: 5~10mm
-- (충청권) 충북: 5~20mm/ 대전.세종.충남: 5~10mm 
-- (전라권) 전남광주: 5~30mm/ 전북: 5~20mm
-- (경상권) 경남남해안, 경북동해안.북동산지: 10~40mm/ 부산.울산.경남내륙, 대구.경북내륙: 5~20mm/ 울릉도.독도 5mm 안팎
-- (제주도) 제주도: 10~40mm
-
-
-※ 특보 및 예비특보 발표현황은 아래의 사이트를 참고하시기 바랍니다.
-- 기상청 날씨누리(www.weather.go.kr)
-- 방재기상정보시스템(afso.kma.go.kr)
-※ 특정관리해역 특보현황(afso.kma.go.kr/m/wrnSpec.jsp)
-
-[2026-12-05 11:31] [하나TV [하나증권]] 에너지 화학 "원료는 남아돌고 제품은 귀해진다" [2027전망 하나증권 리서치 포럼]  #윤재성 #하나증권 #베스트애널리스트
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=rPhoGocKIfE)
-
-[2026-12-05 11:42] 아스트라제네카 CFO 인터뷰, CSPC
-
-📝 핵심적 본문 요약
-아스트라제네카가 경구용 저분자 GLP-1 치료제 엘레코글리프론의 임상 3상을 진행하며 비만 및 대사질환 시장 공략에 속도를 낸다. 주사제 중심의 1세대 시장과 달리 경구용과 복합제 전략으로 차별화를 꾀한다. 2030년 매출 800억 달러 목표에는 심혈관과 호흡기 부문이 추가 성장동력으로 제시됐다.
-(#지댕 #jsi4914)
-
-✨(In)sight
-비만치료제 시장의 가치가 체중감량 자체가 아니라 대사질환 동반질환 치료로 재정의되는 국면이다. 주사제 강자들이 선점한 1세대 시장에서 아스트라제네카는 경구용 저분자와 고정용량 복합제로 접근을 달리한다. 경쟁사 대비 임상 3상 데이터 확보 속도와 심혈관 포트폴리오 결합 여부가 기대감과 실적을 가를 변수로 작용한다. 800억 달러 목표의 상향된 컨센서스는 실적 근거보다 파이프라인 기대에 기반한 측면이 크다.
-
-#아스트라제네카 #GLP1 #경구용비만치료제 #대사질환 #복합제전략
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jsi4914/224504904996)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 12:00] **1.📚 Top 리포트**(12-05 12:00 기준)
-
-** ────── ▼ 클릭 후 확인 ──────**
-
-🏆. , Market Weekly Check ME up!
-다올투자증권(2026-11-20) [[링크](https://m.stock.naver.com/research/economy/14050)]
-조회수: 19,830
-
-🥈. , [11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다
-유안타증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14057)]
-조회수: 15,916
-
-🥉. , 신한 FX Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14056)]
-조회수: 15,397
-
-🎖️. , 신한 Econ Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14055)]
-조회수: 15,097
-
-✋. , 11/23, Kiwoom Morning Letter
-키움증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14053)]
-조회수: 13,611
-
-6️⃣. 한화에어로스페이스, 2024년을 떠올리게 하는 2027년
-한화투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/company/98621)]
-조회수: 11,200
-
-7️⃣. , Eugenes FICC Update
-유진투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11620)]
-조회수: 10,893
-
-8️⃣. , 채권 Daily (2026.11.27)
-유안타증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11621)]
-조회수: 10,888
-
-9️⃣. , 채권 Daily (2026.11.25)
-유안타증권(2026-11-25) [[링크](https://m.stock.naver.com/research/debenture/11608)]
-조회수: 9,633
-
-🔟. , Daily Bond Morning Brief(2026.11.27)
-다올투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11619)]
-조회수: 9,575
-
-출처: [📍네이버증권 리서치](https://stock.naver.com/research)
-Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
-
-[2026-12-05 12:21] [태린이아빠 주식투자] 2026.12.05 다음주도 쉽지 않을 것 같다
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=lklq1Y09QtY)
-
-[2026-12-05 12:29] ​참고로 50억 초고가 주택이 아니라 10억~15억 원대 일반 아파트로 내려오면 한국은 종부세도 거의 없음.
-
-상속세도 공제(일괄 5억 + 배우자 공제 등)로 0원에 가까워질 수 있음.
-
-즉, 이 구간에서는 상속을 포함하더라도 불과 2~3년 차부터 세금은 뉴욕이 압도적으로 비싸지는 구조.
-
-(단, 뉴욕에서 고층건물에 부과하는 공중권 비용은 포함하지 않음.)
-
-[2026-12-05 12:30] **Got PQC? - 웹사이트가 TLS 연결에 양자내성 키 교환을 쓰는지 확인하는 도구**
-
-- HAProxy가 공개한 웹 도구로, 도메인을 입력하면 TLS 1.3 연결에서 서버가 실제로 선택한 키 교환 방식을 보여줌  
-- 양자내성 키 교환이 적용된 연결에서는 `X25519MLKEM768` 처럼 실제로 선택된 방식을 보여줌. 이 방식은 X25519와 ML-KEM-768을 결합한 것으로, 결과 화면에는 TLS 버전과 암호 스위트도 함께 표시됨  
-- 서버가 양자내성 키 교환을 지원해도 일반 브라우저 연결에서 기존 방식을 우선 선택하면 노란색으로 표시함  
-- CDN이 HTTPS 연결을 처리하는 사이트에서는 외부에 공개된 CDN의 TLS 설정이 검사 결과에 반영…
-
-https://news.hada.io/topic?id=38381
-
-[2026-12-05 12:56] 내란 때 빤쓰런 했던 것들이 말이 많네??
-AI 시대라 다 나온다.
-
-[2026-12-05 13:16] 매년 12/3은 이들에 대한 석전도 진행되는 게 합당하다. 그 석전은 그 후손들도 짊어져야 하는 부분이고.
-
-마찬가지로 광복절에 진정으로 독립투사를 길이는 일은 밀정과 매국노를 파묘하고 그 후손들 명단을 싹 정리하는 것이다. 
-
-독립투사의 후손을 예우하는 것만큼 중요한 일이다.
-
-[2026-12-05 13:34] 한국, "병역 특례 아시안게임 제외…올림픽은 유지"
-
-[2026-12-05 13:37] [하나TV [하나증권]] 건설 인테리어 "2027년의 무대는 국내다" [2027전망 하나증권 리서치 포럼]  #김승준 #건설 #애널리스트 #부동산전망
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=YsVU6Q31Vgk)
-
-[2026-12-05 13:39] [속보] “AI로 수학 빼고 모두 1등급”…충남 고교 내신 부정행위 의혹 경찰 조사
-
-https://n.news.naver.com/mnews/article/087/0001235597
-
-사교육 올인한 학부모들의 AI 부정행위 침묵 이유에 주목해야..
-
-[2026-12-05 13:44] [박홍기 작가 TV 삶 테크] 한국 기업 줄 파산하는 이유! 기업도 직장도 줄 파산합니다. IFRS18, 바젤3 규정이 동시에 작용한다
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=1ZCHPXSDJEw)
-
-[2026-12-05 13:52] 국내 모 대기업 희망퇴직 단행하나..
-
-조건:
-- 나이 만 52세
-- 위로금 9억 원
-- 퇴직금 3억 원
-
-누누히 말하는데 저 돈 들고
-어설프게 창업하지마라.
-진짜 잣댄다.
-
-배당이랑 이자로 패시브 인컴 나오게 세팅해라.
-
-사교육비니 학자금이니 이런 거에
-가스라이팅 당하고 마누라 눈치보느라
-염병떨지말고.
-
-그리고
-
-니 애가 국내 탑티어 대학 나와도
-취업 안 되고 거기 보내느라
-매몰비용만 날리는 거다.
-
-AI시대다. 정신 똑바로 차려라.
-정신 차리기 힘들면 연락해라.
-
-몽둥이 들고가서 물리치료 해줄게.
-
-[2026-12-05 13:54] **📝. 유튜브, AI 생성 음원 구독 로열티 지급 중단(FT)**
-__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
-
-YouTube set to withdraw subscription royalty payouts for AI-generated tracks, FT says.
-
-
-코멘트:
-플랫폼이 AI 생성물의 수익 배분 구조를 직접 손질하는 것은 콘텐츠 밸류체인의 권리 귀속 기준을 플랫폼이 선점하려는 시도다. 저작권 제도가 정비되기 전 플랫폼이 사실상의 규범을 선설정하는 선례가 될 수 있으며, 음원 유통·저작권료 배분 생태계 전반의 재조정 압력으로 확산될 가능성이 있다.
-
-#유튜브 #AI음원 #로열티 #저작권 #플랫폼규제
-
-[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%9C%A0%ED%8A%9C%EB%B8%8C%2C%20AI%20%EC%83%9D%EC%84%B1%20%EC%9D%8C%EC%9B%90%20%EA%B5%AC%EB%8F%85%20%EB%A1%9C%EC%97%B4%ED%8B%B0%20%EC%A7%80%EA%B8%89%20%EC%A4%91%EB%8B%A8%28FT%29%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-05%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
-
-(Insight: @hyperspect | Source: [@firstsquaw](https://t.me/firstsquaw/198314))
-
-[2026-12-05 13:57] 미국 이슈브리핑Issue Briefing
-미국 11월 비농업 고용 감소, 실업률은 하락
-
-출처: 국제금융센터
-
-[📜📜📜**본문보기**📜📜📜](https://www.kcif.or.kr/economy/economyView?rpt_no=37771&mn=003002)
-
-[2026-12-05 14:00] **1.📚 Top 리포트**(12-05 14:00 기준)
-
-** ────── ▼ 클릭 후 확인 ──────**
-
-🏆. , Market Weekly Check ME up!
-다올투자증권(2026-11-20) [[링크](https://m.stock.naver.com/research/economy/14050)]
-조회수: 19,841
-
-🥈. , [11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다
-유안타증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14057)]
-조회수: 15,926
-
-🥉. , 신한 FX Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14056)]
-조회수: 15,407
-
-🎖️. , 신한 Econ Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14055)]
-조회수: 15,105
-
-✋. , 11/23, Kiwoom Morning Letter
-키움증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14053)]
-조회수: 13,618
-
-6️⃣. 한화에어로스페이스, 2024년을 떠올리게 하는 2027년
-한화투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/company/98621)]
-조회수: 11,312
-
-7️⃣. , Eugenes FICC Update
-유진투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11620)]
-조회수: 10,900
-
-8️⃣. , 채권 Daily (2026.11.27)
-유안타증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11621)]
-조회수: 10,896
-
-9️⃣. , 채권 Daily (2026.11.25)
-유안타증권(2026-11-25) [[링크](https://m.stock.naver.com/research/debenture/11608)]
-조회수: 9,641
-
-🔟. , Daily Bond Morning Brief(2026.11.27)
-다올투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11619)]
-조회수: 9,582
-
-출처: [📍네이버증권 리서치](https://stock.naver.com/research)
-Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
-
-[2026-12-05 14:19] 제의: 사서에 따르면 북방에 푸른눈을 가진 백정이 많았다는 기록이 있다.
-
-[2026-12-05 14:27] 이번 비트코인 주간 하락은 역대 11위에 해당
-
-😭
-
-[2026-12-05 14:33] [내일은 투자왕 - 김단테] 존재를 위협받는 비트코인. 역대급 폭락!
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=Q1ho87CcwVk)
-
-[2026-12-05 14:47] [Visualcapitalist] 순위: 가장 많은 빠른 결제를 사용하는 국가들
-Ranked: The Countries Using the Most Fast Payments
-
-인도는 2024년에 1,781억 건의 신속 결제 거래를 기록했으며, 이는 브라질 거래량의 거의 세 배에 달한다. BIS에 보고하는 10대 경제국의 비교를 확인해 보자.
-India recorded 178.1 billion fast-payment transactions in 2024, nearly three times Brazil's volume. See how the 10 largest economies reporting to the BIS compare.
-
-[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/sp/adb02-countries-using-the-most-fast-payments/)
-
-[2026-12-05 14:53] 퍼듀대가 지적한 PLGA 미립구의 기술적 난제, 펩트론의 PK 테일러링은 어떻게 해결하고 있는가?
-
-📝 핵심적 본문 요약
-펩트론이 2024년 공개한 GLP-1 장기지속형 미립구 특허는 약물 탑재량을 3~12%로 설정하고 고점도와 저점도 PLGA를 최소 세 종류 혼합하는 설계를 제시했다. 회사는 2026년 학회에서 고분자 조성에 따른 시험관 내 방출과 동물 PK를 예측하는 파이썬 기반 제형 시뮬레이터를 발표했으며 동물 PK 예측 결정계수는 0.94~0.95로 보고됐다. 이는 시행착오를 줄이고 고객사 요구 PK에 접근하는 설계 역량의 근거로 해석된다. 다만 개별 TPP 충족 여부와 인간 PK 전환 정확도는 공개되지 않았다.
-(#I_know_where_I_am #findingst1)
-
-✨(In)sight
-글로벌 비만치료제 경쟁에서 완제품이 아닌 장기지속형 제형 플랫폼의 가치를 두고 경쟁사와 비교하면, 펩트론의 예측 시뮬레이터는 제조 인프라보다 데이터 축적형 설계 역량에 무게를 두는 모델이다. 가설은 0.95 수준의 동물 PK 예측력이 고객사 요구 PK 맞춤 대응 비용을 낮춰 플랫폼 채택을 앞당긴다는 것이다. 다만 인간 PK 전환 정확도와 개별 TPP 검증이 미공개라는 점에서 주가 변동은 실적보다 기대감에 기인한 측면이 크다. 데이터 선순환 구조의 실현 여부가 향후 밸류에이션을 가를 핵심 변수다.
-
-#펩트론 #스마트데포 #장기지속형주사제 #PK테일러링 #머신러닝제형설계
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/findingst1/224505072033)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 15:11] 북한 쪽으로 단정 짓기에는 너무 폐쇄적인 역사관이자 사고방식이라 봤고
-생각보다 광활하게 활동했던 게 우리 민족.
-
-만주, 간도, 시베리아를 실질 지배만 안 했지 뻗어 나가 기개를 떨친 것도 사실.
-물론 자꾸 넘어와서 짜증 나게 하니까 혼내준 합당한 행위였고.
-
-그리고 이들을 영토로 복속한 게 아니라 애초에 우리 북방 접경지는 땅이 남았고.
-저들에게 포용적인 이민 정책을 펼친 것도 사실.
-
-특히 개화기 무렵, 모피며 여우 가죽을 찾아 극동으로 동진한 북방 슬라브의 다양한 민족들과
-우리 민족의 활동 반경이 거대한 대륙 위에서 맞닿게 되었고.
-심지어 알래스카까지가 그들이 관할이었으니 그 스케일이 엄청났던 셈.
-
-그러면 결국 개화기 시절에 회자되던 '북녀'라는 게
-그 북방 슬라브계 다양한 민족들과 섞인 혼혈이거나 파란 눈의 그 여성이지 않을까?
-정답은 없더라도 충분히 그렇게 생각해 볼 수 있음.
-
-그리고 북한 여자나 남한 여자나 다 이쁜 건 사실이니까.
-굳이 경계를 나눴다는 것에서 그 시대의 열려 있던 시선을 생각해 볼 만한 듯.
-
-[2026-12-05 15:12] 라인메탈 GMF 140, 미 해군 차기 호위함 경쟁에 뛰어들다 - '7번째 외국 후보'는 무엇이 다른가
-
-📝 핵심적 본문 요약
-미 해군의 소형 수상전투함 후속 사업에 독일 라인메탈의 GMF 140과 미국 트리덴티스의 슈퍼 프리깃 두 설계안이 새로 이름을 올렸다. GMF 140은 이지스와 Mk.41 64셀을 전제로 처음부터 미국 장비에 맞춰 설계되어 컨스텔레이션급의 미국화 실패를 피한다는 논리를 갖췄다. 다만 실함이 없고 대형 수상전투함 주계약 경험이 부족하며 미국 내 조선소도 확보하지 못한 점이 약점으로 지적된다.
-(#ruffino #orangeshirts)
-
-✨(In)sight
-방산 조달 경쟁은 검증된 선체의 빠른 전력화와 체계 통합 위험 최소화 사이의 대조로 압축된다. 한화 등 국내 조선은 미국 내 건조 거점과 대규모 투자로 산업기반 측면의 우위를 점하지만 충남급의 체급과 무장은 호위 중심으로 바뀐 요구에 미달한다. 반면 라인메탈은 조선 역량이 검증되지 않은 대신 미국 장비 전제 설계로 통합 리스크를 낮춘다. 실적 근거보다 기대감이 앞선 국면인 만큼 백악관 제출 여부와 조선소 확보가 향후 구도를 가를 변수다.
-
-#미해군 #호위함 #라인메탈 #한화오션 #방산조달
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/orangeshirts/224505099287)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 15:24] [황반변성] astellas : izervay GA
-
-📝 핵심적 본문 요약
-아이저베이는 C5를 억제하는 페길화 RNA 압타머로 지도위축증의 진행 속도를 낮춘다. GATHER 임상에서 병변 성장을 억제했고 시력 상실 위험을 줄였다. 건성 AMD의 후기 단계인 지도위축증은 치료율이 낮고 진단이 부족해 시장 확대 여지가 크다. 아펠리스 인수 이후 경쟁 구도는 유지되고 있다.
-(#지댕 #jsi4914)
-
-✨(In)sight
-보체 억제 계열 지도위축증 치료제 시장은 후발 진입한 아이저베이가 신규 환자 점유율에서 경쟁사 시포브레를 앞서는 양상으로 전개되고 있다. 이는 처방 확대에 따른 물량 효과와 사전충전형 주사기 개발에 따른 투여 편의성 개선 기대가 맞물린 결과로 해석된다. 다만 경쟁사의 프리필드 시린지 출시와 세포치료제 등 대안 자산의 등장은 중장기 점유율 변수로 작용할 수 있다. 초기 진단 확대와 치료율 상승이 매출 성장의 핵심 동력인 만큼, 실적은 임상 데이터보다 처방 침투율과 제형 경쟁력에 좌우될 전망이다.
-
-#지도위축증 #보체억제제 #아이저베이 #황반변성 #안과치료제
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jsi4914/224505104688)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 15:44] [하나TV [하나증권]] 유틸리티 전력 인프라 "천붕우출" [2027전망 하나증권 리서치 포럼]  #유재선 #하나증권 #베스트애널리스트 #유틸리티
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=Rl66KT9QN1U)
-
-[2026-12-05 16:00] **1.📚 Top 리포트**(12-05 16:00 기준)
-
-** ────── ▼ 클릭 후 확인 ──────**
-
-🏆. , Market Weekly Check ME up!
-다올투자증권(2026-11-20) [[링크](https://m.stock.naver.com/research/economy/14050)]
-조회수: 19,858
-
-🥈. , [11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다
-유안타증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14057)]
-조회수: 15,940
-
-🥉. , 신한 FX Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14056)]
-조회수: 15,421
-
-🎖️. , 신한 Econ Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14055)]
-조회수: 15,118
-
-✋. , 11/23, Kiwoom Morning Letter
-키움증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14053)]
-조회수: 13,631
-
-6️⃣. 한화에어로스페이스, 2024년을 떠올리게 하는 2027년
-한화투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/company/98621)]
-조회수: 11,432
-
-7️⃣. , Eugenes FICC Update
-유진투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11620)]
-조회수: 10,913
-
-8️⃣. , 채권 Daily (2026.11.27)
-유안타증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11621)]
-조회수: 10,909
-
-9️⃣. , 채권 Daily (2026.11.25)
-유안타증권(2026-11-25) [[링크](https://m.stock.naver.com/research/debenture/11608)]
-조회수: 9,653
-
-🔟. , Daily Bond Morning Brief(2026.11.27)
-다올투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11619)]
-조회수: 9,594
-
-출처: [📍네이버증권 리서치](https://stock.naver.com/research)
-Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
-
-[2026-12-05 16:42] 가짜가 판친다는 우리나라 유제품
-https://www.youtube.com/shorts/Znet7Lg2yYQ
-
-[2026-12-05 17:00] [단기예보] 기상청 통보문
-2026년 12월 05일 (토)요일 17:00 발표□ (종합) 오늘과 내일 전국 돌풍과 천둥.번개 동반 강하고 많은 비, 강풍/풍랑 유의
- 
-○ (오늘~내일, 5~6일) 전국 흐리고 비, 
-   내일 오전(06~12시)부터 오후(12~18시) 사이 수도권과 강원내륙, 오전(06~12시)에 충청권과 전라권 중심 소강상태 보이는 곳 있겠음
- 
-○ (모레, 7일) 전국 흐리고 비, 
+○ (내일, 7일) 전국 흐리고 비,
    늦은 밤(21~24시)에 소강상태 보이는 곳 많겠음
  
-○ (글피~그글피, 8~9일) 전국 흐리고 비(글피 강원 높은 산지, 그글피 경기북동내륙과 강원내륙.산지, 경북북동산지 비 또는 눈), 
-   글피 이른 새벽(00~03시)과 밤(18~24시)부터 그글피 이른 새벽(00~03시) 사이 소강상태 보이는 곳 많겠음
+○ (모레~글피, 8~9일) 전국 흐리고 비(모레 강원 높은 산지, 글피 경기북동내륙과 강원내륙.산지, 경북북동산지 비 또는 눈),
+   모레 이른 새벽(00~03시)과 밤(18~24시)부터 글피 이른 새벽(00~03시) 사이 소강상태 보이는 곳 많겠음
 
-* 예상 강수량(5~6일) 
-- (수도권) 서울.인천.경기: 10~50mm/ 서해5도: 5~10mm
-- (강원도) 강원동해안.산지 30~80mm(많은 곳 100mm 이상)/ 강원내륙: 20~60mm
-- (충청권) 대전.세종.충남, 충북: 20~60mm(많은 곳 80mm 이상) 
-- (전라권) 전북, 전남광주: 30~80mm(많은 곳 100mm 이상)
-- (경상권) 부산.울산.경남: 30~80mm(많은 곳 100mm 이상)/ 대구.경북: 30~80mm/ 울릉도.독도: 20~60mm
-- (제주도) 제주도: 20~80mm(많은 곳 산지 120mm 이상)
+* 예상 강수량(6일)
+- (수도권) 서울.인천.경기: 5mm 미만 
+- (강원도) 강원동해안.산지 5~30mm/ 강원내륙: 5mm 미만
+- (충청권) 대전.세종.충남, 충북: 5~10mm
+- (전라권) 전남광주: 5~40mm/ 전북: 5~30mm
+- (경상권) 부산.울산.경남: 5~40mm/ 대구.경북: 5~30mm/ 울릉도.독도: 5~10mm
+- (제주도) 제주도: 10~60mm
 
-* 예상 강수량(7일)
-- (수도권) 서울.인천.경기: 5~10mm/ 서해5도: 5mm 안팎
-- (강원도) 강원동해안.산지: 10~40mm/ 강원내륙: 5~10mm
-- (충청권) 충북: 5~20mm/ 대전.세종.충남: 5~10mm 
-- (전라권) 전남광주: 5~30mm/ 전북: 5~20mm
-- (경상권) 경남남해안, 경북동해안.북동산지: 10~40mm/ 부산.울산.경남내륙, 대구.경북내륙: 5~20mm/ 울릉도.독도 5mm 안팎
-- (제주도) 제주도: 10~40mm
+* 예상 강수량(7~8일)
+- (수도권) 서울.인천.경기: 5~20mm/ 서해5도: 5~10mm
+- (강원도) 강원동해안.산지: 30~80mm/ 강원내륙: 5~30mm
+- (충청권) 대전.세종.충남, 충북: 5~20mm
+- (전라권) 전남광주: 10~60mm/ 전북: 5~40mm
+- (경상권) 경북동해안.북동산지: 20~60mm/ 부산.울산.경남: 10~60mm/ 대구.경북내륙: 5~40mm/ 울릉도.독도: 5~20mm
+- (제주도) 제주도: 10~60mm
 
 
 ※ 특보 및 예비특보 발표현황은 아래의 사이트를 참고하시기 바랍니다.
@@ -811,214 +90,30 @@ https://www.youtube.com/shorts/Znet7Lg2yYQ
 - 방재기상정보시스템(afso.kma.go.kr)
 ※ 특정관리해역 특보현황(afso.kma.go.kr/m/wrnSpec.jsp)
 
-[2026-12-05 17:08] [하나TV [하나증권]] 자동차 "환율이 가져간 이익, 로봇과 자율주행이 돌려줄 가치 " [2027전망 하나증권 리서치 포럼]  #송선재 #자동차 #자율주행 #로봇 #환율
-
-[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=ex_ZX3v1FqI)
-
-[2026-12-05 17:23] 세일러=시츄에이션 어웨어니스 (비트코인)
+[2026-12-06 05:42] 미국 NSA 'AI 때문에 암호화폐 위험' 경고로 시장 흔들렸다 : 월스트리트저널 "암호화폐 업계 대비해야"
 
 📝 핵심적 본문 요약
-비트코인이 김프 5% 수준을 유지하는 가운데 세일러가 레버리지를 활용한 거대 포지션을 시장에 노출한 점이 우려된다. AI와 양자컴퓨팅 발전으로 암호체계가 즉각 붕괴하지 않더라도 가치가 0이 될 가능성에 대한 인식만으로 장기 매수 수요가 감소할 수 있다. 디지털 금 내러티브의 신뢰가 흔들리기 시작한 가운데 신규 매수 수요는 약화되고 기존 레버리지 포지션은 잠재적 매도 물량으로 작용한다.
-(#김찰저 #kimcharger)
-
-✨(In)sight
-비트코인 가격과 김프 지표를 대조하면 국내 프리미엄 5% 수준은 수급 불균형 신호로, 세일러의 레버리지 포지션 규모 대비 신규 매수 유입 둔화가 뚜렷하다. AI 관련 펀드 청산 후 악성 매물 소화 뒤 주가가 반등한 사례처럼, 가상자산 역시 디레버리징 과정이 선행되어야 반등 여지가 생긴다. 가설은 보안 위협 인식 확산이 장기 보유 수요를 구조적으로 약화시킨다는 것이며, 이는 AI 인프라와 양자내성암호(PQC) 관련 보안주가 대안으로 부각되는 근거가 된다. 펀더멘털 우량 보안주와 PQC 편입 확대는 실적이 아닌 기대감과 위협 인식에 기반한 수급 이동으로, 향후 검증이 필요한 국면이다.
-
-#비트코인 #김프 #레버리지 #양자내성암호 #보안주
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/kimcharger/224505194571)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 18:00] **1.📚 Top 리포트**(12-05 18:00 기준)
-
-** ────── ▼ 클릭 후 확인 ──────**
-
-🏆. , Market Weekly Check ME up!
-다올투자증권(2026-11-20) [[링크](https://m.stock.naver.com/research/economy/14050)]
-조회수: 19,869
-
-🥈. , [11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다
-유안타증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14057)]
-조회수: 15,947
-
-🥉. , 신한 FX Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14056)]
-조회수: 15,429
-
-🎖️. , 신한 Econ Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14055)]
-조회수: 15,123
-
-✋. , 11/23, Kiwoom Morning Letter
-키움증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14053)]
-조회수: 13,636
-
-6️⃣. 한화에어로스페이스, 2024년을 떠올리게 하는 2027년
-한화투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/company/98621)]
-조회수: 11,536
-
-7️⃣. , Eugenes FICC Update
-유진투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11620)]
-조회수: 10,918
-
-8️⃣. , 채권 Daily (2026.11.27)
-유안타증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11621)]
-조회수: 10,915
-
-9️⃣. , 채권 Daily (2026.11.25)
-유안타증권(2026-11-25) [[링크](https://m.stock.naver.com/research/debenture/11608)]
-조회수: 9,658
-
-🔟. , Daily Bond Morning Brief(2026.11.27)
-다올투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11619)]
-조회수: 9,599
-
-출처: [📍네이버증권 리서치](https://stock.naver.com/research)
-Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
-
-[2026-12-05 19:38] 분명히 오를 것 같았는데..(ft. 슈카월드 전석재, 전기차 시대, 금호타이어, 넥센타이어, 한국타이어 주가)
-
-📝 핵심적 본문 요약
-전기차 보급 확대로 타이어 교체 수요가 급증할 것이라는 2020년대 초반의 투자 논리는 실적과 주가로 확인되지 않았다. 타이어 수출금액은 2019년 대비 제자리 수준이며 계절성만 반복될 뿐 레벨 변화가 없다. 승용차 타이어는 소폭 회복에 그쳤고 버스와 트럭 타이어는 오히려 감소했다. 타이어 산업은 수출 실적보다 원가와 운임, 마진으로 이익이 갈리는 성숙 산업이다.
-(#기록은기억을이긴다 #economystudy)
-
-✨(In)sight
-전기차 확산이 타이어 수요를 끌어올린다는 가설은 검증 단계에서 무너졌다. 수출금액은 계절성만 반복할 뿐 레벨 변화가 없고 승용차 타이어는 소폭 회복에 그쳤으며 주가도 아이디어를 따라오지 않았다. 관건은 판매량이 아니라 원가와 운임, 마진이다. 합성고무 가격과의 높은 상관계수는 코로나 바닥 동반 반등이 만든 착시로 구간을 나누면 0.16, -0.02로 급락한다. 성장 산업의 서사에 기대기보다 원재료비와 운임지표로 이익 방향을 먼저 확인하는 접근이 유효하다.
-
-#전기차타이어 #한국타이어 #금호타이어 #넥센타이어 #원가마진
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/economystudy/224505325840)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 20:00] **1.📚 Top 리포트**(12-05 20:00 기준)
-
-** ────── ▼ 클릭 후 확인 ──────**
-
-🏆. , Market Weekly Check ME up!
-다올투자증권(2026-11-20) [[링크](https://m.stock.naver.com/research/economy/14050)]
-조회수: 19,881
-
-🥈. , [11월 3주차] 경제의 판도를 움직이는 변수들: 성장률 상향 조정에도 금리와 환율의 경로는 바뀌지 않는다
-유안타증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14057)]
-조회수: 15,958
-
-🥉. , 신한 FX Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14056)]
-조회수: 15,437
-
-🎖️. , 신한 Econ Check-up
-신한투자증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14055)]
-조회수: 15,129
-
-✋. , 11/23, Kiwoom Morning Letter
-키움증권(2026-11-23) [[링크](https://m.stock.naver.com/research/economy/14053)]
-조회수: 13,642
-
-6️⃣. 한화에어로스페이스, 2024년을 떠올리게 하는 2027년
-한화투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/company/98621)]
-조회수: 11,636
-
-7️⃣. , Eugenes FICC Update
-유진투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11620)]
-조회수: 10,924
-
-8️⃣. , 채권 Daily (2026.11.27)
-유안타증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11621)]
-조회수: 10,920
-
-9️⃣. , 채권 Daily (2026.11.25)
-유안타증권(2026-11-25) [[링크](https://m.stock.naver.com/research/debenture/11608)]
-조회수: 9,663
-
-🔟. , Daily Bond Morning Brief(2026.11.27)
-다올투자증권(2026-11-27) [[링크](https://m.stock.naver.com/research/debenture/11619)]
-조회수: 9,606
-
-출처: [📍네이버증권 리서치](https://stock.naver.com/research)
-Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
-
-[2026-12-05 20:18] 화웨이 AI 가속기 Ascend 960DT 및 Ascend 980, 최대 384GB 메모리 및 38.4TB/s 대역폭으로 NVIDIA Rubin을 능가
-
-📝 핵심적 본문 요약
-화웨이가 2027년 1분기 출시 예정인 AI 가속기 어센드 960DT는 FP8 2PFLOPS, HBM 288GB, 대역폭 9.6TB/s 사양으로 엔비디아 B200의 연산 성능에는 못 미치나 메모리 대역폭에서 앞선다. 2029년 출시 예정인 어센드 980은 HBM 384GB와 38.4TB/s 대역폭을 갖춰 루빈의 메모리 사양을 상회한다. 다만 소프트웨어 생태계 격차로 엔터프라이즈 시장 경쟁력은 불확실하다.
+미국 국가안보국이 인공지능과 양자 컴퓨팅에 대응할 새 암호화 체계로 전환을 촉구하자 비트코인이 하루 만에 12% 하락한 5만2452달러에 거래됐다. 이더리움과 솔라나 등 주요 디지털 코인과 코인베이스글로벌 등 관련 기업 주가도 동반 하락했다. 24시간 동안 전체 암호화폐 시가총액은 약 1700억 달러 감소했다. 양자 컴퓨팅 취약성 우려는 2009년부터 제기됐으나 업계는 최근까지 먼 미래의 문제로 여겼다.
 (#천상천하 #jkhan012)
 
 ✨(In)sight
-엔비디아 CUDA 생태계가 사실상의 진입 장벽으로 작용하는 가운데 화웨이가 연산 성능 대신 메모리 용량과 대역폭으로 추론 처리량을 겨냥하는 전략은 추론 수요 급증 국면에서 유효한 우회로로 판단된다. 다만 사전 학습 단계의 엔비디아 의존이 지속되는 한 하드웨어 사양 우위만으로 점유율 확대를 기대하기 어렵다. 딥시크 등 국내 AI 기업의 어센드 도입 확대가 실질 수요로 이어지는지가 향후 실적 변별점이 될 전망이며, 소프트웨어 격차 축소 여부가 기대감과 실적을 가를 핵심 변수다.
+가설은 이번 급락이 실적 훼손이 아닌 보안 규제 기대감 붕괴에서 비롯됐다는 것이다. 비트코인 채굴 기업과 거래소 주가가 지수 대비 동반 하락한 점은 매출 구조가 거래 수수료와 채굴 보상에 집중된 비즈니스 모델의 취약성을 드러낸다. 반면 양자 내성 암호 전환 수요는 보안 소프트웨어 기업에 새 매출 동력을 제공한다. 단기 변동성은 심리적 요인이지만 전환 비용과 네트워크 업그레이드 부담은 장기 원가 구조를 바꾼다. 지금 주목할 지점은 해독 위험의 현실화 여부가 아니라 전환 속도가 자금 이탈을 앞지르는지다.
 
-#화웨이 #어센드 #엔비디아 #AI가속기 #HBM
+#비트코인 #양자컴퓨팅 #암호화체계 #시가총액급락 #보안규제
 
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jkhan012/224505350677)
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jkhan012/224505669076)
 ※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
 
-[2026-12-05 20:19] 리눅스 해커들, 구형 NVIDIA 칩의 성능을 한계까지 끌어내다
+[2026-12-06 06:14] 젠슨 황 "앨리스 황에 내가 먼저 접근… 2024년부터 베이징 등서 성적 관계 맺어"
 
 📝 핵심적 본문 요약
-리눅스 개발자들이 엔비디아의 구형 그래픽 칩에서 제한된 성능을 끌어내는 오픈소스 프로젝트 Nvdriver를 공개했다. 테슬라 V100을 대상으로 메모리 대역폭을 26% 이상 높이고 반정밀도 텐서 연산 성능을 9.3% 개선했다. 고가 제품 전용 가상화 기능을 일반 게포스 카드에서도 활용하는 계획을 추진 중이나 아직 실험적 단계이다.
+젠슨 황 엔비디아 CEO의 미 연방 하원 비공개 청문회 회의록이 공개되면서 앨리스 황과의 관계가 드러났다. 황 CEO는 2023년 말 싱가포르 행사에서 앨리스 황을 처음 만났다고 진술했다. 앨리스 황은 메가스피드 임원으로 자신을 소개했으며, 영업팀이 그를 데려온 것으로 확인됐다. 황 CEO는 캉웨이를 만난 적이 없다고 부인했으며, 앨리스 황에게 남편이 있다는 사실은 알고 있었으나 남편에 대해서는 알지 못한다고 답했다. 성적 관계는 2024년 하반기 이후 베이징과 상하이 호텔에서 있었고, 상하이에서 앨리스 황이 있는 방에서 잠들거나 자리를 비운 사실이 있다고 인정했다. 미중 정상회담 동행 당시 베이징에서도 영업팀이 앨리스 황을 초청해 만난 사실이 있으며, 접근은 자신이 먼저 했다고 진술했다.
 (#천상천하 #jkhan012)
 
 ✨(In)sight
-엔비디아의 소프트웨어 종속 전략에 대한 대안으로 Nvdriver가 부상한다. 구형 V100의 메모리 클럭 상향은 하드웨어 여유분을 소프트웨어로 회수하는 사례이며, 가상화 기능 개방은 서버 구축 비용 구조를 바꿀 변수이다. 다만 펌웨어 의존과 안정성 미검증으로 단기 실적 기여는 제한적이고, 기대감이 선행하는 국면으로 판단된다.
+엔비디아가 미중 기술 패권 경쟁의 최전선에 있는 가운데, CEO의 대중 접촉면이 정보기관 감청 리스크와 결합하는지가 핵심 가설이다. 경쟁사 대비 엔비디아의 매출 성장은 AI 가속기 수요에 집중되어 있으나, 중국 매출 비중과 규제 리스크가 밸류에이션 프리미엄을 제약하는 구조다. 이번 사안은 실적 훼손보다 지배구조 및 컴플라이언스 신뢰도에 대한 기대감 변동 요인으로 작용할 가능성이 크다. 단기 주가 반응은 실적보다 정치적 헤드라인 민감도에 좌우될 것으로 판단한다.
 
-#엔비디아 #Nvdriver #오픈소스 #GPU가상화 #리스크
+#엔비디아 #젠슨황 #미중갈등 #컴플라이언스 #AI반도체
 
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jkhan012/224505335502)
-※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
-
-[2026-12-05 20:26] GPU 언락 이것도 좋음
-https://github.com/Zagitta/gpu-unlock
-
-
-지원되는 GPU
-세대   카드   상태
-암페어 (RTX 30)   RTX 3050, 3060, 3060 Ti, 3070, 3070 Ti, 3080, 3080 Ti, 3090, 3090 Ti 및 RTX 3070/3080 노트북 GPU   안정적, 100건 이상의 사용자 보고서
-에이다 러브레이스 (RTX 40)   RTX 4060, 4060 Ti, 4070, 4070 SUPER, 4070 Ti, 4070 Ti SUPER, 4080, 4080 SUPER, 4090, 4090 D, RTX 4050/4060 노트북 GPU   실험적인
-튜링 (RTX 20)   RTX 2060, 2060 SUPER, 2070, 2070 SUPER, 2080, 2080 SUPER, 2080 Ti, Titan RTX   실험적인
-블랙웰(RTX 50)      지원되지 않음
-
-[2026-12-05 21:07] [Visualcapitalist] 순위: 2026년 세계 최고의 요리 100선
-Ranked: The World’s 100 Best Cuisines in 2026
-
-페루는 프랑스, 일본, 멕시코보다 순위가 높으며, 미국은 상위 15위 안에 들었다. 2026년 순위에서 세계 100대 최고 요리가 어떻게 비교되는지 확인해 보라.
-Peru outranks France, Japan, and Mexico, while the U.S. makes the top 15. See how the world’s 100 best cuisines compare in the 2026 rankings.
-
-[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/ranked-the-worlds-100-best-cuisines-in-2026/)
-
-[2026-12-05 21:31] 어느순간 올리브영템 예전보다 잘 안사게되는 이유
-https://theqoo.net/square/4428171269
-
-난 다이소가 좋더라.
-
-[2026-12-05 21:31] **📝. 비트코인, 4만2천달러 아래로 급락**
-__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
-
-JUST INBITCOIN CRASHES UNDER $42,000.
-
-코멘트:
-가상자산 시장의 급격한 조정은 위험자산 선호 심리가 빠르게 후퇴하고 있음을 보여준다. 지정학적 긴장과 유동성 축소 국면에서 비트코인이 전통적 위험자산과 동조화되는 경향이 재확인된 셈이다.
-
-#비트코인 #가상자산 #급락 #위험자산 #유동성
-
-[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%2C%204%EB%A7%8C2%EC%B2%9C%EB%8B%AC%EB%9F%AC%20%EC%95%84%EB%9E%98%EB%A1%9C%20%EA%B8%89%EB%9D%BD%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-05%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
-
-(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1091188))
-
-[2026-12-05 21:37] 나오지 않은 양자컴퓨터를 운운하면서
-양자보안을 언급하면
-
-그거 업무 시키려고 AI 에이전트 사용량은
-아무튼 증가하게 되는 그림.
-
-[2026-12-05 21:47] 삥땅의 어원 (ft. 버스 안내원, 안내양, 여차장, 경북 시내버스 승차권, 회수권)
-
-📝 핵심적 본문 요약
-화투의 1(솔)을 삥이라 부르던 관행에서 버스 안내원이 요금을 빼돌려 챙긴 비공식 일당을 삥땅이라 칭하게 되었다. 버스 회사는 횡령 우려로 안내원 외출을 승인과 몸수색으로 제한했고 휴일 외출 비중은 3% 수준이었다. 1986년 6월 후불제에서 선불제로 전환되고 안내방송과 자동문이 도입되며 안내원은 점차 사라졌다. 1989년 4월 김포교통 130번을 끝으로 시내버스에서, 같은 해 7월 고속버스에서도 사라졌으며 12월 30일 운수사업법에서 관련 조항이 삭제되어 직업 자체가 소멸했다. 승차권과 회수권은 잔돈 거스름의 불편을 줄이고 요금 빼돌리기를 막기 위해 도입되었다. 글감의 경북 시내버스 승차권은 40원 요금 시기의 일반 성인용 표로 추정된다.
-(#기록은기억을이긴다 #economystudy)
-
-✨(In)sight
-삥땅은 화투 한 장에서 출발한 비공식 현금 흐름의 언어로 남았다. 가설을 세워보면, 승차권과 토큰, 회수권 같은 표준화된 결제 도구의 등장은 요금 누수를 차단하는 회계 통제의 성격을 띠었고, 1986년 선불제 전환과 안내방송 도입 역시 같은 방향의 비용 구조 개선으로 읽힌다. 안내원이라는 인적 접점이 사라진 뒤 버스 운송은 노동 의존형 서비스에서 자동화 기반 대중교통으로 성격이 바뀌었다. 현금 없는 결제와 무인화가 보편화된 지금, 승차권 수집품은 결제 인프라 전환기의 실물 지표로 평가된다.
-
-#삥땅 #버스안내원 #승차권 #선불제 #현금흐름
-
-[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/economystudy/224505423111)
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jkhan012/224505677111)
 ※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※

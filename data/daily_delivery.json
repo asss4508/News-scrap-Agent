@@ -394,5 +394,11 @@
   },
   "2026-12-05/finance": {
     "status": "sent"
+  },
+  "2026-12-06/pharma": {
+    "status": "sent"
+  },
+  "2026-12-06/finance": {
+    "status": "sent"
   }
 }

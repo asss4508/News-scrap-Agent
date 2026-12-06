@@ -1,10 +1,10 @@
-[2026-12-05 18:24] #메모리 #주말
+[2026-12-06 11:57] ~~169,000₩~~ -> 31,800₩ 
 
-전자, 닉스 +0.9%, +0.5%
+이게 치킨게임이 아니면 뭘지..
+GPT는 상황이 매우 안좋아보이고, 
+이럴수록 엔트로픽도 좋아보이지 않음.
 
-[2026-12-05 21:36] **어제 HW 상승에는 이런 논리도 있습니다. 아마존CEO는 내년에 사이버보안에만 약 20%의 토큰이 더 쓰일 것으로 전망합니다.**
+참고로 저희 사이트에서 추정하는 ARR로는 조금 더 안좋아짐.
+(현재 무료 공개)
 
-Cyberoffense/defense is probably going to eat up a TON of compute and end up a continuous compute-intensive arms race. Even
-[$AMZN](https://x.com/search?q=%24AMZN&src=cashtag_click) CEO thinks cybersecurity would take up 20% of tokens consumed for the next year.
-
-https://x.com/aleabitoreddit/status/2118044688829845703
+Badonion.co.kr

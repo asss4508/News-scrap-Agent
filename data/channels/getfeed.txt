@@ -80,3 +80,1801 @@ AI 기술이 필요한 일자리는 한 분야에서 두 배 이상의 임금을
 Jobs requiring AI skills offer more than double the pay in one sector. Surprisingly, it's not technology. See how eight sectors rank.
 
 [📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/sp/hc01-how-much-more-can-you-earn-jobs-require-ai-skills/)
+
+[2026-12-10 02:49] [내일은 투자왕 - 김단테] 비트코인 반등의 진짜 이유
+
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=hor31r4QTkw)
+
+[2026-12-10 02:54] **📝. 피치, 양자내성암호 전환 비용·운영난 이미 현실화**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+FITCHTHE TIMING OF A BREAKTHROUGH CAPABLE OF COMPROMISING EXISTING CRYPTOGRAPHY IS UNCERTAIN, BUT THE COSTS AND OPERATIONAL CHALLENGES OF PREPARING ALREADY EXIST.
+
+
+코멘트:
+양자 컴퓨팅 위협의 도래 시점이 불확실하다는 사실은 오히려 전환 비용의 현재가치를 높이는 요인으로 작용한다. 암호 인프라의 교체는 수년 단위의 밸류체인 재편을 강제하므로, 시점 불확실성 자체가 금융·보안 부문의 구조적 비용 부담으로 전이되는 국면이다.
+
+#양자컴퓨팅 #암호체계 #피치 #사이버보안 #전환비용
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%ED%94%BC%EC%B9%98%2C%20%EC%96%91%EC%9E%90%EB%82%B4%EC%84%B1%EC%95%94%ED%98%B8%20%EC%A0%84%ED%99%98%20%EB%B9%84%EC%9A%A9%C2%B7%EC%9A%B4%EC%98%81%EB%82%9C%20%EC%9D%B4%EB%AF%B8%20%ED%98%84%EC%8B%A4%ED%99%94%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-10%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@firstsquaw](https://t.me/firstsquaw/199513))
+
+[2026-12-10 02:55] **📝. 비트코인 키 21초 내 해독에 양자컴퓨터 13대 연동 필요… 아직 단 한 대도 없어(구글 논문)**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+CRACKING A BITCOIN KEY IN 21 SECONDS WOULD TAKE 13 LINKED QUANTUM COMPUTERS, AND NOT EVEN ONE EXISTS YET, GOOGLE PAPER SHOWS
+
+코멘트:
+양자컴퓨터의 암호 해독 위협은 아직 공학적 한계에 봉착해 있으나, 이는 블록체인 보안이 영구적이지 않음을 시사한다. 기술 발전 속도가 가속화될 경우 암호화폐 생태계는 포스트 양자 암호로의 전환 압력에 직면할 수 있으며, 이는 디지털 자산 인프라의 구조적 재편을 강제할 것이다.
+
+#비트코인 #양자컴퓨터 #암호화폐보안 #구글논문 #포스트양자암호
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EB%B9%84%ED%8A%B8%EC%BD%94%EC%9D%B8%20%ED%82%A4%2021%EC%B4%88%20%EB%82%B4%20%ED%95%B4%EB%8F%85%EC%97%90%20%EC%96%91%EC%9E%90%EC%BB%B4%ED%93%A8%ED%84%B0%2013%EB%8C%80%20%EC%97%B0%EB%8F%99%20%ED%95%84%EC%9A%94%E2%80%A6%20%EC%95%84%EC%A7%81%20%EB%8B%A8%20%ED%95%9C%20%EB%8C%80%EB%8F%84%20%EC%97%86%EC%96%B4%28%EA%B5%AC%EA%B8%80%20%EB%85%BC%EB%AC%B8%29%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-09%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1093431))
+
+[2026-12-10 04:02] **📝. 연준 전망, 2027년 50bp 인상 후 2028년 50bp 인하 시사**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+FED PROJECTIONS IMPLY 50 BASIS POINTS OF RATE HIKES IN 2027, FOLLOWED BY 50 BPS IN CUTS IN 2028
+
+코멘트:
+연준의 장기 금리 경로가 인상 후 인하로 꺾이는 전망은 인플레이션 억제와 경기 둔화 대응 사이의 정책 딜레마를 반영한다. 시장은 단기 긴축보다 2028년 완화 신호에 주목하며 자산 가격 재조정이 나타날 수 있다.
+
+#연준 #금리인상 #금리인하 #통화정책 #경제전망
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%97%B0%EC%A4%80%20%EC%A0%84%EB%A7%9D%2C%202027%EB%85%84%2050bp%20%EC%9D%B8%EC%83%81%20%ED%9B%84%202028%EB%85%84%2050bp%20%EC%9D%B8%ED%95%98%20%EC%8B%9C%EC%82%AC%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-10%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1093709))
+
+[2026-12-10 04:07] FOMC 점도표 (2026년 12월 경제전망)
+
+[2026-12-10 04:36] **📝. 연준 의장 워시, 기업 고정투자 놀라운 속도로 확장**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+FED'S CHAIR WARSHBUSINESS FIXED INVESTMENT EXPANDING AT A REMARKABLE PACE
+
+코멘트:
+연준 수장이 기업 고정투자의 급격한 확장을 공개적으로 언급한 것은 통화정책 판단의 무게중심이 물가에서 설비투자·생산성으로 이동하고 있음을 시사한다. 자본지출 사이클의 가속은 공급측 확장을 통해 중기적 인플레이션 압력을 완화하는 요인으로, 금리 경로에 대한 시장의 기대를 재조정하게 만든다.
+
+#연준 #워시 #고정투자 #통화정책 #금리
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%97%B0%EC%A4%80%20%EC%9D%98%EC%9E%A5%20%EC%9B%8C%EC%8B%9C%2C%20%EA%B8%B0%EC%97%85%20%EA%B3%A0%EC%A0%95%ED%88%AC%EC%9E%90%20%EB%86%80%EB%9D%BC%EC%9A%B4%20%EC%86%8D%EB%8F%84%EB%A1%9C%20%ED%99%95%EC%9E%A5%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-10%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1093775))
+
+[2026-12-10 04:36] **📝. 연준 의장 워시, 지정학적 불확실성 고조 진단**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+FED CHAIR WARSHUNCERTAINTY ELEVATED, IN PART DUE TO GEOPOLITICS
+
+코멘트:
+지정학적 리스크가 통화정책의 핵심 변수로 부상하는 국면으로, 중앙은행이 공급 충격과 수요 둔화를 동시에 관리해야 하는 구조적 딜레마에 직면했음을 시사한다. 에너지·물류 교란은 인플레이션 경로를 왜곡해 금리 결정의 예측 가능성을 낮추고, 이는 글로벌 자본 흐름과 신흥국 금융 여건에 2차 파급을 초래한다.
+
+#연준 #통화정책 #지정학리스크 #인플레이션 #금리
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%97%B0%EC%A4%80%20%EC%9D%98%EC%9E%A5%20%EC%9B%8C%EC%8B%9C%2C%20%EC%A7%80%EC%A0%95%ED%95%99%EC%A0%81%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%20%EA%B3%A0%EC%A1%B0%20%EC%A7%84%EB%8B%A8%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-10%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1093768))
+
+[2026-12-10 04:36] **📝. 연준 의장 워시, 노동시장 완전고용 근접 관측**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+FED'S CHAIR WARSHWE'RE OBSERVING A LABOR MARKET CLOSE TO FULL EMPLOYMENT
+
+코멘트:
+완전고용 근접 발언은 임금 상승 압력과 서비스 물가 고착화 가능성을 시사하며, 연준의 금리 인하 경로를 제약하는 신호로 작용한다. 고용 호조가 곧 긴축 유지의 근거가 되는 구조적 딜레마가 재확인된 셈이다.
+
+#연준 #워시 #완전고용 #노동시장 #통화정책
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%97%B0%EC%A4%80%20%EC%9D%98%EC%9E%A5%20%EC%9B%8C%EC%8B%9C%2C%20%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5%20%EC%99%84%EC%A0%84%EA%B3%A0%EC%9A%A9%20%EA%B7%BC%EC%A0%91%20%EA%B4%80%EC%B8%A1%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-10%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1093783))
+
+[2026-12-10 04:47] **📝. 연준 의장 워시, 경제 강세·노동시장 균형 진단…인플레 대응 의지 재확인**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+FED CHAIR WARSHTHE ECONOMY IS STRONG AND LABOR MARKETS ARE LARGELY IN BALANCE, AND THE FED IS PREPARED TO DO AT IT TAKES ABOUT INFLATION.
+
+
+코멘트:
+연준 수장의 발언은 견조한 실물 지표에도 인플레 재점화 리스크를 경계하는 통화정책 기조를 재확인시킨다. 시장의 금리 인하 기대와 연준의 매파적 스탠스 간 간극이 좁혀지지 않을 경우 글로벌 자금 흐름과 신흥국 통화 변동성이 확대될 수 있다.
+
+#연준 #워시 #인플레이션 #노동시장 #통화정책
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%97%B0%EC%A4%80%20%EC%9D%98%EC%9E%A5%20%EC%9B%8C%EC%8B%9C%2C%20%EA%B2%BD%EC%A0%9C%20%EA%B0%95%EC%84%B8%C2%B7%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5%20%EA%B7%A0%ED%98%95%20%EC%A7%84%EB%8B%A8%E2%80%A6%EC%9D%B8%ED%94%8C%EB%A0%88%20%EB%8C%80%EC%9D%91%20%EC%9D%98%EC%A7%80%20%EC%9E%AC%ED%99%95%EC%9D%B8%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-10%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@firstsquaw](https://t.me/firstsquaw/199570))
+
+[2026-12-10 04:51] **📝. 연준 의장 워시, 주식시장보다 노동시장 안정에 주목**
+__Disclaimer: 면책고지, 모든 메세지는 벡터 기반 분산 표상형으로 작성 등의 사유로 착오가 발생할 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.__ [(증권사 채널 등 100개 추가하기)](https://t.me/addlist/f_sOeST6QOYxYjQ1)
+
+FED CHAIR WARSHHE IS NOT TERRIBLY FOCUSED ON EQUITY MARKETS, AND LABOR MARKETS HAVE STAYED SOLID AND WELL BALANCED.
+
+코멘트:
+연준 수장이 자산시장보다 실물 노동시장을 정책 판단의 준거로 삼겠다는 신호는 금리 경로가 주가 등락에 좌우되지 않음을 시사한다. 이는 시장 친화적 완화 기대를 낮추고 통화정책의 독립성과 물가·고용 중심 프레임을 재확인하는 구조적 전환이다.
+
+#연준 #워시 #노동시장 #통화정책 #금리
+
+[Gemini 기반 추가 조사🔍](https://www.google.com/search?q=%20%22%EC%97%B0%EC%A4%80%20%EC%9D%98%EC%9E%A5%20%EC%9B%8C%EC%8B%9C%2C%20%EC%A3%BC%EC%8B%9D%EC%8B%9C%EC%9E%A5%EB%B3%B4%EB%8B%A4%20%EB%85%B8%EB%8F%99%EC%8B%9C%EC%9E%A5%20%EC%95%88%EC%A0%95%EC%97%90%20%EC%A3%BC%EB%AA%A9%22%20%0A%0A%0ASearch%20and%20retrieve%20the%20latest%20news%20about%20within%20the%20last%203%20days%20from%20today%20%282026-12-10%2C%20GMT%2B9%29.%F0%9F%9A%A8%20Data%20Filtering%20Criteria%3A-%20Source%3A%20ONLY%20use%20mainstream%20global%20financial%20media%20%28e.g.%2C%20Bloomberg%2C%20Reuters%2C%20WSJ%2C%20CNBC%2C%20FT%29%20or%20official%20government%20press%20releases%20and%20websites.-%20Exclusion%3A%20Completely%20exclude%20AI-generated%20spam%20sites%2C%20automated%20crawlers%2C%20personal%20finance%20blogs%2C%20and%20low-credibility%20scrapers.%20Do%20not%20use%20them%20as%20sources.%F0%9F%9A%A8%20Output%20Format%20%26%20Language%20Requirements%3A%201.%20References%20First%3A%20You%20MUST%20list%20all%20the%20found%20articles%20%28including%20Title%2C%20Source%2C%20and%20Date%29%20at%20the%20VERY%20TOP%20of%20your%20response%20before%20presenting%20the%20rest%20of%20the%20search%20results.%202.%20Language%3A%20ALL%20of%20your%20response%2C%20including%20the%20article%20list%20and%20details%2C%20MUST%20be%20written%20entirely%20in%20Korean%20%28%ED%95%9C%EA%B5%AD%EC%96%B4%29.%0A%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20%20&udm=50)
+
+(Insight: @hyperspect | Source: [@marketfeed](https://t.me/marketfeed/1093839))
+
+[2026-12-10 05:01] [단기예보] 기상청 통보문
+2026년 12월 10일 (목)요일 05:00 발표□ (종합) 오늘까지 강원산지 중심 많은 눈, 풍랑과 동해안 너울 유의
+ 
+○ (오늘, 10일) 전국 대체로 흐리고 비(일부 수도권과 강원내륙.산지, 충북중.북부, 남부지방 산지 비 또는 눈),
+   밤(18~24시)에 충남권과 충북남부, 전라권, 경남권, 경북권중.남부, 제주도 차차 비 그치겠으나, 
+   내일 새벽(00~06시)까지 수도권과 충북중.북부, 경북북부, 아침(06~09시)까지 강원도 이어지는 곳 있겠음,
+   내일 새벽(00~06시)에 충남권과 전북 곳에 따라 0.1mm 미만 빗방울
+ 
+○ (내일, 11일) 전국 대체로 흐리다가 오전부터 가끔 구름많음
+ 
+○ (모레, 12일) 전국 가끔 구름많음
+ 
+○ (글피, 13일) 전국 구름많다가 오후부터 점차 흐려짐,
+   오후(12~18시)부터 제주도, 밤(18~24시)부터 전남광주, 경남권 비
+
+* 예상 강수량(10~11일)
+- (수도권) 서울.인천.경기, (10일)서해5도: 5~10mm
+- (강원도) 강원동해안.산지: 5~30mm/ 강원내륙: 5~10mm
+- (충청권) 충북, (10일)대전.세종.충남: 5~10mm
+- (전라권, 10일) 전남광주, 전북: 5~10mm
+- (경상권) (10일)경북동해안.북동산지, (10~12일)울릉도.독도: 5~30mm/ 대구.경북내륙, (10일)부산.울산.경남: 5~10mm
+- (제주도, 10일) 제주도: 5~10mm
+
+* 예상 적설(10일)
+- (수도권) 경기북동부: 1cm 안팎
+- (강원도, 10~11일) 강원중.북부산지: 5~20cm/ 강원남부산지: 5~10cm/ 강원내륙: 2~7cm
+- (경상권) 경북북동산지: 1~5cm
+
+
+※ 특보 및 예비특보 발표현황은 아래의 사이트를 참고하시기 바랍니다.
+- 기상청 날씨누리(www.weather.go.kr)
+- 방재기상정보시스템(afso.kma.go.kr)
+※ 특정관리해역 특보현황(afso.kma.go.kr/m/wrnSpec.jsp)
+
+[2026-12-10 05:52] [Visualcapitalist] 순위: 기후 성과 최상위 국가들
+Ranked: The Top Countries for Climate Performance
+
+배출량, 재생에너지, 에너지 사용, 기후 정책을 기준으로 2027 기후변화 성과 지수에서 가장 높은 순위를 차지한 국가들을 확인하세요.
+See which countries rank highest in the 2027 Climate Change Performance Index, based on emissions, renewable energy, energy use, and climate policy.
+
+[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/sp/mrc01-top-countries-climate-performance/)
+
+[2026-12-10 05:52] [Visualcapitalist] 지도로 보는 미국 주별 평균 신용카드 잔액
+Mapped: The Average Credit Card Balance in Every U.S. State
+
+2026년 10월 미국의 평균 신용카드 잔액은 6,714달러에 달했으며, 위스콘신주의 5,366달러에서 워싱턴 D.C.의 7,881달러까지 분포했다.
+The average U.S. credit card balance reached $6,714 in October 2026, ranging from $5,366 in Wisconsin to $7,881 in Washington, D.C.
+
+[📜📜📜**본문보기**📜📜📜](https://www.visualcapitalist.com/mapped-average-credit-card-balances-by-u-s-state-in-2026/)
+
+[2026-12-10 06:03] 한 달 동안 약효가 지속되는 기술과 한 달 동안 안심할 수 있는 기술은 다르다
+
+📝 핵심적 본문 요약
+릴리가 브레니파타이드 월제형 임상 1상 중간 결과를 발표했다. 주 1회 선행 투여 없이 월 1회 투여로 20주간 9.7~13.7%의 체중감량을 달성했다. 다만 월제형 신규 체중감량 시장은 분자변형 기술만으로 진입하기 어렵고, 약물 노출 제어와 내약성 확보가 관건이다. 펩트론의 데포 기반 방출 제어 기술은 릴리의 분자변형 기술과 상호보완적 관계로 해석된다.
+(#I_know_where_I_am #findingst1)
+
+✨(In)sight
+글로벌 비만치료제 시장은 주 1회 제형 중심에서 월제형과 체중유지 시장으로 분화하는 국면이다. 분자변형 기술은 반감기 연장에 강점을 보이나 최초 투약 내약성 제어에는 한계가 있고, 데포 기반 방출 제어 기술은 PK 테일러링에서 차별화된다. 두 기술은 대체가 아닌 보완 관계로, 릴리와 펩트론의 2년 공동연구 성과가 향후 사업개발로 구체화될지가 관건이다. 신규 체중감량 시장 진입에는 내약성 데이터가 실적과 기대감을 가르는 핵심 변수로 작용할 전망이다.
+
+#비만치료제 #월제형 #펩트론 #릴리 #GLP1
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/findingst1/224510654145)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 06:10] [Dr.J's Insight] 미국 금리는 올랐는데 마이크론은 날았다 - Why?: "워시의 매, 메모리의 엔진"
+
+📝 핵심적 본문 요약
+미국 연준이 기준금리를 4.00~4.25%로 0.25%포인트 인상하고 내년 두 차례 추가 인상을 예고했다. 근원 PCE 물가가 3.3%로 목표치를 크게 웃돌고 유가와 관세, AI 투자 과열이 인플레이션을 자극한 결과다. 같은 날 마이크론은 2년 만에 풀린 자사주 매입 한도와 실적 성장 기대에 힘입어 8.3% 상승했다. 금리 인상은 성장주 전반의 할인율을 높이지만 이익과 주주환원이 이를 앞서는 기업은 차별화된다. 한국 증시는 외국인 매도와 금리차 확대로 메모리 대형주 중심의 조정 압력을 받고 있다.
+(#여의도_밤안개 #bsj7000)
+
+✨(In)sight
+미 국채 10년물이 5%대에 머무는 가운데 마이크론과 엔비디아의 주가 괴리는 밸류에이션 부담이 아니라 수급 엔진의 차이에서 발생한다는 가설이 성립한다. 마이크론은 자사주 매입 재개와 HBM 중심의 이익 급증으로 금리 부담을 상쇄하는 반면, 한국 메모리주는 동일한 업황에도 외국인 순매도와 낮은 주주환원율로 할인을 받고 있다. 최근 변동은 실적보다 수급과 기대감에 기인한 측면이 크며, 이익 추정치 상향과 자본정책 가시성이 확인될 경우 국내 반도체주의 재평가 여지가 존재한다.
+
+#연준금리인상 #마이크론 #자사주매입 #메모리반도체 #한국증시
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/bsj7000/224510655106)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 07:12] "브랜드의 시대는 저물고 유통의 시대가 왔다"... 워런 버핏의 투자 궤적으로 본 소비재 시장의 권력 이동
+
+📝 핵심적 본문 요약
+워런 버핏은 찰리 멍거의 영향으로 강력한 소비재 브랜드를 경제적 해자로 삼아 코카콜라와 질레트 등에서 큰 수익을 거두었다. 미디어 파편화와 위탁 생산 보편화로 신생 기업 진입 장벽이 낮아지고 아마존과 월마트와 코스트코 등 유통업체가 자체 브랜드를 키우며 시장 주도권을 확보했다. 크래프트 하인즈 투자 손실은 브랜드 가치가 유통업체로 이동했음을 보여준 사례이다.
+(#피우스 #jeunkim)
+
+✨(In)sight
+가설은 소비재 기업의 경쟁 우위가 제품 브랜드에서 매대 장악력으로 재편된다는 것이다. 코스트코 커클랜드 시그니처의 연간 매출 급증과 크래프트 하인즈 주가 급락을 대조하면 유통 채널이 실적을 좌우하는 구조가 확인된다. 코카콜라처럼 정체성 결합과 독점 유통망을 갖춘 브랜드는 방어력이 유지되나 듀라셀과 질레트 같은 대체 가능 필수재는 자체 브랜드와 저가 경쟁에 밀려 마진이 압박받는다. 향후 소비재 투자에서는 브랜드 인지도보다 유통 접점과 대체 불가능성을 먼저 검증해야 한다.
+
+#워런버핏 #소비재브랜드 #유통업체 #자체브랜드 #경제적해자
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jeunkim/224509635191)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 07:15] 연준과 워시의 매파본능이 나왔다 (feat 점도표와 중립금리)
+
+📝 핵심적 본문 요약
+연준은 기준금리를 만장일치로 0.25%p 인상했다. 이번 회의의 핵심은 점도표와 중립금리 상향 조정이다. 점도표는 내년 두세 차례 인상으로 매파적으로 이동했고, 중립금리 전망은 3.4%로 높아졌다. 월러는 물가 상승 압력이 경제 전반에 퍼져 있다고 언급했다. 한미 금리차는 1.00%p로 벌어졌다.
+(#메르 #ranto28)
+
+✨(In)sight
+연준의 매파적 점도표와 중립금리 상향은 긴축 기조가 예상보다 길어질 수 있음을 시사한다. 중립금리 상승은 현재 금리가 경제를 억누르는 강도가 약해졌다는 신호로, 향후 금리 인하 폭이 제한될 가능성을 뒷받침한다. 한미 금리차 확대는 원화 약세와 자본 유출 압력으로 이어질 수 있으며, 한국은행의 대응 여력이 관건이다. 이번 조정이 실적보다 기대 심리에 기반한 위험자산 랠리에 제동을 걸 요인인지 판단이 필요하다.
+
+#연준 #금리인상 #중립금리 #한미금리차 #매파
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/ranto28/224510675510)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 07:24] 금리 인상 불구 반도체 지수 3% 상승
+
+📝 핵심적 본문 요약
+연준이 기준금리를 연 4.00~4.25%로 0.25%포인트 인상했다. 점도표는 내년 두 차례 추가 인상을 예고하며 매파적으로 해석됐다. S&P500은 발표 직후 1.4% 하락했으나 보합으로 마감했고, 마이크론 급등에 힘입어 필라델피아 반도체지수는 3.29% 상승했다.
+(#pokara61 #pokara61)
+
+✨(In)sight
+연준의 매파적 점도표에도 반도체지수가 3.29% 상승한 것은 금리 민감도보다 실적 가시성이 부각된 결과로 해석된다. 마이크론은 자사주 매입 제한 해제로 11% 넘게 급등했고, 마이크로소프트와 어도비는 4~5%대 약세를 보였다. 이익이 확인되는 하드웨어와 기대감에 의존한 소프트웨어의 차별화가 뚜렷하다. 반도체 랠리의 지속 여부는 마이크론 실적이 검증할 것이다.
+
+#연준금리인상 #점도표 #반도체지수 #마이크론 #실적차별화
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/pokara61/224510692505)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 07:40] MBX 창업자이자 비만 전문의가 말하는 타이트레이션의 단축, 그리고 타이트레이션프리의 가치
+
+📝 핵심적 본문 요약
+MBX의 월제형 비만치료제 임상 1상 컨퍼런스콜에서 루이스 아론 박사가 타이트레이션 일정 단축과 내약성 개선의 필요성을 절실하게 언급했다. MBX는 12주 만에 10.6% 체중감량을 달성했으나 목표제품특성은 빠른 용량 증량에 머문다. 펩트론은 타이트레이션 자체를 없애는 기술적 도전을 추진 중이다.
+(#I_know_where_I_am #findingst1)
+
+✨(In)sight
+비만치료제 시장에서 경쟁 우위의 축이 체중감량 폭에서 투약 편의성과 내약성으로 이동하는 가설을 세울 수 있다. 월 1회 투여를 달성한 MBX조차 빠른 용량 증량을 목표로 두는 점은 타이트레이션 자체를 제거하려는 펩트론 기술의 난이도와 차별성을 대조적으로 부각한다. 글로벌 빅파마가 경구·월제형 파이프라인을 확장하는 흐름 속에서 투약 부담 축소가 처방 확대의 핵심 변수로 부상하는지가 관전 포인트다. 주가 변동이 기술 성과에 대한 기대감에 기반한 것인지 향후 임상 데이터와 허가 일정에 따른 실적으로 검증되는지가 관건이다.
+
+#펩트론 #비만치료제 #GLP1 #타이트레이션 #월제형
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/findingst1/224510698905)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 07:40] [시사금융용어] 셀러 파이낸싱(Seller Financing)
+
+◆셀러 파이낸싱(Seller Financing)이란 부동산이나 기업 인수합병 거래에서 매도자(Seller)가 매수자(Buyer)에게 매매대금의 일부를 직접 빌려주는 것을 의미한다.정부가 지난해 수도권 규제지역을 중심으로 주택담보대출 한도를 최대 6억원으로 묶으며 자금조달이 어려워진 매수자들 사이에서 거래 대안으로 주목받고 있다.통상적인 부동산 거래에서는 매수자가 은행 등 금융기관에서 주택담보대출을 받아 매매대금을 치른다.하지만 셀러 파이낸싱 방식에서는 금융기관을 거치지 않고도 매도자가 직접 채권자 역할을 맡아 매수자로부터 약정한 원
+
+[📜📜📜**본문보기**📜📜📜](https://news.einfomax.co.kr/news/articleView.html?idxno=4448854)
+
+[2026-12-10 07:45] **1.📚 Top 리포트**(12-10 07:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 셀트리온, 이제는 미국 알레르기 시장도 접수
+IBK투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98651)]
+조회수: 17,464
+
+🥈. 쓰리에이로직스, ESL 중심의 외형 회복
+미래에셋증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98657)]
+조회수: 12,351
+
+🥉. 자이에스앤디, 4분기부터 확인될 실적 성장
+한화투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98654)]
+조회수: 12,281
+
+🎖️. 액스비스, 각형 배터리 수주가 이끈 외형 회복, 과제는 수익성
+미래에셋증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98656)]
+조회수: 12,177
+
+✋. 오아, 외형 성장 뒤에 남은 수익성 과제
+미래에셋증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98655)]
+조회수: 11,790
+
+6️⃣. 티앤알바이오팹, 움트는 성과, 커지는 기대감
+키움증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98650)]
+조회수: 11,629
+
+7️⃣. 에이치엔에스하이텍, ACF가 이끈 외형 성장, 환율에 가려진 이익
+미래에셋증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98652)]
+조회수: 11,479
+
+8️⃣. 한국공항, 실적은 좋으나 통합 여부는 미정
+하나증권(2026-12-04) [[링크](https://m.stock.naver.com/research/company/98653)]
+조회수: 11,414
+
+9️⃣. , Eugenes FICC Update
+유진투자증권(2026-11-30) [[링크](https://m.stock.naver.com/research/debenture/11631)]
+조회수: 11,028
+
+🔟. , 채권 Daily (2026.11.30)
+유안타증권(2026-11-30) [[링크](https://m.stock.naver.com/research/debenture/11633)]
+조회수: 10,996
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 07:47] 천재는 탐조등과 같다... 눈부신 빛 뒤에 가려진 맹점
+
+📝 핵심적 본문 요약
+엔비디아의 젠슨 황이 중국 첨단 칩 유출 의혹과 전 임원과의 관계로 의회 조사를 받는다. AI 시대를 개척한 통찰력과 별개로 지배구조와 국가 안보 판단에서 맹점이 드러났다. 엘리자베스 홈스와 아인슈타인 사례 역시 특정 영역의 천재성이 전방위적 판단력을 보장하지 않음을 보여준다.
+(#피우스 #jeunkim)
+
+✨(In)sight
+AI 반도체 수요 급증으로 엔비디아 시가총액이 글로벌 선두를 유지하는 가운데, 젠슨 황의 대중 선호도와 실제 기업 통제 리스크 사이의 괴리를 점검할 필요가 있다. H200 대중 수출 규제와 전직 임원 연루 의혹은 매출 성장 기대와 규제 리스크를 동시에 자극한다. 실적 견인은 데이터센터 매출 비중 확대에 근거하나, 최근 변동성은 지정학 헤드라인에 따른 심리 요인이 크다. 경쟁사 대비 높은 밸류에이션은 독점적 지위를 반영하나 지배구조 리스크가 할인 요인으로 작용할 수 있다.
+
+#엔비디아 #젠슨황 #AI반도체 #지정학리스크 #지배구조
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jeunkim/224509754701)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 07:48] [Dr.J's Insight] "미 국방수권법(NDAA)"에 올라탄 반도체 3법: 삼성·SK는 살았지만 "한국은 숙제를 받았다!"
+
+📝 핵심적 본문 요약
+미국 의회가 2027 회계연도 국방수권법 합의안을 공개했다. 총 1조 1410억 달러 규모 법안에 대중국 반도체 수출통제 3법이 포함됐고 전작권 전환에는 의회 인증과 60일 대기 관문이 신설됐다. 삼성전자와 SK하이닉스의 중국 공장은 기존 시설 예외로 직격탄을 피했으나 증설과 공정 고도화는 제한된다.
+(#여의도_밤안개 #bsj7000)
+
+✨(In)sight
+이번 법안의 핵심은 대중 통제 강화가 미국 장비사의 경쟁 조건을 정비하는 방향으로 설계됐다는 점이다. 매치법이 DUV 판매와 정비를 막으면 ASML과 도쿄일렉트론의 중국 매출이 줄어드는 반면 어플라이드머티어리얼즈와 램리서치에는 상대적 반사이익이 발생한다. 한국 장비업체는 미국의 동등 통제 요구와 중국의 국산화 50% 규정이라는 양방향 압박에 노출된다. 반면 중국 메모리 증설이 정비 차질로 둔화되면 HBM과 첨단 D램에서 한국의 대체 불가능성은 커지는 구도다. 예외 조항은 기존 시설에 한정된 유예다.
+
+#국방수권법 #반도체수출통제 #삼성전자 #SK하이닉스 #매치법
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/bsj7000/224510693734)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 08:12] [하나TV [하나증권]] 눈 깜짝 않은 연준 l 12월 FOMC l 261210 하나증권 리서치센터 모닝브리프
+
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=bHDbeYiTIH4)
+
+[2026-12-10 08:21] [마크 헐버트]  2027년에 가치주를 사야 하는 올바른 이유와 잘못된 이유
+
+📝 핵심적 본문 요약
+마켓워치 칼럼은 올해 가치주의 성과가 내년 알파를 예측하지 못한다는 점을 지적한다. 월별·연도별 데이터에서 가치 프리미엄은 무작위적 관계만 보이나, 1926년 이후 장기적으로는 가치주가 성장주를 압도했다는 사실이 유효하다. 단기 모멘텀 대신 저비용 가치주 ETF와 저평가 우량주 분산 투자가 바람직한 전략으로 제시된다.
+(#피우스 #jeunkim)
+
+✨(In)sight
+최근 가치주 강세가 실적 개선이 아닌 금리 경로 기대감에 따른 섹터 로테이션 성격을 띠는지 검증이 필요하다. 성장주 대비 밸류에이션 할인 폭과 배당수익률 격차를 대조하면 가치 프리미엄의 지속 가능성을 가늠할 수 있다. 가설은 단기 알파의 자기상관이 낮다는 점이다. 따라서 추세 추종보다 장기 프리미엄을 전제로 한 저비용 ETF 분산 접근이 위험 대비 합리적이다.
+
+#가치주 #성장주 #가치프리미엄 #ETF #섹터로테이션
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jeunkim/224510288799)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 08:23] 국제금융속보
+[12.10] FOMC, 0.25%p 인상 및 2회 추가 인상 예고. 워시 의장은 물가안정 강조 등
+
+출처: 국제금융센터
+
+[📜📜📜**본문보기**📜📜📜](https://www.kcif.or.kr/annual/reportView?rpt_no=37782&mn=001002)
+
+[2026-12-10 08:42] Citadel Market Commentary 26.12.09
+
+📝 핵심적 본문 요약
+기업의 AI 토큰 사용량은 89% 늘었지만 전체 지출은 제자리이고 토큰당 가격은 47% 하락했다. 지출의 약 90%는 도입 1년을 넘긴 기업에서 발생하며 초기 기업 지출 증가율은 18개월 차에 월 7%로 둔화됐다. 프론티어 모델 업그레이드가 마무리되면서 가격 인하분이 사용량으로 흘러갔고, 토큰 가격은 50% 하락한 반면 B200 임대료는 27.5% 상승했다.
+(#최이지 #opushk)
+
+✨(In)sight
+AI 토큰 가격이 급락하는 가운데 사용량 증가가 매출로 전환되는 비율이 낮아지는 국면이다. 모델 기업은 항공사처럼 가격 경쟁에 노출되고 클라우드 인프라는 공항처럼 모델 간 승패와 무관하게 컴퓨트 수요를 흡수한다. 토큰 가격이 절반으로 내려도 칩 임대료는 오르는 구조에서 매출을 유지하려면 칩 시간당 토큰 처리량이 2.55배 늘어야 한다. 결국 하이퍼스케일러의 마진 안정성과 모델 기업의 가격 결정력 사이 격차가 실적을 가를 것이며, 상위 1% 고객이 지출 80%를 차지하는 구조는 소수 고객 사용 방식 변화에 전체 시장이 흔들릴 수 있음을 보여준다.
+
+#AI토큰 #가격경쟁 #하이퍼스케일러 #컴퓨트수요 #모델마진
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/opushk/224510738801)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 08:45] **1.📚 Top 리포트**(12-10 08:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. , 채권 Daily (2026.11.30)
+유안타증권(2026-11-30) [[링크](https://m.stock.naver.com/research/debenture/11633)]
+조회수: 11,004
+
+🥈. , Daily Bond Morning Brief(2026.11.30)
+다올투자증권(2026-11-30) [[링크](https://m.stock.naver.com/research/debenture/11632)]
+조회수: 10,896
+
+🥉. , Market Weekly Check ME up!
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/economy/14096)]
+조회수: 10,350
+
+🎖️. , [FI Comment] 미래대응기금의 채권시장 영향 점검
+한화투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11655)]
+조회수: 9,647
+
+✋. , 채권 Daily (2026.12.04)
+유안타증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11653)]
+조회수: 9,552
+
+6️⃣. , Eugenes FICC Update
+유진투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11652)]
+조회수: 9,548
+
+7️⃣. , Daily Bond Morning Brief(2026.12.03)
+다올투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11648)]
+조회수: 9,512
+
+8️⃣. , 채권 Daily (2026.12.03)
+유안타증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11646)]
+조회수: 9,501
+
+9️⃣. , Eugenes FICC Update
+유진투자증권(2026-12-02) [[링크](https://m.stock.naver.com/research/debenture/11640)]
+조회수: 9,473
+
+🔟. , Eugenes FICC Update
+유진투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11645)]
+조회수: 9,472
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 08:45] **2.📚 종목분석 리포트**(12-10 08:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. MH머트리얼즈, 새 이름, 새 사업, 새 출발
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98694)]
+조회수: 279
+
+🥈. 데이원컴퍼니, AI 직무교육 확대와 오프라인 시장 진출
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98693)]
+조회수: 270
+
+🥉. 더핑크퐁컴퍼니, 상품 및 라이선스 성장, 관건은 해외 콘텐츠
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98696)]
+조회수: 261
+
+🎖️. 닷밀, B2C 매출 반등, 1H27 공공 수주에 주목
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98695)]
+조회수: 252
+
+✋. 매드업, 광고와 자체 브랜드의 동반 성장
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98697)]
+조회수: 238
+
+6️⃣. 엔비알모션, 증설 효과를 확인할 2027년
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98698)]
+조회수: 231
+
+7️⃣. 다날, 스테이블코인으로 모색하는 성장 기회
+한국IR협의회(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98700)]
+조회수: 218
+
+8️⃣. 현대지에프홀딩스, 지배구조 강화 마무리 단계. 높아지는 주주환원
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98699)]
+조회수: 213
+
+9️⃣. 디앤디파마텍, 화이자 불확실성의 현실화, 이제는 MASH 기술이전이 관건
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98703)]
+조회수: 194
+
+🔟. 바이오플러스, 필러에 콜라겐을 더하다
+한국IR협의회(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98701)]
+조회수: 193
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 08:45] **3.📚 산업분석 리포트**(12-10 08:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 기타) 삼성전자가 휴머노이드를 만드는 시대 (비어있는 공급망, 부품 업체들의 기회)
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47484)]
+조회수: 68
+
+🥈. 섬유의류) 따뜻한 겨울, 식어가는 소비 심리
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47483)]
+조회수: 66
+
+🥉. 인터넷포탈) [IBKS Daily] 인터넷/게임
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47485)]
+조회수: 33
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 08:45] **4.📚 경제분석 리포트**(12-10 08:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. (매크로 따라잡기) 12월 FOMC: 연준의 긴축 의지와 제약 요인
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14120)]
+조회수: 93
+
+🥈. 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14119)]
+조회수: 81
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 08:45] **5.📚 데일리 리포트**(12-10 08:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 12/10 KB 리서치 모닝코멘트
+KB증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38461)]
+조회수: 168
+
+🥈. 12/9 KB 리서치 장마감코멘트
+KB증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38458)]
+조회수: 164
+
+🥉. 국내 주식 마감 시황 - 반도체 삭풍 속 非반도체 선방(12월 9일)
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38460)]
+조회수: 85
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 08:45] **6.📚 투자전략 리포트**(12-10 08:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. ETF Strategy - ETF 시장 모니터:소외 섹터 반등
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41114)]
+조회수: 107
+
+🥈. 12/10 달러, 금리 인상에도 약보합
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41115)]
+조회수: 43
+
+🥉. 12/10, 매파적이었으나 감당가능했던 12월 FOMC
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41116)]
+조회수: 14
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 08:45] **7.📚 채권분석 리포트**(12-10 08:45 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 12월 FOMC: 금리 인상보다 중요한 것은 긴축의 종착점
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11681)]
+조회수: 53
+
+🥈. 12월 FOMC Review: 2027년 동결 전망 유지
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11682)]
+조회수: 50
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 09:26] 오마하의 현인이 남긴 투자 유산... '건설적 낙관주의'의 힘
+
+📝 핵심적 본문 요약
+짐 크레이머는 워런 버핏의 투자 성공 비결로 건설적 낙관주의와 인내력을 꼽았다. 버핏은 냉철한 독립적 사고로 기업과 경영진을 먼저 판단하고 10년 이상 장기 보유했다. 1900년 이후 미국 증시는 10년 중 약 7년 상승했으며, 공포에 따른 이탈은 반등 기회 상실 비용을 초래한다. 버핏의 낙관주의는 철저한 준비와 규율, 막대한 현금 비축을 동반했다.
+(#피우스 #jeunkim)
+
+✨(In)sight
+가설은 버핏식 인내 자본이 금리 변동성과 밸류에이션 부담이 공존하는 국면에서 방어적 성과 우위를 보인다는 것이다. 최근 버크셔의 사상 최대 현금 보유는 시장 기대감이 실적 대비 과열됐다는 신호로 해석되며, S&P 500 장기 연평균 수익률과 반도체 주도 장세를 대조하면 단기 모멘텀 추종보다 현금흐름 기반 우량주 장기 보유가 위험 조정 수익에서 우위를 점할 가능성이 크다. 실적과 기대감의 괴리를 구분하는 규율이 핵심이다.
+
+#워런버핏 #가치투자 #장기투자 #건설적낙관주의 #현금보유
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/jeunkim/224509522713)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 09:26] 중국 이슈브리핑Issue Briefing
+최근 중국의 증시부양책 평가 및 전망
+
+출처: 국제금융센터
+
+[📜📜📜**본문보기**📜📜📜](https://www.kcif.or.kr/economy/economyView?rpt_no=37783&mn=003003)
+
+[2026-12-10 09:27] [Dr.J's Insight] 3.9% 성장의 착시, 반도체를 빼면 1.6%: 2027년 한국경제가 풍랑을 건널 "역발상 처방전"
+
+📝 핵심적 본문 요약
+2027년 한국 성장률 전망은 3.9~4.1%로 16년 만의 최고 수준이다. 반도체를 제외하면 성장률은 1.6%에 그쳐 잠재성장률을 밑돈다. 미국 301조 관세, 중국 공급과잉, 금리 인상, 집값 상승, 청년 고용 악화 등 다섯 가지 위험이 겹친다. 반도체 비축, HBM 쿼터 외교, 과실의 지분 분배가 대안으로 제시된다.
+(#여의도_밤안개 #bsj7000)
+
+✨(In)sight
+반도체 단일 엔진에 의존한 성장 구조라는 가설을 세우면 지표가 이를 뒷받침한다. 반도체 제외 성장률 1.6%와 청년 고용률 42.9%의 역행은 호황의 과실이 청년과 내수로 흐르지 않음을 시사한다. 301조 관세와 중국 공급과잉은 수출 원가와 마진을 압박하는 구조적 변수다. 성장률 상승이 실적 근거인지 기대감인지 구분해야 하며, 지분 기반 분배와 칩 기반 협상이 차별화 포인트다.
+
+#반도체 #한국경제 #301조관세 #HBM #청년고용
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/bsj7000/224510761470)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 09:45] 미국 분석보고서Analysis Report
+미국 연준 12월 FOMC 회의 결과 및 평가
+
+출처: 국제금융센터
+
+[📜📜📜**본문보기**📜📜📜](https://www.kcif.or.kr/economy/economyView?rpt_no=37784&mn=003002)
+
+[2026-12-10 10:00] **1.📚 Top 리포트**(12-10 10:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. , Market Weekly Check ME up!
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/economy/14096)]
+조회수: 10,432
+
+🥈. , [FI Comment] 미래대응기금의 채권시장 영향 점검
+한화투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11655)]
+조회수: 9,682
+
+🥉. , 채권 Daily (2026.12.04)
+유안타증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11653)]
+조회수: 9,575
+
+🎖️. , Eugenes FICC Update
+유진투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11652)]
+조회수: 9,569
+
+✋. , Daily Bond Morning Brief(2026.12.03)
+다올투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11648)]
+조회수: 9,517
+
+6️⃣. , 채권 Daily (2026.12.03)
+유안타증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11646)]
+조회수: 9,506
+
+7️⃣. , Eugenes FICC Update
+유진투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11645)]
+조회수: 9,477
+
+8️⃣. , Daily Bond Morning Brief(2026.12.04)
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11651)]
+조회수: 9,468
+
+9️⃣. LG씨엔에스, 2027년 성장 동력의 다변화
+한화투자증권(2026-12-09) [[링크](https://m.stock.naver.com/research/company/98692)]
+조회수: 7,369
+
+🔟. 포스코인터내셔널, 인니팜, 꾸준히 벌고 더 커진다
+유안타증권(2026-12-08) [[링크](https://m.stock.naver.com/research/company/98674)]
+조회수: 7,106
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 10:00] **2.📚 종목분석 리포트**(12-10 10:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 에스피지, 레인보우로보틱스향 감속기 공급 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98706)]
+조회수: 897
+
+🥈. 레인보우로보틱스, 돌아온 왕자, 삼성전자와의 협력은 공고함
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98705)]
+조회수: 874
+
+🥉. 매드업, 광고와 자체 브랜드의 동반 성장
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98697)]
+조회수: 697
+
+🎖️. 한국피아이엠, 덱스트러스를 만들기 위해 꼭 필요한 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98708)]
+조회수: 682
+
+✋. 디앤디파마텍, 화이자 불확실성의 현실화, 이제는 MASH 기술이전이 관건
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98703)]
+조회수: 656
+
+6️⃣. 로보티즈, 2027년 우즈베키스탄 공장 가동을 기다리며
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98707)]
+조회수: 629
+
+7️⃣. MH머트리얼즈, 새 이름, 새 사업, 새 출발
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98694)]
+조회수: 558
+
+8️⃣. 더핑크퐁컴퍼니, 상품 및 라이선스 성장, 관건은 해외 콘텐츠
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98696)]
+조회수: 540
+
+9️⃣. 엔비알모션, 증설 효과를 확인할 2027년
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98698)]
+조회수: 532
+
+🔟. 다날, 스테이블코인으로 모색하는 성장 기회
+한국IR협의회(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98700)]
+조회수: 523
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 10:00] **3.📚 산업분석 리포트**(12-10 10:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 기타) 삼성전자가 휴머노이드를 만드는 시대 (비어있는 공급망, 부품 업체들의 기회)
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47484)]
+조회수: 427
+
+🥈. 인터넷포탈) [IBKS Daily] 인터넷/게임
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47485)]
+조회수: 248
+
+🥉. 섬유의류) 따뜻한 겨울, 식어가는 소비 심리
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47483)]
+조회수: 221
+
+🎖️. 기타) 안녕하세요 데일리에요 (로봇/방산/조선)
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47486)]
+조회수: 190
+
+✋. 자동차) 현실화
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47487)]
+조회수: 114
+
+6️⃣. 기타) [유안타이슈테마] 양자내성암호 시장 개화 준비
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47488)]
+조회수: 113
+
+7️⃣. 기타) 미국 국방수권법과 보스턴다이나믹스 청문회: 탈중국으로 수렴
+DS투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47489)]
+조회수: 60
+
+8️⃣. 기타) ‘주가 누르기 방지법’ 실제 수혜는 배당을 늘리는 회사
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47491)]
+조회수: 53
+
+9️⃣. 기타) [ESG] 같은 땅인데, 자회사에선 1.7조원, 모회사에선 5천억원
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47490)]
+조회수: 45
+
+🔟. 증권) 잠들지 않는 미국 증시
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47492)]
+조회수: 24
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 10:00] **4.📚 경제분석 리포트**(12-10 10:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. (매크로 따라잡기) 12월 FOMC: 연준의 긴축 의지와 제약 요인
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14120)]
+조회수: 220
+
+🥈. 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14119)]
+조회수: 201
+
+🥉. 열어둔 백투백 인상
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14122)]
+조회수: 76
+
+🎖️. 12/10, Kiwoom Morning Letter
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14121)]
+조회수: 68
+
+✋. [높아진 점도표, 달라지지 않은 대응 강도] 12월 FOMC 리뷰: 점도표 상향의 내용과 거시경제적 시사점
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14123)]
+조회수: 54
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 10:00] **5.📚 데일리 리포트**(12-10 10:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 12/10 KB 리서치 모닝코멘트
+KB증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38461)]
+조회수: 522
+
+🥈. 12/9 KB 리서치 장마감코멘트
+KB증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38458)]
+조회수: 319
+
+🥉. [IBKS Daily] Morning Brief(261210)
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38462)]
+조회수: 172
+
+🎖️. 국내 주식 마감 시황 - 반도체 삭풍 속 非반도체 선방(12월 9일)
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38460)]
+조회수: 159
+
+✋. SK증권 아침에 슥_2026.12.10
+SK증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38463)]
+조회수: 141
+
+6️⃣. [Market Time] 마이크론 대규모 주주환원 기대감 확대
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38464)]
+조회수: 122
+
+7️⃣. Daily 신한생각 (12월 10일)
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38468)]
+조회수: 84
+
+8️⃣. Daily Morning Brief(2026.12.10)
+다올투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38467)]
+조회수: 81
+
+9️⃣. 국내주식 마감 시황 (26.12.09) - 큰 거 온다!
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38469)]
+조회수: 56
+
+🔟. Daily Market Digest (12월 10일)
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/daily/38466)]
+조회수: 51
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 10:00] **6.📚 투자전략 리포트**(12-10 10:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. ETF Strategy - ETF 시장 모니터:소외 섹터 반등
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41114)]
+조회수: 260
+
+🥈. 닷컴 시대의 복기: 1998년 vs. 2000년 조정
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41121)]
+조회수: 130
+
+🥉. [IBKS Market Comment] 12월 FOMC, 시장 예상에 부합
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41120)]
+조회수: 114
+
+🎖️. 12/10 달러, 금리 인상에도 약보합
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41115)]
+조회수: 109
+
+✋. 12/10, 매파적이었으나 감당가능했던 12월 FOMC
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41116)]
+조회수: 107
+
+6️⃣. Equity Strategy - 12월 FOMC회의: 예정된 수순
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41117)]
+조회수: 96
+
+7️⃣. 초미의 관심사로 떠오른 AI 보안
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41122)]
+조회수: 75
+
+8️⃣. 닷컴 시대의 복기: 1998년 vs. 2000년 조정
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41119)]
+조회수: 61
+
+9️⃣. [IBKS Daily] Start with IBKS(2026.12.10) 2026년 12월 FOMC 25bp 인상
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41118)]
+조회수: 57
+
+🔟. AI 악재에 외국인 순매도 지속, 12 월 FOMC 앞둔 경계 국면
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/invest/41123)]
+조회수: 51
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 10:00] **7.📚 채권분석 리포트**(12-10 10:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 12월 FOMC: 금리 인상보다 중요한 것은 긴축의 종착점
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11681)]
+조회수: 129
+
+🥈. 12월 FOMC Review: 2027년 동결 전망 유지
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11682)]
+조회수: 120
+
+🥉. Daily Bond Morning Brief(2026.12.10)
+다올투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11684)]
+조회수: 109
+
+🎖️. Eugenes FICC Update
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11685)]
+조회수: 92
+
+✋. 12월 FOMC 리뷰: 인상의 중후반부에 진입
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11683)]
+조회수: 74
+
+6️⃣. [12월 FOMC Review] 인상. 긴축 속도는 더 빠르게, 긴축 정도는 물음표
+SK증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11686)]
+조회수: 66
+
+7️⃣. 금리 올리고 추가 인상도 시사, 그러나 금융여건 분명히 긴축
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11687)]
+조회수: 52
+
+8️⃣. [FOMC 리뷰] 1월 연속 인상 전망
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11691)]
+조회수: 40
+
+9️⃣. [12월 FOMC] 눈 깜짝 않은 연준
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11688)]
+조회수: 38
+
+🔟. 단기금리 언제 안정될까?
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11689)]
+조회수: 31
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 10:10] 요즘 금융 혁신은 개인을 해방시켜 준다고 하지만, 대부분 개인을 전문 투기꾼의 수준으로 끌어올린다는 점_"레버리지를 민주화"_이코노미스트
+
+📝 핵심적 본문 요약
+금융 혁신은 개인을 투기꾼 수준으로 끌어올렸다. 세계경제포럼 보고서에 따르면 금융 이해도가 낮은 이들일수록 파생상품과 예측 시장에 더 많이 뛰어든다. 이들은 워렌 버핏과 잭 보글에게 자산을 맡겼다면 더 나은 결과를 얻었을 것이다. 보글의 인덱스 펀드는 연평균 수수료 0.05%로 시장을 바꿨다. 시장 민주화를 내건 금융가들의 수익 챙기기가 이어진다.
+(#솔로몬 #tama2020)
+
+✨(In)sight
+금융 민주화를 내건 혁신 상품의 확산은 개인 투자자의 위험 노출과 정비례하는 것으로 보인다. 저비용 인덱스 펀드와 레버리지 ETF의 수수료 및 자금 유입 추이를 대조하면, 접근성이 높아질수록 투기성 자산 비중이 커지는 구조가 확인된다. 수익은 상품 판매자에 집중되고 개인은 변동성 부담을 떠안는 비즈니스 모델이다. 최근 자금 유입이 실적이 아닌 기대감에 기반한 것인지 검증이 필요하며, 반엘리트 수사를 내건 자산일수록 엘리트 수익 구조를 강화하는 역설을 주목해야 한다.
+
+#금융혁신 #인덱스펀드 #암호화폐 #투기자산 #레버리지ETF
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/tama2020/224510817458)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 10:11] 다음으로 숨겨진 취약점은 핵심 화학물질_FT
+
+📝 핵심적 본문 요약
+중국의 희토류 시장 지배력이 서방 공급망과 국가 안보 위협으로 부상한 가운데 화학 물질 공급망의 만연한 의존성이 간과되고 있다. 반도체 한 개 제조에 약 500가지 공정 화학 물질이 필요하며 이들은 국방 농업 제약 에너지의 핵심 요소이다. 중국은 전 세계 화학제품 생산의 3분의 1 이상을 장악하고 미국은 13.5%에 그친다. 불투명성은 위험한 병목 현상이며 기존 데이터는 취약점 진단에 불충분하다.
+(#솔로몬 #tama2020)
+
+✨(In)sight
+희토류 사례는 전략적 의존성을 늦게 발견할 때의 비용을 보여준다. 화학 분야는 공급망 데이터의 불투명성으로 인해 취약점 진단 자체가 어려운 구조이다. 최근 중국의 인듐 허가제 도입과 웨이퍼 가격 급등은 규제가 실물 가격에 전이되는 경로를 확인시켜 주었다. 원료 의약품 통제력 확대는 헬스케어 밸류체인 전반의 리스크를 자극하는 요인이다. 명확한 분류 체계와 중요 화학물질 목록의 지속적 갱신이 투자 및 정책 우선순위 설정의 선행 조건으로 판단된다.
+
+#희토류 #화학공급망 #중국지배력 #핵심광물 #공급망회복력
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/tama2020/224510809891)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 10:12] 중국의 정책 변화가 청정 에너지 성장 둔화의 주요 원인_FT
+
+📝 핵심적 본문 요약
+국제에너지기구는 올해 전 세계 재생에너지 발전 용량이 733기가와트 증가할 것으로 전망했다. 이는 전년 대비 11% 감소한 수치로 20여 년 만에 첫 연간 감소세이다. 중국이 고정가격 구매제도 폐지로 증설이 391기가와트로 23% 줄어든 것이 직접 원인이다. 중국을 제외한 나머지 국가는 7% 증가하며 인도와 동남아, 사하라 이남 아프리카가 성장을 주도한다. 내년에는 완만한 성장세 복귀가 예상된다.
+(#솔로몬 #tama2020)
+
+✨(In)sight
+중국 정책 변경으로 재생에너지 증설이 일시 둔화하는 가운데 인도와 동남아, 아프리카의 분산형 태양광이 대체 성장축으로 부상하는 구도이다. 중국이 중앙집중 대규모 발전 모델이라면 이들 신흥국은 옥상 태양광 중심의 분산 모델이라는 대조를 보인다. 풍력과 태양광 비중이 전력 생산에서 17%에서 28%로 확대되는 경로는 정책 리스크와 무관하게 구조적임을 시사한다. 현 조정은 실적 훼손보다 정책 전환에 따른 기대감 조정 성격이 강하며, 분산형 밸류체인과 신흥국 수요 노출 기업에 주목할 근거가 된다.
+
+#재생에너지 #태양광 #분산형발전 #중국정책변화 #신흥국수요
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/tama2020/224510804250)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 10:38] 이삭토스트 굿
+
+[2026-12-10 10:55] **메타, 개인 AI 에이전트 ‘뮤즈(Muse)’ 한국 출시**
+
+- Meta가 12월 10일 개인 AI 에이전트 Muse를 한국에 출시함  
+- iOS와 Android 앱, muse.ai에서 이용할 수 있으며, 기본 기능은 무료이고 유료 구독도 제공  
+- 채팅으로 할 일을 맡기면 이메일 작성, 온라인 양식 입력, 상품 가격 비교, 여행 일정 정리 등을 처리함. 오래 걸리는 작업은 앱을 닫아도 계속 진행  
+- 한국 출시 파트너로 11번가, 마이리얼트립, 무신사/29CM, 쏘카, 요기요, 지니뮤직, CJ온스타일, CJ올리브영, G마켓이 참여  
+- Spaces에서는 여행 예약 정보와 날짜별 일정을 한곳에서 관리하는 화면처럼, 원하는 기…
+
+https://news.hada.io/topic?id=38710
+
+[2026-12-10 10:55] 피클견제?
+
+[2026-12-10 11:00] [단기예보] 기상청 통보문
+2026년 12월 10일 (목)요일 11:00 발표□ (종합) 오늘까지 강원산지 중심 많은 눈, 풍랑과 동해안 너울 유의, 모레 아침기온 중부지방과 남부내륙 중심 영하권
+ 
+○ (오늘, 10일) 전국 대체로 흐리고 비(일부 수도권과 강원내륙.산지, 충북중.북부, 남부지방 산지 비 또는 눈),
+   밤(18~24시)에 충남권과 충북남부, 전라권, 경남권, 경북권중.남부, 제주도 차차 비 그치겠으나, 
+   내일 새벽(00~06시)까지 수도권과 충북중.북부, 경북북부, 아침(06~09시)까지 강원도 비 또는 눈 이어지는 곳 있겠음,
+   내일 새벽(00~06시)에 충남권과 전북 곳에 따라 0.1mm 미만 빗방울
+ 
+○ (내일, 11일) 전국 대체로 흐리다가 오전부터 가끔 구름많음
+ 
+○ (모레, 12일) 전국 가끔 구름많음
+ 
+○ (글피, 13일) 전국 구름많다가 오후부터 점차 흐려짐,
+   오후(12~18시)부터 제주도, 밤(18~24시)부터 전남광주, 경남권 비
+
+* 예상 강수량(10~11일)
+- (수도권) 인천.경기(남서부 제외): 5~10mm/ 서울.경기남서부, (10일)서해5도: 5mm 안팎
+- (강원도) 강원동해안.산지: 5~20mm/ 강원내륙: 5~10mm
+- (충청권) 충북, (10일)대전.세종.충남: 5mm 안팎
+- (전라권, 10일) 전남광주, 전북: 5mm 안팎
+- (경상권, 10일) 경북동해안.북동산지, (10~12일)울릉도.독도: 5~20mm/ (10~11일)대구.경북내륙, 부산.울산.경남: 5mm 안팎
+- (제주도, 10일) 제주도: 5mm 안팎
+
+* 예상 적설(10일)
+- (수도권) 경기북동부: 1cm 미만
+- (강원도, 10~11일) 강원산지: 3~10cm(많은 곳 강원북부산지 15cm 이상)/ 강원내륙: 1~5cm
+- (경상권) 경북북동산지: 1cm 안팎
+
+
+※ 특보 및 예비특보 발표현황은 아래의 사이트를 참고하시기 바랍니다.
+- 기상청 날씨누리(www.weather.go.kr)
+- 방재기상정보시스템(afso.kma.go.kr)
+※ 특정관리해역 특보현황(afso.kma.go.kr/m/wrnSpec.jsp)
+
+[2026-12-10 11:09] [태린이아빠 주식투자] 2026.12.10 FOMC 무난히 통과 현금 25% 유지 매수 시그널은 아직
+
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=XDovH4D6qEo)
+
+[2026-12-10 11:13] 카카오 공급량 반토막 … 엘니뇨가 몰고 올 또 다른 인플레 공포
+
+키워드: #부족
+
+공급 부족으로 수출업체와 가공업체 간 물량 확보 경쟁도 치열해지고 있다. 공장에 납품되는 카카오의 실질 매입가는 이미 코트디부아르 당국이 정한 공식 농가 판매가격보다 15%가량 높은 수준에서 형성되고 있다. 당초...
+
+[본문보기](https://www.newdaily.co.kr/site/data/html/2026/12/10/2026121050125.html)
+
+[2026-12-10 11:16] 한국피아이엠, 동국제약, 보스터디이내믹스 로봇 밸류 체인.
+
+📝 핵심적 본문 요약
+한국피아이엠은 2001년 설립된 국내 1위 MIM 업체로 티타늄 MIM 양산 기술과 8mm 초소형 감속기 시제품을 확보했다. 휴머노이드 손가락 관절용 20mm 이하 감속기는 절삭 가공으로 대량생산이 어려워 MIM 공법이 대안으로 부각된다. 중국을 제외하면 글로벌 경쟁사가 드물어 국내 대기업과 글로벌 업체의 두 번째 공급처 후보로 평가된다. 2025년 매출 369억 원 중 83%가 자동차 부품이다.
+(#pokara61 #pokara61)
+
+✨(In)sight
+한국피아이엠 주가 급등은 실적이 아닌 기대감에 근거한다는 가설이 우선 검증 대상이다. 매출 83%가 자동차 부품인 현 구조와 달리 티타늄 MIM 감속기 양산은 시제품 단계에 머문다. 현대모비스가 아틀라스 액추에이터와 그리퍼를 모두 맡은 밸류체인 구조와 대조하면 한국피아이엠은 관절 내부 초소형 감속기라는 틈새에 위치한다. 중국 수출 금지에 따른 공급망 재편과 보스턴다이내믹스 거래 준비가 실질 계약으로 전환되는지가 재평가의 분수령이다.
+
+#한국피아이엠 #티타늄MIM #초소형감속기 #보스턴다이내믹스 #휴머노이드
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/pokara61/224510892751)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 11:19] K-DEX 2026 - 대한민국 국제지상군방위산업전 (1) - 현대로템과 위아 (+ 경량화 105mm 자주포의 수출 소식)
+
+📝 핵심적 본문 요약
+블로거가 정년퇴직을 15일 앞두고 연차를 내고 K-DEX 2026 전시회를 방문했다. 현대차그룹 출신으로서 의리를 살려 현대로템과 위아를 먼저 리뷰했다. KAI와 한화, 대한항공이 목업 위주 전시를 한 반면, 현대로템과 기아는 실물 위주로 전시해 높은 평가를 받았다. 다만 입장료 3만원 대비 전체 규모가 빈약해 방산 4강이라는 정부 목표와 괴리가 있다고 지적했다.
+(#ruffino #orangeshirts)
+
+✨(In)sight
+현대로템과 기아의 실물 위주 전시는 목업에 그친 경쟁사 대비 차별화된 신뢰도를 입증한 사례로, 방산 전시회의 질적 수준이 수주 경쟁력과 직결됨을 시사한다. 방산 4강 목표에도 전시회 규모가 폴란드 MSPO나 두바이 IDEX에 미치지 못하는 현실은 정책과 실행 간 괴리를 드러낸다. K2전차와 아이언비전 등 실물 라인업을 보유한 현대로템의 수출 모멘텀이 유효한 가운데, 전시회 통합 확대 여부가 향후 해외 수주 가시성을 좌우할 변수로 판단된다.
+
+#KDEX2026 #현대로템 #방산4강 #K2전차 #방위산업
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/orangeshirts/224510899223)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 11:43] MBX 월1회 데이터 공개
+
+📝 핵심적 본문 요약
+미장에서 MBX바이오가 월1회 비만약 1상 데이터 공개 후 60% 이상 급등했다. 12주 임상 1상에서 MBX4291이 체중감량 10.6%를 달성했다. 컨콜에서는 릴리의 월1회 후보 브레니파타이드를 직접 겨냥했다. MBX는 비활성화 기술로 최고농도 도달을 늦춰 짧은 타이트레이션을 달성했다고 밝혔으나 타이트레이션 프리에는 실패했다. 반감기 연장 기술로 1개월 이상은 어렵다고 언급했다. 주가 상승으로 시총 5조를 달성했다.
+(#인상주의 #gmyhhj)
+
+✨(In)sight
+MBX바이오 급등은 실적이 아닌 기대감이 주도한 국면이다. 릴리 브레니파타이드의 반감기 약 11일 대비 최고농도 도달 시점을 12일째로 늦춘 비활성화 기술이 핵심 차별점이나 타이트레이션 프리 실패는 초기 부작용 리스크가 남아 있음을 시사한다. 경쟁사 데이터의 부작용 수치 미공개와 대조하면 현재 밸류에이션은 임상 초기 단계의 서사에 크게 의존한다. 가설은 반감기 연장과 투여 주기 확장이 상용화 관건이라는 것으로, 1개월 이상 주기 기술을 보유한 국내 바이오텍의 재평가 여지도 함께 부각된다. 실질적 검증은 후기 임상과 안전성 데이터에서 나올 것이다.
+
+#MBX바이오 #비만약 #브레니파타이드 #임상1상 #타이트레이션
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/gmyhhj/224510925564)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 11:43] [하나TV [하나증권]] 해외부동산 "높아진 문턱 앞에서 " [2027전망 하나증권 리서치 포럼]  #하민호 #하나증권 #REITs #상업용빌딩#미국금리
+
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=1_E6x84PdJ4)
+
+[2026-12-10 12:00] **1.📚 Top 리포트**(12-10 12:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. , Market Weekly Check ME up!
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/economy/14096)]
+조회수: 10,567
+
+🥈. , [FI Comment] 미래대응기금의 채권시장 영향 점검
+한화투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11655)]
+조회수: 9,692
+
+🥉. , 채권 Daily (2026.12.04)
+유안타증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11653)]
+조회수: 9,584
+
+🎖️. , Eugenes FICC Update
+유진투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11652)]
+조회수: 9,578
+
+✋. , Daily Bond Morning Brief(2026.12.03)
+다올투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11648)]
+조회수: 9,526
+
+6️⃣. , 채권 Daily (2026.12.03)
+유안타증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11646)]
+조회수: 9,515
+
+7️⃣. , Eugenes FICC Update
+유진투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11645)]
+조회수: 9,486
+
+8️⃣. , Daily Bond Morning Brief(2026.12.04)
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11651)]
+조회수: 9,474
+
+9️⃣. LG씨엔에스, 2027년 성장 동력의 다변화
+한화투자증권(2026-12-09) [[링크](https://m.stock.naver.com/research/company/98692)]
+조회수: 7,846
+
+🔟. 포스코인터내셔널, 인니팜, 꾸준히 벌고 더 커진다
+유안타증권(2026-12-08) [[링크](https://m.stock.naver.com/research/company/98674)]
+조회수: 7,185
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 12:00] **2.📚 종목분석 리포트**(12-10 12:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 에스피지, 레인보우로보틱스향 감속기 공급 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98706)]
+조회수: 1,570
+
+🥈. 레인보우로보틱스, 돌아온 왕자, 삼성전자와의 협력은 공고함
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98705)]
+조회수: 1,387
+
+🥉. LG씨엔에스, 증가하는 AI 해킹, 외양간 고쳐드립니다
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98715)]
+조회수: 1,379
+
+🎖️. 한국피아이엠, 덱스트러스를 만들기 위해 꼭 필요한 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98708)]
+조회수: 1,277
+
+✋. 매드업, 광고와 자체 브랜드의 동반 성장
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98697)]
+조회수: 1,225
+
+6️⃣. 로보티즈, 2027년 우즈베키스탄 공장 가동을 기다리며
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98707)]
+조회수: 1,127
+
+7️⃣. 디앤디파마텍, 화이자 불확실성의 현실화, 이제는 MASH 기술이전이 관건
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98703)]
+조회수: 1,028
+
+8️⃣. MH머트리얼즈, 새 이름, 새 사업, 새 출발
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98694)]
+조회수: 879
+
+9️⃣. 엔비알모션, 증설 효과를 확인할 2027년
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98698)]
+조회수: 872
+
+🔟. 다날, 스테이블코인으로 모색하는 성장 기회
+한국IR협의회(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98700)]
+조회수: 863
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 12:00] **3.📚 산업분석 리포트**(12-10 12:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 기타) 삼성전자가 휴머노이드를 만드는 시대 (비어있는 공급망, 부품 업체들의 기회)
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47484)]
+조회수: 663
+
+🥈. 기타) ‘주가 누르기 방지법’ 실제 수혜는 배당을 늘리는 회사
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47491)]
+조회수: 602
+
+🥉. 기타) [유안타이슈테마] 양자내성암호 시장 개화 준비
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47488)]
+조회수: 487
+
+🎖️. 인터넷포탈) [IBKS Daily] 인터넷/게임
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47485)]
+조회수: 477
+
+✋. 기타) 안녕하세요 데일리에요 (로봇/방산/조선)
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47486)]
+조회수: 463
+
+6️⃣. 자동차) 현실화
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47487)]
+조회수: 429
+
+7️⃣. 기타) 미국 국방수권법과 보스턴다이나믹스 청문회: 탈중국으로 수렴
+DS투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47489)]
+조회수: 424
+
+8️⃣. 기타) [ESG] 같은 땅인데, 자회사에선 1.7조원, 모회사에선 5천억원
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47490)]
+조회수: 405
+
+9️⃣. 섬유의류) 따뜻한 겨울, 식어가는 소비 심리
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47483)]
+조회수: 343
+
+🔟. 증권) 잠들지 않는 미국 증시
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47492)]
+조회수: 259
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 12:00] **4.📚 경제분석 리포트**(12-10 12:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. (매크로 따라잡기) 12월 FOMC: 연준의 긴축 의지와 제약 요인
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14120)]
+조회수: 309
+
+🥈. 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14119)]
+조회수: 286
+
+🥉. [높아진 점도표, 달라지지 않은 대응 강도] 12월 FOMC 리뷰: 점도표 상향의 내용과 거시경제적 시사점
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14123)]
+조회수: 252
+
+🎖️. 열어둔 백투백 인상
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14122)]
+조회수: 199
+
+✋. 12/10, Kiwoom Morning Letter
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14121)]
+조회수: 153
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 12:00] **5.📚 채권분석 리포트**(12-10 12:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. Daily Bond Morning Brief(2026.12.10)
+다올투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11684)]
+조회수: 279
+
+🥈. Eugenes FICC Update
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11685)]
+조회수: 265
+
+🥉. [FOMC 리뷰] 1월 연속 인상 전망
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11691)]
+조회수: 244
+
+🎖️. 12월 FOMC: 금리 인상보다 중요한 것은 긴축의 종착점
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11681)]
+조회수: 177
+
+✋. 12월 FOMC Review: 2027년 동결 전망 유지
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11682)]
+조회수: 173
+
+6️⃣. [12월 FOMC Review] 인상. 긴축 속도는 더 빠르게, 긴축 정도는 물음표
+SK증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11686)]
+조회수: 138
+
+7️⃣. 12월 FOMC 리뷰: 인상의 중후반부에 진입
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11683)]
+조회수: 126
+
+8️⃣. [12월 FOMC] 눈 깜짝 않은 연준
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11688)]
+조회수: 115
+
+9️⃣. 금리 올리고 추가 인상도 시사, 그러나 금융여건 분명히 긴축
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11687)]
+조회수: 114
+
+🔟. 단기금리 언제 안정될까?
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11689)]
+조회수: 102
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 12:07] 올해 바이오유럽에선 빅파마도 K바이오를 예습해 왔다(약업닷컴 권혁진기자)
+
+📝 핵심적 본문 요약
+알지노믹스가 릴리로부터 4회차 공동연구비를 수령했다. RNA 치환효소 플랫폼으로 표적 지정형 기술이전 구조를 구축하고 임상 후보물질 도출 단계에 진입했다. 알츠하이머 치료제 RZ-003은 APOE4 mRNA를 절단하고 APOE2로 치환하는 방식이며 전임상과 기술이전 논의가 진행 중이다. 망막색소변성증 치료제 RZ-004와 원형 RNA 플랫폼 인비보카티도 파트너링을 추진하고 있다.
+(#검색왕 #alteking)
+
+✨(In)sight
+글로벌 빅파마들이 개별 후보물질 이전에서 플랫폼 단위 반복 계약 구조로 이동하는 흐름 속에서 알지노믹스의 표적 지정형 모델은 마일스톤 누적형 매출 가시성을 확보하는지가 관건이다. 릴리 외 파트너 확장과 RZ-003 전임상 데이터가 실적 근거인지 기대감인지 구분하는 지점에서 주가 변동성이 결정될 가능성이 있다. 코스닥 150 편입과 게이트웨이 랩스 입주 같은 이벤트는 수급 재료에 해당하며 기술이전 성사 여부가 본질적 가치를 좌우한다.
+
+#알지노믹스 #RNA치환효소 #기술이전 #릴리 #바이오플랫폼
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/alteking/224510993585)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 13:26] 2027년 투자자들이 포트폴리오에서 '균형'을 추구해야 하는 이유_골드만 삭스
+
+📝 핵심적 본문 요약
+골드만삭스 리서치는 기업 이익 성장률 정점과 연준 긴축, 인플레이션 둔화가 예상되는 2027년에 균형 잡힌 포트폴리오가 더 큰 이익을 가져다줄 것으로 전망한다. 자산 배분 책임자 크리스티안 뮐러-글리스만은 채권과 주식이 위험 조정 수익률 측면에서 유사한 성과를 낼 가능성이 높다고 밝혔다. 채권 수익률 상승과 인플레이션 완화로 채권이 주식 비중 감소를 완충하는 데 효과적일 수 있다. 대체 자산은 성장주 투자와 인플레이션 헤지, 위험 완화 수단으로 활용될 수 있다.
+(#솔로몬 #tama2020)
+
+✨(In)sight
+가설은 채권의 위험 완화 기능이 제한적이라는 기존 통념이 인플레이션 둔화와 수익률 곡선 정상화로 뒤집힌다는 것이다. 최근 주식과 채권의 양의 상관관계가 약화되며 금리 민감도가 높은 기술주 조정 국면에서 채권이 완충 역할을 수행하기 시작했다. AI 자본 지출의 실제 수익률 검증이 미뤄질수록 사모 시장 밸류에이션 재조정 위험이 공모 시장보다 크게 남는다. 상대적 수익률과 상관관계 이점을 대조하면 60/40 포트폴리오의 부활은 실적 근거보다 심리 회복에 기대는 측면이 강하다.
+
+#골드만삭스 #자산배분 #채권주식상관관계 #AI자본지출 #사모시장밸류에이션
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/tama2020/224511069321)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 14:00] **1.📚 Top 리포트**(12-10 14:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. , Market Weekly Check ME up!
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/economy/14096)]
+조회수: 10,704
+
+🥈. , [FI Comment] 미래대응기금의 채권시장 영향 점검
+한화투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11655)]
+조회수: 9,700
+
+🥉. , 채권 Daily (2026.12.04)
+유안타증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11653)]
+조회수: 9,592
+
+🎖️. , Eugenes FICC Update
+유진투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11652)]
+조회수: 9,584
+
+✋. , Daily Bond Morning Brief(2026.12.03)
+다올투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11648)]
+조회수: 9,532
+
+6️⃣. , 채권 Daily (2026.12.03)
+유안타증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11646)]
+조회수: 9,521
+
+7️⃣. , Eugenes FICC Update
+유진투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11645)]
+조회수: 9,493
+
+8️⃣. , Daily Bond Morning Brief(2026.12.04)
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11651)]
+조회수: 9,480
+
+9️⃣. LG씨엔에스, 2027년 성장 동력의 다변화
+한화투자증권(2026-12-09) [[링크](https://m.stock.naver.com/research/company/98692)]
+조회수: 8,263
+
+🔟. 포스코인터내셔널, 인니팜, 꾸준히 벌고 더 커진다
+유안타증권(2026-12-08) [[링크](https://m.stock.naver.com/research/company/98674)]
+조회수: 7,227
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 14:00] **2.📚 종목분석 리포트**(12-10 14:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 에스피지, 레인보우로보틱스향 감속기 공급 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98706)]
+조회수: 2,214
+
+🥈. LG씨엔에스, 증가하는 AI 해킹, 외양간 고쳐드립니다
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98715)]
+조회수: 2,178
+
+🥉. 레인보우로보틱스, 돌아온 왕자, 삼성전자와의 협력은 공고함
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98705)]
+조회수: 1,963
+
+🎖️. 한국피아이엠, 덱스트러스를 만들기 위해 꼭 필요한 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98708)]
+조회수: 1,865
+
+✋. 매드업, 광고와 자체 브랜드의 동반 성장
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98697)]
+조회수: 1,722
+
+6️⃣. 로보티즈, 2027년 우즈베키스탄 공장 가동을 기다리며
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98707)]
+조회수: 1,618
+
+7️⃣. 디앤디파마텍, 화이자 불확실성의 현실화, 이제는 MASH 기술이전이 관건
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98703)]
+조회수: 1,382
+
+8️⃣. 클로봇, DLS 인수 완료, 로봇 솔루션 기업으로 전환
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98714)]
+조회수: 1,298
+
+9️⃣. 씨메스로보틱스, 진짜 소프트웨어를 만드는 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98709)]
+조회수: 1,221
+
+🔟. 엔비알모션, 증설 효과를 확인할 2027년
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98698)]
+조회수: 1,213
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 14:00] **3.📚 산업분석 리포트**(12-10 14:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 기타) ‘주가 누르기 방지법’ 실제 수혜는 배당을 늘리는 회사
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47491)]
+조회수: 957
+
+🥈. 기타) 삼성전자가 휴머노이드를 만드는 시대 (비어있는 공급망, 부품 업체들의 기회)
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47484)]
+조회수: 856
+
+🥉. 기타) [유안타이슈테마] 양자내성암호 시장 개화 준비
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47488)]
+조회수: 770
+
+🎖️. 자동차) 현실화
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47487)]
+조회수: 721
+
+✋. 기타) 안녕하세요 데일리에요 (로봇/방산/조선)
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47486)]
+조회수: 718
+
+6️⃣. 기타) 미국 국방수권법과 보스턴다이나믹스 청문회: 탈중국으로 수렴
+DS투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47489)]
+조회수: 709
+
+7️⃣. 인터넷포탈) [IBKS Daily] 인터넷/게임
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47485)]
+조회수: 705
+
+8️⃣. 기타) [ESG] 같은 땅인데, 자회사에선 1.7조원, 모회사에선 5천억원
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47490)]
+조회수: 694
+
+9️⃣. 섬유의류) 따뜻한 겨울, 식어가는 소비 심리
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47483)]
+조회수: 475
+
+🔟. 증권) 잠들지 않는 미국 증시
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47492)]
+조회수: 430
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 14:00] **4.📚 경제분석 리포트**(12-10 14:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. [높아진 점도표, 달라지지 않은 대응 강도] 12월 FOMC 리뷰: 점도표 상향의 내용과 거시경제적 시사점
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14123)]
+조회수: 443
+
+🥈. (매크로 따라잡기) 12월 FOMC: 연준의 긴축 의지와 제약 요인
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14120)]
+조회수: 421
+
+🥉. 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14119)]
+조회수: 400
+
+🎖️. 열어둔 백투백 인상
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14122)]
+조회수: 335
+
+✋. 12/10, Kiwoom Morning Letter
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14121)]
+조회수: 243
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 14:00] **5.📚 채권분석 리포트**(12-10 14:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. Daily Bond Morning Brief(2026.12.10)
+다올투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11684)]
+조회수: 472
+
+🥈. [FOMC 리뷰] 1월 연속 인상 전망
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11691)]
+조회수: 458
+
+🥉. Eugenes FICC Update
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11685)]
+조회수: 455
+
+🎖️. 12월 FOMC: 금리 인상보다 중요한 것은 긴축의 종착점
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11681)]
+조회수: 248
+
+✋. 12월 FOMC Review: 2027년 동결 전망 유지
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11682)]
+조회수: 245
+
+6️⃣. [12월 FOMC Review] 인상. 긴축 속도는 더 빠르게, 긴축 정도는 물음표
+SK증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11686)]
+조회수: 226
+
+7️⃣. [12월 FOMC] 눈 깜짝 않은 연준
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11688)]
+조회수: 199
+
+8️⃣. 12월 FOMC 리뷰: 인상의 중후반부에 진입
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11683)]
+조회수: 197
+
+9️⃣. 금리 올리고 추가 인상도 시사, 그러나 금융여건 분명히 긴축
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11687)]
+조회수: 188
+
+🔟. 단기금리 언제 안정될까?
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11689)]
+조회수: 181
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 14:29] [디일렉 THEELEC] MAX32672FTHR 개발보드 리뷰 및 사용법｜SDK 설치부터 LED·OLED 구동까지
+
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=qNJi1fpShHA)
+
+[2026-12-10 14:41] [보로노이] 나이브 환자 임상의 의미
+
+📝 핵심적 본문 요약
+보로노이는 비소세포폐암 나이브 환자를 대상으로 VRN11 1b/2a 임상을 진행한다. 나이브 환자는 진단 후 어떤 항암제도 사용하지 않은 상태다. 호주는 타그리소 보험이 99% 이상 적용되어 의사와 환자가 임상 참여를 꺼린다. 그럼에도 호주에서 빠른 환자 투약이 이뤄져 의료진의 기대가 반영된 것으로 추정된다. 식약처 승인과 국내외 KOL 참여도 병행된다.
+(#시간여행 #tgcj30)
+
+✨(In)sight
+글로벌 폐암 표적치료제 시장은 타그리소가 오랜 기간 표준요법으로 자리 잡았다. VRN11은 기존 치료 경험이 없는 나이브 환자군을 대상으로 한다는 점에서 초기 내성 발현 여부가 핵심 변수로 작용한다. 호주와 홍콩, 싱가폴 등 보험 적용이 광범위한 지역에서 임상 참여가 이뤄진다는 것은 처방 관행과 임상 설계 간 긴장 관계를 보여준다. 임상 초기 투약 속도는 의료진의 효능 기대를 반영하나, 초기 질병 진행 사례 발생 가능성은 실적과 기대감을 구분해야 하는 지점이다. 단기 모멘텀은 임상 데이터 공개 여부에 좌우될 전망이다.
+
+#보로노이 #VRN11 #폐암표적치료제 #나이브임상 #타그리소
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/tgcj30/224511162171)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 14:54] 뭘 시켜야 할지 감이 안 옴.
+
+[2026-12-10 15:13] [펩트론] 월1회 브레니파타이드에 대하여
+
+📝 핵심적 본문 요약
+릴리가 R&D Day에서 브레니파타이드 월 1회 비만 임상 계획을 발표했으나 월 1회 약동학 데이터는 공개하지 않았다. 주 1회 데이터 기반 시뮬레이션 결과 월 1회 투여 시 최고혈중농도 대 최저혈중농도 비율이 5.3으로 급증해 고용량과 부작용, 타이트레이션 문제가 불가피하다. MBX도 자사 월 1회 비만약 임상 1상에서 브레니파타이드의 짧은 반감기와 높은 혈중농도 변동을 한계로 지적했으며, 자사 제형은 긴 반감기와 낮은 변동성으로 내약성을 확보했다고 밝혔다.
+(#작업중이양 #qhqnf1gh)
+
+✨(In)sight
+월 1회 비만약 경쟁의 핵심 변수는 제형 구현 여부가 아니라 혈중농도 변동성과 내약성 확보 여부다. 릴리 브레니파타이드의 짧은 반감기는 월 제형에서 고용량과 높은 혈중농도 변동을 유발해 타이트레이션 부담을 키우는 반면, 펩트론의 PLGA 기반 서방형 기술은 분자 엔지니어링에 의존하는 경쟁사 대비 반감기 연장 여지가 크고 저용량에서도 낮은 변동성을 확보했다는 점이 상대적 우위로 부각된다. 다만 기술적 우위가 실제 수주 계약으로 이어지기까지는 임상 검증과 상업화 일정이 관건이며, 현 주가 변동은 실적 근거보다 기대감과 검증 공백에 기인한 측면이 크다.
+
+#비만약 #펩트론 #브레니파타이드 #서방형제형 #임상데이터
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/qhqnf1gh/224511219836)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 15:17] 신흥국 이슈브리핑Issue Briefing
+이스라엘의 신정부 출범 전망 및 평가
+
+출처: 국제금융센터
+
+[📜📜📜**본문보기**📜📜📜](https://www.kcif.or.kr/economy/economyView?rpt_no=37785&mn=003006)
+
+[2026-12-10 15:20] [펩트론] 본계약은 반드시 나온다 (2)
+
+📝 핵심적 본문 요약
+알테오젠은 머크의 SC 제형 자체 개발 소식에 주가가 고점 대비 급락했으나, 머크가 결국 ALT-B4를 독점 도입하며 기술력을 인정받았다. 펩트론도 릴리의 월 1회 제형 자체 개발 가능성 부각으로 주가가 하락하며 유사한 흐름을 보인다. 그러나 글쓴이는 릴리의 기술적 한계와 스마트데포의 경쟁력을 근거로 최종 계약 가능성을 높게 평가한다.
+(#bio_blending #bio_blending)
+
+✨(In)sight
+글로벌 비만 치료제 시장에서 장기지속형 제형 경쟁은 제형 기술의 약동학적 한계가 계약 성패를 가르는 핵심 변수로 부상했다. 알테오젠의 ALT-B4 사례처럼 원천 기술 보유 기업은 자체 개발 소식에 따른 주가 급락과 계약 성사에 따른 재평가를 반복했다. 펩트론의 스마트데포 역시 Tmax, 반감기, PTR 지표에서 경쟁 기술 대비 우위를 보이며 릴리와의 계약 기대를 지지한다. 현재 주가 조정은 실적 훼손보다 자체 개발 기대와 계약 불확실성에 따른 심리적 요인이 크게 작용한 것으로 판단된다.
+
+#펩트론 #알테오젠 #스마트데포 #비만치료제 #장기지속형제형
+
+[📜📜📜**원문보기**📜📜📜](https://blog.naver.com/bio_blending/224511214350)
+※※※채널 내 모든 내용은 부정확할 가능성 있고, 투자책임 없음. 최종 판단은 직접 하시오.※※※
+
+[2026-12-10 15:48] [TrendForce] 트렌드포스에 따르면, 첨단 노드 출하량 증가와 성숙 노드 가격 인상 효과에 힘입어 2026년 3분기 글로벌 상위 10대 파운드리 매출이 전분기 대비 13.9% 증가했다.
+Global Top Ten Foundry Revenue Rises 13.9% QoQ in 3Q26 as Advanced-Node Shipments Ramp Up and Mature-Node Price Hikes Take Effect, Says TrendForce
+
+트렌드포스의 최신 파운드리 산업 연구에 따르면, 세계 상위 10개 파운드리 업체의 합산 매출은 2026년 3분기에 전 분기 대비 13.9% 증가한 609억 4천만 달러로 사상 최고치를 기록했습니다. 첨단 노드 부문의 성장은 주로 신형 아이폰 모델과 고성능 컴퓨팅(HPC) 애플리케이션에 힘입은 출하량 증가가 견인했습니다.
+TrendForces latest foundry industry research reveals that the combined revenue of the worlds top ten foundries reached a new record of US$60.94 billion in the third quarter of 2026, up 13.9% QoQ. Growth in the advanced-node segment was primarily driven by shipment increases fueled by new iPhone models and high-performance computing (HPC) applications.
+
+[📜📜📜**본문보기**📜📜📜](https://www.trendforce.com/presscenter/news/20261210-13349.html)
+
+[2026-12-10 15:58] [유안타증권 - Yuantakorea] 증권 : 시장은 답을 주었다 - 우도형 연구원
+
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=hDOPosMQNG4)
+
+[2026-12-10 16:00] **1.📚 Top 리포트**(12-10 16:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. , Market Weekly Check ME up!
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/economy/14096)]
+조회수: 10,837
+
+🥈. , [FI Comment] 미래대응기금의 채권시장 영향 점검
+한화투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11655)]
+조회수: 9,709
+
+🥉. , 채권 Daily (2026.12.04)
+유안타증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11653)]
+조회수: 9,602
+
+🎖️. , Eugenes FICC Update
+유진투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11652)]
+조회수: 9,591
+
+✋. , Daily Bond Morning Brief(2026.12.03)
+다올투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11648)]
+조회수: 9,538
+
+6️⃣. , 채권 Daily (2026.12.03)
+유안타증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11646)]
+조회수: 9,527
+
+7️⃣. , Eugenes FICC Update
+유진투자증권(2026-12-03) [[링크](https://m.stock.naver.com/research/debenture/11645)]
+조회수: 9,499
+
+8️⃣. , Daily Bond Morning Brief(2026.12.04)
+다올투자증권(2026-12-04) [[링크](https://m.stock.naver.com/research/debenture/11651)]
+조회수: 9,487
+
+9️⃣. LG씨엔에스, 2027년 성장 동력의 다변화
+한화투자증권(2026-12-09) [[링크](https://m.stock.naver.com/research/company/98692)]
+조회수: 8,736
+
+🔟. 포스코인터내셔널, 인니팜, 꾸준히 벌고 더 커진다
+유안타증권(2026-12-08) [[링크](https://m.stock.naver.com/research/company/98674)]
+조회수: 7,285
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 16:00] **2.📚 종목분석 리포트**(12-10 16:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. LG씨엔에스, 증가하는 AI 해킹, 외양간 고쳐드립니다
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98715)]
+조회수: 3,021
+
+🥈. 에스피지, 레인보우로보틱스향 감속기 공급 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98706)]
+조회수: 2,851
+
+🥉. 레인보우로보틱스, 돌아온 왕자, 삼성전자와의 협력은 공고함
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98705)]
+조회수: 2,477
+
+🎖️. 한국피아이엠, 덱스트러스를 만들기 위해 꼭 필요한 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98708)]
+조회수: 2,462
+
+✋. 로보티즈, 2027년 우즈베키스탄 공장 가동을 기다리며
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98707)]
+조회수: 2,096
+
+6️⃣. 매드업, 광고와 자체 브랜드의 동반 성장
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98697)]
+조회수: 2,061
+
+7️⃣. 씨메스로보틱스, 진짜 소프트웨어를 만드는 업체
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98709)]
+조회수: 1,807
+
+8️⃣. 클로봇, DLS 인수 완료, 로봇 솔루션 기업으로 전환
+미래에셋증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98714)]
+조회수: 1,769
+
+9️⃣. 디앤디파마텍, 화이자 불확실성의 현실화, 이제는 MASH 기술이전이 관건
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98703)]
+조회수: 1,750
+
+🔟. 동국제약, 청담동 등대
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/company/98716)]
+조회수: 1,689
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 16:00] **3.📚 산업분석 리포트**(12-10 16:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. 기타) ‘주가 누르기 방지법’ 실제 수혜는 배당을 늘리는 회사
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47491)]
+조회수: 1,317
+
+🥈. 기타) [유안타이슈테마] 양자내성암호 시장 개화 준비
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47488)]
+조회수: 1,043
+
+🥉. 기타) 삼성전자가 휴머노이드를 만드는 시대 (비어있는 공급망, 부품 업체들의 기회)
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47484)]
+조회수: 1,025
+
+🎖️. 기타) 미국 국방수권법과 보스턴다이나믹스 청문회: 탈중국으로 수렴
+DS투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47489)]
+조회수: 1,000
+
+✋. 기타) [ESG] 같은 땅인데, 자회사에선 1.7조원, 모회사에선 5천억원
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47490)]
+조회수: 978
+
+6️⃣. 기타) 안녕하세요 데일리에요 (로봇/방산/조선)
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47486)]
+조회수: 965
+
+7️⃣. 인터넷포탈) [IBKS Daily] 인터넷/게임
+IBK투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47485)]
+조회수: 939
+
+8️⃣. 기타) 디지털 자산Daily
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47493)]
+조회수: 639
+
+9️⃣. 증권) 잠들지 않는 미국 증시
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47492)]
+조회수: 614
+
+🔟. 섬유의류) 따뜻한 겨울, 식어가는 소비 심리
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/industry/47483)]
+조회수: 599
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 16:00] **4.📚 경제분석 리포트**(12-10 16:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. [높아진 점도표, 달라지지 않은 대응 강도] 12월 FOMC 리뷰: 점도표 상향의 내용과 거시경제적 시사점
+유안타증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14123)]
+조회수: 627
+
+🥈. (매크로 따라잡기) 12월 FOMC: 연준의 긴축 의지와 제약 요인
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14120)]
+조회수: 529
+
+🥉. 한마디로 매파적. 그러나 1분기 금리인상 종료 기대는 남아
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14119)]
+조회수: 505
+
+🎖️. 열어둔 백투백 인상
+신한투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14122)]
+조회수: 472
+
+✋. 12/10, Kiwoom Morning Letter
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/economy/14121)]
+조회수: 334
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 16:00] **5.📚 채권분석 리포트**(12-10 16:00 기준)
+
+** ────── ▼ 클릭 후 확인 ──────**
+
+🏆. [FOMC 리뷰] 1월 연속 인상 전망
+한화투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11691)]
+조회수: 670
+
+🥈. Daily Bond Morning Brief(2026.12.10)
+다올투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11684)]
+조회수: 668
+
+🥉. Eugenes FICC Update
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11685)]
+조회수: 651
+
+🎖️. 12월 FOMC: 금리 인상보다 중요한 것은 긴축의 종착점
+iM증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11681)]
+조회수: 320
+
+✋. 12월 FOMC Review: 2027년 동결 전망 유지
+키움증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11682)]
+조회수: 316
+
+6️⃣. [12월 FOMC Review] 인상. 긴축 속도는 더 빠르게, 긴축 정도는 물음표
+SK증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11686)]
+조회수: 315
+
+7️⃣. [12월 FOMC] 눈 깜짝 않은 연준
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11688)]
+조회수: 281
+
+8️⃣. 12월 FOMC 리뷰: 인상의 중후반부에 진입
+유진투자증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11683)]
+조회수: 273
+
+9️⃣. 금리 올리고 추가 인상도 시사, 그러나 금융여건 분명히 긴축
+대신증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11687)]
+조회수: 272
+
+🔟. 단기금리 언제 안정될까?
+하나증권(2026-12-10) [[링크](https://m.stock.naver.com/research/debenture/11689)]
+조회수: 263
+
+출처: [📍네이버증권 리서치](https://stock.naver.com/research)
+Disclaimer: 면책고지, 모든 메세지 확인 없고 착오가 중대하게 있을 수 있음. 모든 투자 책임은 투자자 본인에게 일체 귀속됨.
+
+[2026-12-10 16:17] [NICE신용평가] [2027년 신용위험 전망] 성장 경로의 두 가지 변수: AI 투자와 미국 정책방향_NICE / S&P 공동세미나
+
+[📀📀📀**영상보기**📀📀📀](https://www.youtube.com/watch?v=ILkLsuIMBX0)

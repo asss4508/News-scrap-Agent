@@ -1,87 +1,472 @@
-[2026-12-17 07:47] 이날 뉴욕증시에서 나스닥종합지수는 전 거래일 대비 1.48% 오른 2만3448.50에 장을 마쳤다. 스탠더드앤드푸어스(S&P)500지수는 1.17% 오른 6974.06, 다우존스30산업평균지수는 0.42% 상승한 4만7915.11을 기록했다.
+[2026-12-18 06:08] 회계연 2Q 매출 가이던스 66.5B~69.5B. 예상 67.2B
 
-반등의 선봉은 마이크론이었다. 애플이 미국 내 메모리 반도체 개발을 위해 마이크론과 85억달러 규모의 협력을 발표하자 마이크론 주가가 7.87% 급등했다. AMD와 퀄컴도 큰 폭으로 올랐고, 필라델피아 반도체지수는 약 6% 뛰었다. 도널드 트럼프 대통령이 전날 시진핑 중국 국가주석에게 대중 반도체 수출을 늘릴 의향을 밝혔다는 중국 측 발표도 투자심리를 끌어올렸다.
+[2026-12-18 06:08] 자사주매입 추가 36B
 
-다만 연방준비제도(Fed·연준)의 추가 금리 인상 전망은 여전하다. 11월 소매판매는 전월 대비 보합으로 예상에 부합했지만, 11월 산업생산은 예상과 달리 8월 이후 처음 감소했다. 12월 기업활동은 9개월 만에 가장 느린 속도로 늘었다. 시카고상품거래소(CME) 페드워치에 따르면 내년 1월 0.25%포인트 이상 인상 확률은 80.4%로, 1주일 전 74.1%에서 높아졌다. 10년물 국채금리는 4.89%대까지 올랐다.
+[2026-12-18 06:30] 💥[**[속보]‘산타’ 온 거야?…나스닥 4.1% 급등. 반도체지수 8.6% 폭등**](https://biz.heraldcorp.com/article/10973351?ref=naver)
+
+[2026-12-18 06:44] **미국** (티커ㅣ당일ㅣ연초대비)
+
+**역사적 신고가 돌파**
+[ANET(아리스타 네트웍스)](https://t.me/uswatch3/4669)ㅣ+7.6%ㅣ+67.6%
+[ANT(앤트로픽)](https://t.me/uswatch3/4670)ㅣ+4.6%ㅣ+41.5%
+[A(애질런트 테크놀로지스)](https://t.me/uswatch3/4667)ㅣ+1.0%ㅣ+37.1%
+[GSAT(글로벌스타)](https://t.me/uswatch3/4672)ㅣ+0.9%ㅣ+43.3%
+
+**52주 신고가 돌파**
+[AMT(아메리칸 타워)](https://t.me/uswatch3/4668)ㅣ+0.3%ㅣ+15.1%
+
+**VCP구간 돌파시도 (고점대비)**
+[GEN(젠 디지털)](https://t.me/uswatch3/4671)ㅣ+1.6%ㅣ-6.7%
+[NDAQ(나스닥)](https://t.me/uswatch3/4674)ㅣ+1.1%ㅣ-6.3%
+[WEC(WEC 에너지 그룹)](https://t.me/uswatch3/4675)ㅣ+1.0%ㅣ-6.0%
+[WM(웨이스트 매니지먼트)](https://t.me/uswatch3/4676)ㅣ+0.4%ㅣ-5.5%
+[ROP(로퍼 테크놀로지스)](https://t.me/uswatch3/4666)ㅣ+0.0%ㅣ-12.2%
+
+**50일 이평선 돌파 (+20일 최고거래대금 / 50일선이격)**
+[MRNA(모더나)](https://t.me/uswatch3/4673)ㅣ+9.6%ㅣ+5.9%
+
+[2026-12-18 07:09] **Micron Technology FY1Q27 실적발표 요약**
+**[대신증권 반도체/류형근]**
+
+**▶️ 실적 요약 (3개월, FY1Q27)**
+
+매출액: $63.6bn
+(QoQ +17%, YoY +366%)
+
+영업이익(Non-GAAP): $53.2bn (OPM 83.6%)
+(QoQ +19%, YoY +728%)
+
+순이익(Non-GAAP): $45.9bn (NPM 72.1%)
+(QoQ +20%, YoY +738%)
+
+EPS(Non-GAAP): $39.93
+(QoQ +20%, YoY +737%)
+
+• 매출액, 영업이익, 순이익, EPS 모두 사상 최고치 기록
+
+• 매출액 및 EPS 모두 기존 가이던스 상단 상회
+
+• Gross Margin 87.0%로 전분기 수준 유지, 기존 가이던스 중간값 상회
+
+• 메모리 가격 상승 및 생산 효율성 개선이 실적 성장 견인
+
+▶️** 실적 하이라이트 (3개월, FY1Q27)**
+
+• 데이터센터 사업부 합산 매출 $41.8bn, 전체 매출의 66% 차지
+
+• 데이터센터 SSD 매출 약 $13bn, QoQ +30%
+
+• 데이터센터 SSD가 전체 NAND 매출의 75% 이상 차지
+
+• CY2027 HBM 전체 공급 물량에 대한 가격 및 물량 협상 완료
+
+• CY2027 HBM TAM 약 $200bn, YoY 3배 성장 전망
+
+• CY2027~2028 DRAM 수급은 CY2026 대비 더욱 타이트할 전망
+
+• NAND는 CY2026 수준의 타이트한 수급 지속 전망
+
+• 영업활동현금흐름 $48.3bn, Adjusted FCF $36.5bn 기록
+
+• $36bn 규모의 추가 자사주 매입 한도 확대 승인
+
+▶️** 실적 Breakdown (3개월, FY1Q27)**
+
+1. DRAM
+
+매출액: $46.5bn (매출 비중 73%)
+(QoQ +17%, YoY +330%)
+
+→ Bit Shipment Mid-single digit 증가
+
+→ ASP 약 10% 상승
+
+2. NAND
+
+매출액: $16.6bn (매출 비중 26%)
+(QoQ +18%, YoY +505%)
+
+→ Bit Shipment Low-single digit 감소
+
+→ ASP Low-20% 상승
+
+→ 공급 제약으로 출하량 감소했으나, 가격 상승 및 우호적인 제품 Mix가 매출 성장 견인
+
+▶️ **사업부별 실적 (3개월, FY1Q27)**
+
+1. Cloud Memory
+
+• 매출액: $20.9bn (QoQ +28%, YoY +296%)
+
+→ 전체 매출 중 33% 비중
+
+→ Bit Shipment 증가 및 제품 Mix 개선
+
+→ Gross Margin 83% (QoQ -0.2%p)
+
+2. Core Data Center
+
+• 매출액: $20.9bn (QoQ +16%, YoY +778%)
+
+→ 전체 매출 중 33% 비중
+
+→ 가격 상승 및 제품 Mix 개선
+
+→ Gross Margin 90% (QoQ Flat)
+
+3. Mobile & Client
+
+• 매출액: $13.5bn (QoQ +3%, YoY +217%)
+
+→ 전체 매출 중 21% 비중
+
+→ 가격 상승 및 제품 Mix 개선 효과를 Bit Shipment 감소가 일부 상쇄
+
+→ Gross Margin 90% (QoQ Flat)
+
+4. Automotive & Embedded
+
+• 매출액: $8.3bn (QoQ +22%, YoY +384%)
+
+→ 전체 매출 중 13% 비중
+
+→ Gross Margin 85% (QoQ +1.6%p)
+
+▶️ **HBM & AI 메모리 업데이트**
+
+• CY2027 HBM TAM 약 $200bn 전망 (YoY 3배 성장)
+
+• CY2027 HBM 전체 공급 물량에 대한 가격 및 물량 협상 완료
+
+• CY2027년 초 HBM4 Bit Shipment가 HBM3E를 상회할 전망
+
+• 복수의 고객사에 HBM4E Sampling 개시
+
+→ 1γ EUV DRAM 기반 32Gb Die 적용
+
+→ HBM4 대비 Die당 용량 33% 증가
+
+→ Advanced Foundry Logic Base Die 적용
+
+→ 최대 Pin Speed 16Gbps로 HBM4 대비 45% 이상 향상
+
+• CY2028 AI Accelerator당 HBM4E 탑재 개수 증가 전망
+
+• 1δ DRAM 기반 HBM5 개발 진행 중
+
+• Nvidia와 Custom HBM4E인 NVHBM 공동 개발 진행 중
+
+• 신규 대형 고객사와 Custom HBM5 개발 프로그램 개시
+
+• Custom HBM은 고객사와의 기술적 협력 관계 강화 및 수익성 개선에 기여할 전망
+
+• HBM 세대 전환에 따른 Conventional DRAM Capa 잠식 효과 확대
+
+→ HBM3E Trade Ratio: 약 3:1
+
+→ HBM4E Trade Ratio: 약 4:1
+
+→ HBM5 Trade Ratio: 5:1 이상
+
+• 차세대 메모리 솔루션인 vHBM(Vertical HBM) 및 vEIM(Vertical Edge Inference Memory) 개발 진행 중
+
+• vHBM은 Processor 위에 메모리를 직접 적층하는 방식으로 대역폭 확대 및 전력 효율성 개선
+
+• vEIM은 로봇, 자동차 등 전력 제약이 있는 Edge AI 기기의 실시간 추론에 활용
+
+▶️ **Strategic Customer Agreement(SCA) 현황**
+
+• FY1Q27 말 기준 총 29건의 SCA 체결
+
+→ FY4Q26 말 19건, 직전 실적발표 당시 26건 대비 증가
+
+• Multi-year Take-or-Pay 계약 구조 유지
+
+• 복수의 고객사가 CY2030년 이후까지 계약 기간 연장
+
+• Remaining Performance Obligations(RPO) 약 $172bn
+
+→ 사전에 정의된 Pricing Framework 내 최저 가격과 계약 물량을 기준으로 산출
+
+→ 실제 계약 기간 내 발생할 매출은 RPO를 상당 폭 상회할 전망
+
+• SCA 및 기타 판매계약에 대한 누적 고객 Financial Commitment $41bn
+
+→ 대부분 현금 예치금 형태
+
+• FY1Q27 고객 예치금 유입액 $13.7bn
+
+→ 재무활동현금흐름으로 분류되며 FCF에는 미반영
+
+• SCA 고객사들의 CY2028 DRAM 추가 공급 요청 확대
+
+▶️ **Apple과의 전략적 파트너십**
+
+• Apple 자체 개발 5G Cellular Modem에 탑재될 메모리 솔루션 공동 개발
+
+• Apple의 직접적인 Financial Commitment 약 $8.5bn
+
+• 미국 Virginia Manassas Fab에서 1α DRAM 기반 LPDDR5X 생산 예정
+
+• 미국 내 최초의 LPDDR5X 생산으로 CY2028 양산 개시 목표
+
+▶️ **FY2Q27 가이던스 (Non-GAAP)**
+
+매출액: $68.0bn ± $1.5bn (QoQ +6.9%)
+
+Gross Margin: 약 87.0% (QoQ Flat)
+
+Operating Expenses: 약 $2.39bn
+
+EPS: $43.50 ± $1.00 (QoQ +8.9%)
+
+→ 매출액 및 EPS 사상 최고치 경신 전망
+
+→ 수요 측면의 일부 불확실성을 가이던스에 반영
+
+→ 임직원 인센티브 보상 및 공급망 제약에 따른 원자재 비용 상승 영향을 Gross Margin 가이던스에 반영
+
+→ FY2027 Operating Expenses는 전년 대비 약 $3bn 증가 전망
+
+→ 인센티브 보상 및 R&D 비용 증가에 기인
+
+→ FY2Q27 및 FY2027 Tax Rate 약 15.5% 전망
+
+▶️ **메모리 시장 전망**
+
+1. DRAM
+
+• CY2026 Industry Bit Shipment Growth: High-20% (기존 Mid-20%에서 상향)
+
+• CY2027~2028 Industry Bit Shipment Growth: Low-20% (기존 전망 유지)
+
+• CY2027 Micron Bit Shipment Growth는 산업 평균 수준 전망
+
+• CY2027~2028 데이터센터 DRAM 수요 전망치 기존 대비 상향
+
+• CY2027~2028 DRAM 수급은 CY2026 대비 더욱 타이트해질 전망
+
+2. NAND
+
+• CY2026 Industry Bit Shipment Growth: Low-20% (기존 전망 유지)
+
+• CY2027~2028 Industry Bit Shipment Growth: Low-to-mid-20% (기존 Mid-20%에서 하향)
+
+• CY2027 대비 CY2028 성장률이 높을 전망
+
+[2026-12-18 07:09] • CY2027 Micron Bit Shipment Growth는 산업 평균 하회 전망
+
+• CY2028까지 데이터센터 NAND 수요 전망치는 기존 수준 유지
+
+• 수출 규제, 데이터센터 규제 및 자금조달, Consumer 수요 약세가 단기 NAND 수요에 상대적으로 큰 영향
+
+3. HBM
+
+• CY2027~2028 Industry HBM Bit Shipment Growth는 Conventional DRAM 성장률을 큰 폭으로 상회할 전망
+
+• HBM 생산 비중 확대 및 세대 전환에 따른 Trade Ratio 상승이 DRAM 공급 증가율을 제약할 전망
+
+4. 데이터센터
+
+• CY2026 Server Unit Growth: High-teens %
+
+• CY2027 Server Unit Growth: High-teens %
+
+• 서버당 DRAM 및 NAND 탑재량 증가 지속
+
+• CY2026 데이터센터 NAND Bit Demand는 전년 대비 약 2배 증가 전망
+
+• Agentic AI 및 Context Window 확대에 따른 메모리 탑재량 증가
+
+• KV Cache Offload 및 Warming Data 수요가 데이터센터 SSD의 중장기 성장 견인
+
+5. PC & Smartphone
+
+• CY2026~2027 PC Unit Growth: 연간 Low-double digit 감소 전망
+
+• CY2026 Smartphone Unit Growth: High-teens % 감소 전망 (기존 전망 대비 하향)
+
+• CY2027 Smartphone Unit Growth: Mid-single digit 감소 전망
+
+• CY2027년 하반기부터 PC 및 Smartphone 출하량 성장 전환 전망
+
+• 차세대 AI Workstation의 LPDDR 탑재량은 최대 192GB로 일반 PC 대비 최대 16배 수준
+
+6. Physical AI
+
+• CY2030 휴머노이드 및 첨단 산업용 로봇 시장은 연간 수백만 대 규모로 성장할 전망
+
+• 고성능 휴머노이드 로봇의 경우 100GB 이상의 DRAM 및 수 TB의 Storage 필요
+
+▶️ **공급 및 Capex 전망**
+
+• FY1Q27 Net Capex $11.7bn
+
+• FY2Q27 Capex는 FY1Q27과 유사한 수준 전망
+
+• FY1H27 Capex 약 $24bn 전망 (기존 전망 대비 하향)
+
+• FY2H27 Capex는 상반기 대비 증가 전망 (기존 전망 수준 유지)
+
+→ 건설 관련 Capex 증가에 기인
+
+• 신규 Fab의 Initial Output 이후 유의미한 공급 증가까지 수개 분기 소요
+
+• SCA 기반 고객 수요에 따라 Equipment Spending 집행 속도를 탄력적으로 조절할 계획
+
+• 산업 전반의 투자 확대에 따른 반도체 장비 Lead Time 증가 및 일부 후공정 소재 공급 제약 발생
+
+• ASML과의 장기 협력 관계 강화
+
+→ CY2030년까지 DUV 및 EUV 장비 공급 확보
+
+→ EUV Capa 확보를 위한 선급금 지급
+
+→ 1δ DRAM 내 EUV 적용 확대 추진
+
+• Idaho ID1: 첫 장비 반입 완료, CY2027년 중반 Initial Wafer Output 예정
+
+• Idaho ID2: CY2028년 말 Cleanroom 확보 예정
+
+• New York Clay DRAM Fab: CY2030 Initial Wafer Output 예정
+
+• Singapore, Japan, Taiwan, India 생산시설 투자 프로젝트는 기존 계획대로 진행 중
+
+▶️ **신규 Advanced Packaging 투자**
+
+• 미국 New York Marcy 지역에 $25bn 규모의 신규 Advanced Packaging 생산시설 투자 발표
+
+• 기존 발표한 $250bn 규모의 미국 내 반도체 생산 및 R&D 투자와 별개의 추가 투자
+
+• CY2031년경 HBM, vHBM, vEIM 생산 개시 목표
+
+• 인접한 Wolfspeed의 기존 Cleanroom 일부를 임차하는 계약 체결
+
+→ CY2028년부터 미국 내 Advanced Packaging 개발 및 Sampling 역량 조기 확보
+
+▶️ **공정 기술 업데이트**
+
+1. DRAM
+
+• 1γ DRAM이 전체 DRAM Bit 생산량의 2/3 이상 차지
+
+• 1δ DRAM은 CY2027년 하반기 Ramp-up 예정
+
+2. NAND
+
+• 276단 G9 NAND가 전체 NAND Bit Shipment의 50% 이상 차지
+
+• 데이터센터 NAND 내 G9 비중은 약 2/3 수준
+
+• 차세대 G11 NAND는 400단 이상 및 Wafer-on-Wafer Bonding 기술 적용
+
+• G9 대비 약 2배의 Bit Density 구현 목표
+
+• CY2027년 하반기 G11 NAND Ramp-up 예정
+
+▶️ **재고 및 주주환원 정책**
+
+• FY1Q27 말 재고자산 $11.0bn
+
+• 재고일수(DIO) 115일 (QoQ -14일)
+
+→ DRAM 및 NAND 모두 재고일수 감소
+
+→ DRAM 재고일수 감소폭이 NAND 대비 큰 상황
+
+→ FY2028까지 전사 재고일수는 FY1Q27 수준 또는 그 이하 유지 전망
+
+• 현금 및 투자자산 등 $119.1bn
+
+• 총차입금 $4.7bn, 순현금 $114.4bn
+
+• 10월 $35bn 규모의 자사주 매입 한도 확대 승인
+
+• 12월 9일부터 자사주 매입 개시, FY2Q27 현재까지 약 $19bn 규모의 자사주 매입 집행
+
+• 금번 이사회에서 $36bn 규모의 추가 자사주 매입 한도 확대 승인
+
+• 실적발표일 기준 잔여 자사주 매입 가능 규모 약 $52bn
+
+• 향후 초과 현금은 자사주 매입 중심으로 주주환원에 활용할 계획
+
+• 분기 주당배당금 $0.15
+
+[2026-12-18 07:09] **Micron Technology FY1Q27 Q&A 요약**
+**[대신증권 반도체/류형근]**
+
+▶️ **Q&A 요약 **
+
+**Q. 주주환원 계획**
+
+A. 12월 9일 자사주 매입 재개 이후 약 190억 달러 규모의 자사주 매입 집행.
+
+A. 360억 달러 규모의 추가 자사주 매입 한도 승인. 잔여 매입 한도는 약 520억 달러.
+
+A. 향후에도 자사주 매입 중심으로 초과 현금을 주주에게 환원할 계획.
 
 
-https://n.news.naver.com/article/018/0006426678
+**Q. 메모리 수급 전망**
 
-[2026-12-17 10:01] 안랩
+A. 2027/2028년 DRAM 수급은 2026년 대비 더욱 타이트할 전망. NAND는 2026년 수준의 공급 부족 지속 예상.
 
-[2026-12-17 10:10] **AI 공격 도구가 앞당긴 기술 부채 상환일**
-
-- AI가 공격을 자동화하면서 많은 기업이 오랫동안 기대 온 전제, 즉 공격자도 모든 보안 허점을 일일이 파고들 인력은 없다는 전제가 무너짐  
-- ARTEX 같은 자율형 공격 도구는 새로운 제로데이 취약점을 찾기보다 기술 부채가 쌓인 시스템에서 설정 오류, 알려진 취약점, 노출된 인증 정보를 찾아 조합함  
-- Hunt Intelligence는 추적한 ARTEX 공격 대상 중 5~10%가 침해를 당한 것으로 추산했으며, 최근 30일간 활동 중인 ARTEX 플랫폼과 관련된 고유 IP 주소를 약 1만 2,000개 확인함  
-- Infrawatch에 따르면 한 공격자는 Micr…
-
-https://news.hada.io/topic?id=39105
-
-[2026-12-17 10:18] 📌 HK이노엔(시가총액: 1조 1,899억) #A195940
-📁 투자판단관련주요경영사항              (케이캡(tegoprazan) 유럽 기술수출 계약 체결)
-2026.12.17 09:37:50 (현재가 : 43,300원, +2.12%)
-
-제목 : 케이캡(tegoprazan) 유럽 기술수출 계약 체결
-
-* 주요내용 
-※ 투자유의사항 
-기술이전계약을 통한 수익인식은 임상시험과 품목허가 등의 성공 여부에 따라 달라질 수 있습니다. 계약 조건에 따라, 규제기관에 의한 연구·개발의 중단, 품목허가 실패 등 발생 시 계약이 해지될 수 있습니다. 또한 계약상대방의 개발 중단 또는 지연 시 계약이 유지되는 경우에도 후속 마일스톤을 수취하지 못할 수 있으며, 계약상대방이 관련 정보를 제공하지 않는 경우 당사가 해당 사실을 적시에 파악하지 못할 가능성이 있습니다. 
- 
- 
-1. 계약상대방: A. Menarini International Licensing S.A. 
--국가 : 이탈리아 
--설립 : 1886년 
--최근 사업연도 매출액 : 48.9억유로(약 7조 473억원) 
- 
-2. 계약의 내용: P-CAB 제제 위식도역류질환 치료제 케이캡(tegoprazan)의 유럽 47개국 내 기술이전 및 독점판매권 계약 
- 
-3. 계약체결일 : 2026년 12월 17일 
- 
-4. 계약기간 : 2026년 12월 17일 ~ 유럽 내 각 국가별 제품 최초 발매일로부터 20년 
- 
-5. 계약금액: 최대 529,500,000유로 (약 7,631억원) 
-- 계약금 전액은 단계별 마일스톤으로 구성되어 있음 
-- 세부 항목별 금액은 계약 상대방과의 비밀유지 합의에 따라 비공개함 
-- 계약금과 별개로 순매출액에 따라 합의된 비율로 경상기술료(Royalty)를 수령
+A. 데이터센터 DRAM 수요 전망을 기존 대비 상향. SCA 고객들의 2028년 DRAM 추가 공급 요청도 증가 중.
 
 
-공시링크: https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261217900104
-종목공시 : https://www.awakeplus.co.kr/disclosure/195940
+**Q. HBM 시장 및 판매량 전망**
 
-[2026-12-17 10:20] 클로드 코드 사용할 때 유용한 명령어들 정리해봤습니다.
+A. 2027년 HBM TAM은 약 2,000억 달러로 전년 대비 3배 성장 전망.
 
-[2026-12-17 10:33] **✅ 바이오비쥬(+0.05%)**
+A. 2027년 HBM 전체 공급 물량에 대한 가격 및 물량 협상 완료. 2027년 초 HBM4 Bit Shipment가 HBM3E를 상회할 전망.
 
-❗️ 52주 신고가  돌파를 이어가는 중
 
-거래대금 : 1억
-시가총액 : 2,864억
-- 현재가 : 19,410원
-(2026-12-17 09:36 기준)
+**Q. HBM 세대 전환에 따른 DRAM 공급 제약**
 
-[2026-12-17 10:33] **✅ 엑시콘(+15.09%)**
+A. HBM Trade Ratio는 HBM3E 약 3배, HBM4E 약 4배, HBM5 5배 이상으로 확대될 전망. 세대 전환에 따른 Conventional DRAM 생산능력 잠식 효과 확대 예상.
 
-❗️ 52주 신고가  다시 돌파
 
-거래대금 : 119억
-시가총액 : 9,553억
-- 현재가 : 73,200원
-(2026-12-17 09:04 기준)
+**Q. Custom HBM 개발 현황**
 
-[2026-12-17 12:46] 금일 거래 없음.
+A. Nvidia와 Custom HBM4E인 NVHBM 개발 진행 중. 신규 대형 고객사와 Custom HBM5 개발 프로젝트도 착수.
 
-[2026-12-17 12:46] #오리온 #행동주의
-https://blog.naver.com/richyun0108/224519489932
+A. 2028년 출시 예정인 일부 AI 가속기에서 HBM4E 탑재 개수 증가 움직임 확인.
 
-[2026-12-17 12:56] https://youtu.be/K_s0zKI3LXo?si=I7qXEcfNnRnTICEn
 
-[2026-12-17 15:39] 생각보다 bill ackman 아저씨는 싸다는 말을 자주 하시는것같다 
-반박시 앤트로픽 숏쟁이
+**Q. PC 및 스마트폰 수요 전망**
 
-[2026-12-17 16:40] [속보] 中상무부 "미중, 무역 휴전 합의 연장할 것" | 연합뉴스
-https://www.yna.co.kr/view/AKR20261217153600083
+A. 2026/2027년 PC 출하량은 각각 Low-double digit 감소 전망.
 
-[2026-12-17 21:06] Pre
+A. 스마트폰 출하량은 2026년 High-teens %, 2027년 Mid-single digit 감소 전망.
 
-[2026-12-17 21:07] ㅋㅋ
+A. PC와 스마트폰 모두 2027년 하반기 출하량 성장 전환 예상.
+
+
+**Q. 매출총이익률 전망**
+
+A. 1분기 Gross Margin은 87%로 기존 가이던스 대비 0.75%p 상회.
+
+A. 2분기 Gross Margin은 87%로 전분기 수준 유지 전망. 임직원 인센티브 보상 및 공급망 제약에 따른 원자재 비용 상승 영향 반영.
+
+
+**Q. Capex 및 장비 투자 전망**
+
+A. 2027년 하반기 Capex는 건설 투자 증가 영향으로 상반기 대비 증가할 전망. 기존 하반기 투자 계획은 유지.
+
+A. SCA 기반 고객 수요에 따라 장비 투자 집행 속도를 탄력적으로 조절할 계획.
+
+A. 산업 전반의 투자 확대에 따른 반도체 장비 Lead Time 증가 및 일부 후공정 소재 공급 제약 발생.
+
+
+**Q. 신규 Advanced Packaging 투자 계획**
+
+A. 미국 뉴욕 Marcy 지역에 250억 달러 규모의 신규 Advanced Packaging 생산시설 투자 발표.
+
+기존 2,500억 달러 규모의 미국 투자 계획과 별개의 추가 투자.
+A. 2031년경 HBM, vHBM, vEIM 생산 개시 목표.
+
+
+**Q. Apple과의 전략적 협력**
+
+A. Apple과 약 85억 달러 규모의 Financial Commitment를 포함한 전략적 협력 체결.
+
+A. Apple 자체 개발 5G 모뎀에 적용되는 메모리 솔루션 공동 개발. 미국 버지니아 생산시설에서 2028년부터 LPDDR5X 생산 예정.
